@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ace Your Speaking Test · Renaissance Education</title>
+  <meta name="description" content="Master the IELTS Speaking test with our guide to common topics and fluency strategies.">
+  
+  <!-- Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Icons: FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* --- CSS Variables (Consistent Branding) --- */
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1e40af;
+      --primary-light: #eff6ff;
+      --secondary: #0f172a;
+      --accent: #f59e0b;
+      --bg-body: #f8fafc;
+      --bg-card: #ffffff;
+      --text-main: #334155;
+      --text-muted: #64748b;
+      --radius-lg: 20px;
+      --radius-md: 12px;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+      --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      --border: #e2e8f0;
+      --transition: all 0.3s ease;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { text-decoration: none; transition: var(--transition); }
+    ul { list-style: none; }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* --- Header --- */
+    header {
+      padding: 24px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--secondary);
+      letter-spacing: -0.02em;
+    }
+
+    .back-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .back-link:hover { color: var(--primary); transform: translateX(-3px); }
+
+    /* --- Hero --- */
+    .hero {
+      padding: 80px 0 40px;
+      text-align: center;
+    }
+
+    /* User Provided Tags Styling */
+    .card-tags {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .tag {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 5vw, 3.5rem);
+      font-weight: 800;
+      color: var(--secondary);
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.25rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* --- Test Format Section (Grid) --- */
+    .section-header {
+      text-align: center;
+      margin: 60px 0 40px;
+    }
+    .section-header h2 { font-size: 2rem; color: var(--secondary); margin-bottom: 12px; }
+    .section-header p { color: var(--text-muted); }
+
+    .format-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-bottom: 80px;
+    }
+
+    .format-card {
+      background: var(--bg-card);
+      padding: 30px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .format-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--primary);
+    }
+
+    .part-number {
+      font-size: 4rem;
+      font-weight: 800;
+      color: #f1f5f9;
+      position: absolute;
+      top: -10px;
+      right: 10px;
+      z-index: 0;
+      line-height: 1;
+    }
+
+    .card-content { position: relative; z-index: 1; }
+
+    .icon-box {
+      width: 50px;
+      height: 50px;
+      background: var(--primary-light);
+      color: var(--primary);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 1.2rem;
+    }
+
+    .format-card h3 { margin-bottom: 12px; color: var(--secondary); }
+    .format-card p { font-size: 0.95rem; color: var(--text-muted); }
+
+    /* --- Content Split: Strategy & Topics --- */
+    .split-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 80px;
+    }
+
+    .info-block {
+      background: var(--bg-card);
+      padding: 40px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+    }
+
+    .info-block h3 {
+      font-size: 1.5rem;
+      color: var(--secondary);
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .topic-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .topic-pill {
+      background: white;
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      color: var(--text-main);
+      transition: var(--transition);
+    }
+    .topic-pill:hover { background: var(--bg-body); border-color: var(--text-muted); }
+
+    .strategy-list li {
+      margin-bottom: 20px;
+      padding-left: 20px;
+      border-left: 3px solid var(--primary);
+    }
+    .strategy-list strong { display: block; color: var(--secondary); margin-bottom: 4px; }
+    .strategy-list span { font-size: 0.95rem; color: var(--text-muted); }
+
+    /* --- CTA --- */
+    .cta-box {
+      background: var(--secondary);
+      border-radius: var(--radius-lg);
+      padding: 50px;
+      text-align: center;
+      color: white;
+      margin-bottom: 80px;
+    }
+
+    .cta-box h2 { font-size: 2rem; margin-bottom: 16px; }
+    .cta-box p { color: #94a3b8; margin-bottom: 30px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--primary);
+      color: white;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+    .btn:hover { background: var(--primary-dark); transform: translateY(-2px); }
+
+    /* --- Footer --- */
+    footer {
+      text-align: center;
+      padding: 40px 0;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .split-section { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-inner">
+      <div class="brand">Renaissance Education</div>
+      <a href="/blog.html" class="back-link">
+        <i class="fa-solid fa-arrow-left"></i> Back to Blog
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section (User Content Included) -->
+    <section class="container hero">
+      
+      <!-- User Provided: Tags -->
+      <div class="card-tags">
+        <span class="tag tag-ielts">IELTS</span>
+        <span class="tag tag-ielts">Speaking</span>
+      </div>
+
+      <!-- User Provided: Title -->
+      <h1>Ace Your Speaking Test</h1>
+
+      <!-- User Provided: Description -->
+      <p>Common topics and how to answer fluently without memorizing scripts.</p>
+
+    </section>
+
+    <!-- Structure of the Test -->
+    <section class="container">
+      <div class="section-header">
+        <h2>Understanding the Format</h2>
+        <p>The speaking test is divided into three distinct parts. Knowing what to expect reduces anxiety.</p>
+      </div>
+
+      <div class="format-grid">
+        <!-- Part 1 -->
+        <article class="format-card">
+          <div class="part-number">01</div>
+          <div class="card-content">
+            <div class="icon-box"><i class="fa-regular fa-comments"></i></div>
+            <h3>Introduction</h3>
+            <p>4-5 minutes. General questions about yourself, your home, work, studies, and interests. Keep answers natural and conversational.</p>
+          </div>
+        </article>
+
+        <!-- Part 2 -->
+        <article class="format-card">
+          <div class="part-number">02</div>
+          <div class="card-content">
+            <div class="icon-box"><i class="fa-solid fa-microphone-lines"></i></div>
+            <h3>The Long Turn</h3>
+            <p>3-4 minutes. You get a cue card with a topic. You have 1 minute to prepare and 2 minutes to speak.</p>
+          </div>
+        </article>
+
+        <!-- Part 3 -->
+        <article class="format-card">
+          <div class="part-number">03</div>
+          <div class="card-content">
+            <div class="icon-box"><i class="fa-solid fa-chess-knight"></i></div>
+            <h3>Discussion</h3>
+            <p>4-5 minutes. Abstract questions connected to Part 2. Requires deeper analysis, opinions, and speculation.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Content Split: Topics vs Strategy -->
+    <section class="container">
+      <div class="split-section">
+        
+        <!-- Common Topics Column -->
+        <div class="info-block">
+          <h3><i class="fa-solid fa-list-ul" style="color:var(--primary);"></i> Common Topics</h3>
+          <p style="margin-bottom: 20px; color:var(--text-muted);">While you cannot predict the exact question, these themes appear frequently:</p>
+          <div class="topic-list">
+            <span class="topic-pill">Education</span>
+            <span class="topic-pill">Work & Career</span>
+            <span class="topic-pill">Hometown</span>
+            <span class="topic-pill">Family & Friends</span>
+            <span class="topic-pill">Technology</span>
+            <span class="topic-pill">Environment</span>
+            <span class="topic-pill">Travel</span>
+            <span class="topic-pill">Hobbies</span>
+            <span class="topic-pill">Food & Culture</span>
+            <span class="topic-pill">Sports</span>
+          </div>
+        </div>
+
+        <!-- Strategy Column -->
+        <div class="info-block">
+          <h3><i class="fa-solid fa-wand-magic-sparkles" style="color:var(--accent);"></i> Fluency Strategies</h3>
+          <p style="margin-bottom: 24px; color:var(--text-muted);">How to score high without sounding robotic.</p>
+          <ul class="strategy-list">
+            <li>
+              <strong>Don't Memorize</strong>
+              <span>Examiners spot scripts instantly. Focus on structures and vocabulary, not word-for-word answers.</span>
+            </li>
+            <li>
+              <strong>Extend Your Answers</strong>
+              <span>Never answer with just "Yes" or "No." Use the A.R.E. method: Answer, Reason, Example.</span>
+            </li>
+            <li>
+              <strong>Use Fillers Naturally</strong>
+              <span>Words like "Well...", "Let me think...", or "That's an interesting question" give you time to think.</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="container">
+      <div class="cta-box">
+        <h2>Need Practice?</h2>
+        <p>The best way to improve is with real-time feedback. Book a mock speaking test with our certified trainers.</p>
+        <a href="#" class="btn">
+          Book a Mock Test <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2023 Renaissance Education. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

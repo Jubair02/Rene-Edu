@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visa Application Guidelines · Renaissance Education</title>
+  <meta name="description" content="A practical visa application checklist and evidence guide for international students applying to study abroad.">
+  
+  <!-- Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Icons: FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* --- CSS Variables (Consistent Branding) --- */
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1e40af;
+      --secondary: #0f172a;
+      --accent: #f59e0b;
+      --success: #10b981;
+      --bg-body: #f8fafc;
+      --bg-card: #ffffff;
+      --text-main: #334155;
+      --text-muted: #64748b;
+      --radius-lg: 20px;
+      --radius-md: 12px;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+      --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      --border: #e2e8f0;
+      --whatsapp: #25D366;
+      --transition: all 0.3s ease;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { text-decoration: none; transition: var(--transition); }
+    ul { list-style: none; }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* --- Header --- */
+    header {
+      padding: 24px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--secondary);
+      letter-spacing: -0.02em;
+    }
+
+    .back-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .back-link:hover { color: var(--primary); transform: translateX(-3px); }
+
+    /* --- Hero --- */
+    .hero {
+      padding: 80px 0 50px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 5vw, 3.5rem);
+      font-weight: 800;
+      color: var(--secondary);
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 24px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    /* --- Requirement Checklist Grid --- */
+    .section-title {
+      font-size: 1.75rem;
+      color: var(--secondary);
+      margin-bottom: 32px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    
+    .section-title i {
+      color: var(--primary);
+      font-size: 1.4rem;
+    }
+
+    .requirements-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+      margin-bottom: 80px;
+    }
+
+    .req-item {
+      background: var(--bg-card);
+      padding: 32px 24px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      text-align: center;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .req-item:hover {
+      transform: translateY(-5px);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-lg);
+    }
+
+    /* Visual Check Circle */
+    .check-circle {
+      width: 48px;
+      height: 48px;
+      background: #f0fdf4;
+      color: var(--success);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 1.2rem;
+    }
+
+    .req-item h3 {
+      font-size: 1.1rem;
+      color: var(--secondary);
+      margin-bottom: 8px;
+    }
+
+    /* --- Documentation & Interview Section (Split Layout) --- */
+    .split-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      margin-bottom: 80px;
+    }
+
+    .info-card {
+      background: var(--bg-card);
+      padding: 40px;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border);
+    }
+
+    .info-card h2 {
+      font-size: 1.5rem;
+      color: var(--secondary);
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    .doc-list li {
+      margin-bottom: 20px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .doc-list li i {
+      color: var(--primary);
+      margin-top: 4px;
+    }
+
+    .doc-list strong {
+      display: block;
+      color: var(--secondary);
+      margin-bottom: 4px;
+    }
+
+    .interview-box {
+      background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%);
+      border: 1px solid #bfdbfe;
+    }
+
+    .interview-badge {
+      display: inline-block;
+      background: #dbeafe;
+      color: var(--primary-dark);
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 4px;
+      margin-bottom: 16px;
+    }
+
+    /* --- CTA Section --- */
+    .cta-container {
+      background: var(--secondary);
+      border-radius: 24px;
+      padding: 50px;
+      text-align: center;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Decorative circle background */
+    .cta-container::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -10%;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(37,99,235,0.3) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .cta-content { position: relative; z-index: 2; }
+
+    .cta-container h2 { font-size: 2rem; margin-bottom: 12px; }
+    .cta-container p { color: #94a3b8; margin-bottom: 32px; }
+
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--whatsapp);
+      color: white;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 1rem;
+      box-shadow: 0 4px 14px 0 rgba(37, 211, 102, 0.3);
+    }
+
+    .btn-whatsapp:hover {
+      background: #1ebc57;
+      transform: translateY(-2px);
+    }
+
+    /* --- Footer --- */
+    footer {
+      text-align: center;
+      padding: 40px 0;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .split-layout { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 2.2rem; }
+      .info-card { padding: 30px 20px; }
+      .cta-container { padding: 40px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-inner">
+      <div class="brand">Renaissance Education</div>
+      <a href="/blog.html" class="back-link">
+        <i class="fa-solid fa-arrow-left"></i> Back to Blog
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="container hero">
+      <h1>Visa Application Guidelines</h1>
+      <p>Secure your spot abroad. Follow this practical checklist and evidence guide to ensure your application is clear, complete, and approved.</p>
+    </section>
+
+    <!-- Requirements Grid -->
+    <section class="container">
+      <div class="section-title">
+        <i class="fa-solid fa-clipboard-check"></i>
+        <h2>Common Requirements</h2>
+      </div>
+
+      <div class="requirements-grid">
+        <!-- Item 1 -->
+        <div class="req-item">
+          <div class="check-circle"><i class="fa-solid fa-check"></i></div>
+          <h3>Valid Passport</h3>
+          <p style="font-size:0.9rem; color:var(--text-muted);">Must be valid for the duration of your intended stay.</p>
+        </div>
+        
+        <!-- Item 2 -->
+        <div class="req-item">
+          <div class="check-circle"><i class="fa-solid fa-check"></i></div>
+          <h3>Acceptance Letter</h3>
+          <p style="font-size:0.9rem; color:var(--text-muted);">Official letter from a recognized educational institution.</p>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="req-item">
+          <div class="check-circle"><i class="fa-solid fa-check"></i></div>
+          <h3>Proof of Funds</h3>
+          <p style="font-size:0.9rem; color:var(--text-muted);">Bank statements showing you can cover tuition and living costs.</p>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="req-item">
+          <div class="check-circle"><i class="fa-solid fa-check"></i></div>
+          <h3>Language Tests</h3>
+          <p style="font-size:0.9rem; color:var(--text-muted);">IELTS, TOEFL, or PTE results if applicable.</p>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="req-item">
+          <div class="check-circle"><i class="fa-solid fa-check"></i></div>
+          <h3>Completed Forms</h3>
+          <p style="font-size:0.9rem; color:var(--text-muted);">Duly filled visa application forms and recent photos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Documentation & Interview Split -->
+    <section class="container">
+      <div class="split-layout">
+        
+        <!-- Documentation Card -->
+        <article class="info-card">
+          <h2><i class="fa-regular fa-file-lines" style="color:var(--accent); margin-right:10px;"></i> Documentation Tips</h2>
+          <ul class="doc-list">
+            <li>
+              <i class="fa-solid fa-layer-group"></i>
+              <div>
+                <strong>Organize Clearly</strong>
+                <span style="font-size:0.9rem; color:var(--text-muted);">Use a folder or PDF binder. Label every file distinctly (e.g., "Bank_Statement_Jan2023").</span>
+              </div>
+            </li>
+            <li>
+              <i class="fa-solid fa-language"></i>
+              <div>
+                <strong>Certified Translations</strong>
+                <span style="font-size:0.9rem; color:var(--text-muted);">If your documents are not in English, ensure they are translated by a certified authority.</span>
+              </div>
+            </li>
+            <li>
+              <i class="fa-solid fa-pen-fancy"></i>
+              <div>
+                <strong>Cover Letter</strong>
+                <span style="font-size:0.9rem; color:var(--text-muted);">Include a professional letter explaining your study plan and intent to return home (if required).</span>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Interview Prep Card -->
+        <article class="info-card interview-box">
+          <span class="interview-badge">Interview Prep</span>
+          <h2>Ace the Interview</h2>
+          <p style="margin-bottom:20px; color:var(--text-muted);">Be confident and honest. The officer just wants to verify you are a genuine student.</p>
+          <ul class="doc-list">
+            <li>
+              <i class="fa-solid fa-comment-dots"></i>
+              <div>
+                <strong>Study Goals</strong>
+                <span style="font-size:0.9rem; color:var(--text-muted);">Be ready to explain why you chose this specific course and university.</span>
+              </div>
+            </li>
+            <li>
+              <i class="fa-solid fa-plane-departure"></i>
+              <div>
+                <strong>Post-Study Intent</strong>
+                <span style="font-size:0.9rem; color:var(--text-muted);">Have a clear plan for how your education benefits your career back home.</span>
+              </div>
+            </li>
+            <li>
+              <i class="fa-solid fa-folder-open"></i>
+              <div>
+                <strong>Originals</strong>
+                <span style="font-size:0.9rem; color:var(--text-muted);">Always bring original documents to the interview as a backup.</span>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="container" style="margin-bottom:80px;">
+      <div class="cta-container">
+        <div class="cta-content">
+          <h2>Need a Document Check?</h2>
+          <p>Don't risk rejection due to a technical error. Let our experts review your file before you submit.</p>
+          <a href="#" class="btn-whatsapp">
+            <i class="fa-brands fa-whatsapp"></i> Request Consultation
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2023 Renaissance Education. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

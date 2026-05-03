@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educational Counseling | Renaissance Education</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- Brand Theme Variables --- */
+        :root {
+            --primary: #0f3460; /* Deep Royal Blue */
+            --secondary: #e94560; /* Vibrant Red */
+            --gold: #d4af37; /* Gold */
+            --text-dark: #1e293b;
+            --text-gray: #64748b;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+            --shadow: 0 10px 30px rgba(0,0,0,0.08);
+            --radius: 12px;
+            --container: 1200px;
+            --transition: all 0.3s ease;
+        }
+
+        /* --- Reset & Base --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; color: var(--text-dark); background-color: var(--white); line-height: 1.7; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; color: var(--primary); line-height: 1.3; }
+        a { text-decoration: none; color: inherit; transition: var(--transition); }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; border-radius: var(--radius); }
+
+        /* --- Utilities --- */
+        .container { max-width: var(--container); margin: 0 auto; padding: 0 20px; }
+        .btn { padding: 14px 32px; border-radius: 50px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; border: none; transition: var(--transition); }
+        .btn-primary { background-color: var(--secondary); color: white; }
+        .btn-primary:hover { background-color: #c0354c; transform: translateY(-3px); box-shadow: 0 10px 20px rgba(233, 69, 96, 0.3); }
+        .section-padding { padding: 100px 0; }
+        .section-title { text-align: center; margin-bottom: 60px; }
+        .section-title h2 { font-size: 2.5rem; margin-bottom: 15px; }
+        .section-title p { color: var(--text-gray); max-width: 600px; margin: 0 auto; }
+        .text-gold { color: var(--gold); }
+        .highlight-text { background: rgba(212, 175, 55, 0.1); padding: 0 5px; border-radius: 4px; }
+
+        /* --- Navigation (Consistent) --- */
+        header { background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 20px rgba(0,0,0,0.05); padding: 15px 0; }
+        .nav-wrapper { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 700; color: var(--primary); display: flex; align-items: center; gap: 8px; }
+        .nav-links { display: flex; gap: 30px; }
+        .nav-links a { font-weight: 500; color: var(--text-dark); font-size: 0.95rem; }
+        .nav-links a:hover { color: var(--secondary); }
+        .mobile-toggle { display: none; font-size: 1.5rem; cursor: pointer; color: var(--primary); }
+
+        /* --- Counseling Hero --- */
+        .counseling-hero { padding: 100px 0; background: var(--bg-light); }
+        .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .hero-content h1 { font-size: 3.2rem; margin-bottom: 20px; }
+        .hero-content p { font-size: 1.1rem; color: var(--text-gray); margin-bottom: 30px; }
+        .check-list li { margin-bottom: 12px; display: flex; align-items: center; gap: 10px; font-weight: 500; }
+        .check-list i { color: var(--secondary); }
+
+        /* --- Why Counseling Grid --- */
+        .benefits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .benefit-card { padding: 30px; border-left: 4px solid var(--primary); background: white; box-shadow: var(--shadow); border-radius: var(--radius); }
+        .benefit-card h3 { font-family: 'Inter', sans-serif; font-weight: 700; margin-bottom: 15px; }
+        .benefit-card p { font-size: 0.95rem; color: var(--text-gray); }
+
+        /* --- The Process (3 Steps) --- */
+        .process-flow { display: flex; justify-content: space-between; position: relative; margin-top: 40px; flex-wrap: wrap; gap: 30px; }
+        .process-flow::before { content: ''; position: absolute; top: 40px; left: 50px; right: 50px; height: 2px; background: #e2e8f0; z-index: 0; }
+        .flow-step { position: relative; z-index: 1; flex: 1; text-align: center; min-width: 250px; }
+        .step-circle { width: 80px; height: 80px; background: white; border: 2px solid var(--primary); color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.5rem; font-weight: 700; transition: 0.3s; }
+        .flow-step:hover .step-circle { background: var(--primary); color: white; border-color: var(--primary); }
+        .flow-step h4 { margin-bottom: 10px; font-family: 'Inter', sans-serif; }
+
+        /* --- Meet The Team --- */
+        .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .team-card { text-align: center; background: white; padding: 30px 20px; border-radius: var(--radius); box-shadow: var(--shadow); transition: 0.3s; }
+        .team-card:hover { transform: translateY(-10px); }
+        .team-img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin: 0 auto 20px; border: 3px solid var(--gold); }
+        .team-card h4 { font-family: 'Inter', sans-serif; font-size: 1.1rem; margin-bottom: 5px; }
+        .team-role { color: var(--secondary); font-size: 0.9rem; font-weight: 600; margin-bottom: 15px; display: block; }
+        .social-mini a { color: var(--text-gray); margin: 0 5px; }
+        .social-mini a:hover { color: var(--primary); }
+
+        /* --- FAQ Section --- */
+        .faq-container { max-width: 800px; margin: 0 auto; }
+        .faq-item { background: white; margin-bottom: 15px; border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+        .faq-question { padding: 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 600; font-family: 'Inter', sans-serif; }
+        .faq-question i { color: var(--gold); transition: 0.3s; }
+        .faq-answer { padding: 0 20px; max-height: 0; overflow: hidden; transition: max-height 0.3s ease; color: var(--text-gray); font-size: 0.95rem; }
+        .faq-answer p { padding-bottom: 20px; }
+        .faq-item.active .faq-answer { max-height: 200px; } /* Adjust based on content */
+        .faq-item.active .faq-question i { transform: rotate(180deg); }
+
+        /* --- Booking Section --- */
+        .booking-section { background: var(--primary); color: white; padding: 80px 0; text-align: center; }
+        .booking-section h2 { color: white; margin-bottom: 15px; }
+        .booking-form { max-width: 500px; margin: 40px auto 0; background: white; padding: 40px; border-radius: var(--radius); box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
+        .form-group { margin-bottom: 20px; text-align: left; }
+        .form-control { width: 100%; padding: 14px; border: 1px solid #e2e8f0; border-radius: 8px; font-family: inherit; }
+        .form-control:focus { outline: none; border-color: var(--primary); }
+
+        /* --- Footer (Simplified) --- */
+        footer { background: #0b2545; color: #cbd5e1; padding: 60px 0 20px; text-align: center; }
+        .footer-logo { font-family: 'Playfair Display', serif; color: white; font-size: 1.8rem; margin-bottom: 10px; display: inline-block; }
+
+        /* --- Responsive --- */
+        @media (max-width: 992px) {
+            .hero-grid { grid-template-columns: 1fr; text-align: center; }
+            .check-list { display: inline-block; text-align: left; }
+            .process-flow::before { display: none; }
+            .flow-step { margin-bottom: 30px; }
+        }
+        @media (max-width: 768px) {
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: white; flex-direction: column; padding: 20px; box-shadow: var(--shadow); }
+            .nav-links.active { display: flex; }
+            .mobile-toggle { display: block; }
+            .hero-content h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container nav-wrapper">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-graduation-cap" style="color: var(--gold);"></i> Renaissance Education
+            </a>
+            <div class="mobile-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#" class="text-gold" style="font-weight: 700;">Counseling</a></li>
+                <li><a href="#">Destinations</a></li>
+                <li><a href="#">Visa Services</a></li>
+                <li><a href="#book-now" class="btn btn-primary" style="padding: 10px 20px; border-radius: 6px;">Book Session</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="counseling-hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span style="color: var(--secondary); font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Educational Counseling</span>
+                <h1>Find the Right Path for Your Career</h1>
+                <p>Our expert counselors analyze your academic profile and career aspirations to recommend the perfect university and country. Stop guessing and start planning.</p>
+                <ul class="check-list">
+                    <li><i class="fa-solid fa-circle-check"></i> Personalized Career Mapping</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Profile Strength Analysis</li>
+                    <li><i class="fa-solid fa-circle-check"></i> University Shortlisting</li>
+                </ul>
+                <div style="margin-top: 30px;">
+                    <a href="#book-now" class="btn btn-primary">Start Assessment</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://picsum.photos/seed/counseling/600/500" alt="Counselor helping a student">
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Counseling Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why You Need a Counselor?</h2>
+                <p>Navigating the ocean of international education alone can be overwhelming. We act as your compass.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <h3><i class="fa-solid fa-lightbulb text-gold"></i> Clarity & Direction</h3>
+                    <p>Many students are confused between majors. We use psychometric tools to align your degree with your personality and future job market.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3><i class="fa-solid fa-shield-halved text-gold"></i> Avoid Mistakes</h3>
+                    <p>A wrong application leads to rejection. We ensure your documents, SOP, and application strategy are error-free.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3><i class="fa-solid fa-coins text-gold"></i> Financial Planning</h3>
+                    <p>We help you find universities that fit your budget and identify scholarship opportunities you might have missed.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3><i class="fa-solid fa-clock text-gold"></i> Save Time</h3>
+                    <p>Don't spend weeks researching. Our database allows us to shortlist the best options for you within hours.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Counseling Process -->
+    <section class="section-padding" style="background-color: var(--bg-light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>How Counseling Works</h2>
+                <p>Our 3-step roadmap to your dream university.</p>
+            </div>
+            <div class="process-flow">
+                <div class="flow-step">
+                    <div class="step-circle">1</div>
+                    <h4>Profile Assessment</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-gray);">We review your grades, IELTS score, budget, and career goals.</p>
+                </div>
+                <div class="flow-step">
+                    <div class="step-circle">2</div>
+                    <h4>Strategy Meeting</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-gray);">We present a curated list of 5-8 universities and discuss the roadmap.</p>
+                </div>
+                <div class="flow-step">
+                    <div class="step-circle">3</div>
+                    <h4>Execution</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-gray);">We begin the application and visa process with a clear timeline.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet The Team -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Meet Our Expert Counselors</h2>
+                <p>Highly trained professionals who have placed 1000+ students.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <img src="https://picsum.photos/seed/counselor1/200/200" alt="Counselor" class="team-img">
+                    <h4>Sarah Johnson</h4>
+                    <span class="team-role">UK & Europe Specialist</span>
+                    <div class="social-mini">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <img src="https://picsum.photos/seed/counselor2/200/200" alt="Counselor" class="team-img">
+                    <h4>Rahim Uddin</h4>
+                    <span class="team-role">USA & Canada Specialist</span>
+                    <div class="social-mini">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <img src="https://picsum.photos/seed/counselor3/200/200" alt="Counselor" class="team-img">
+                    <h4>David Smith</h4>
+                    <span class="team-role">Australia Specialist</span>
+                    <div class="social-mini">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section-padding" style="background-color: var(--bg-light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Common questions about our counseling service.</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Is the educational counseling service free?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We offer a free initial 30-minute consultation to assess your profile and suggest potential countries and universities. Detailed application support may have service charges.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do I need my IELTS score before visiting?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No, not necessarily. You can visit us even if you haven't taken the exam. We can guide you on the score requirements for your target universities.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Can you help with scholarships?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. Our counselors actively look for universities that offer merit-based scholarships and help you prepare strong applications to secure them.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking CTA Section -->
+    <section id="book-now" class="booking-section">
+        <div class="container">
+            <h2>Ready to Plan Your Future?</h2>
+            <p>Book a session with our senior counselors today.</p>
+            
+            <div class="booking-form">
+                <form onsubmit="event.preventDefault(); alert('Session Request Sent!');">
+                    <div class="form-group">
+                        <label style="display:block; margin-bottom:5px; color:var(--text-dark);">Full Name</label>
+                        <input type="text" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label style="display:block; margin-bottom:5px; color:var(--text-dark);">Phone Number</label>
+                        <input type="tel" class="form-control" placeholder="Mobile Number" required>
+                    </div>
+                    <div class="form-group">
+                        <label style="display:block; margin-bottom:5px; color:var(--text-dark);">Preferred Country</label>
+                        <select class="form-control">
+                            <option>United Kingdom</option>
+                            <option>USA</option>
+                            <option>Canada</option>
+                            <option>Australia</option>
+                            <option>Not Sure / Need Help</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Book Free Session</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <a href="#" class="footer-logo">
+                <i class="fa-solid fa-graduation-cap"></i> Renaissance Education
+            </a>
+            <p>Road 29, House 409, Level 5/A, DOHS Mohakhali, Dhaka</p>
+            <div style="margin: 20px 0; display: flex; justify-content: center; gap: 15px;">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <p style="font-size: 0.8rem; opacity: 0.7;">&copy; 2023 Renaissance Educare. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for FAQ and Mobile Menu -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileToggle = document.querySelector('.mobile-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        mobileToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // FAQ Accordion
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                // Close other open items
+                faqItems.forEach(otherItem => {
+                    if (otherItem !== item) otherItem.classList.remove('active');
+                });
+                // Toggle current item
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>

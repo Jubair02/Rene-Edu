@@ -1,0 +1,1197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Success Stories | Renaissance Educare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/footer.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1a7f64", // Renaissance Green
+              primaryLight: "#22a77f",
+              secondary: "#0056b3", // Educare Blue
+              secondaryLight: "#3182ce",
+              accent: "#f59e0b", // Orange accent from logo
+              cream: "#fafbf9",
+              slate: "#1e293b",
+            },
+            fontFamily: {
+              display: ["Playfair Display", "serif"],
+              body: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      :root {
+        --bg: #fafbf9;
+        --bg-body: #fafbf9;
+        --fg: #1e293b;
+        --muted: #64748b;
+        --primary: #1a7f64;
+        --primary-light: #22a77f;
+        --secondary: #0056b3;
+        --secondary-light: #3182ce;
+        --accent: #f59e0b;
+        --card: #ffffff;
+        --border: #e2e8f0;
+        --white: #ffffff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background: var(--bg);
+        color: var(--fg);
+        overflow-x: hidden;
+      }
+
+      .font-display {
+        font-family: "Playfair Display", serif;
+      }
+
+      /* Hero Pattern */
+      .hero-pattern {
+        background:
+          radial-gradient(
+            ellipse at 20% 30%,
+            rgba(26, 127, 100, 0.08) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            ellipse at 80% 70%,
+            rgba(0, 86, 179, 0.08) 0%,
+            transparent 50%
+          ),
+          linear-gradient(180deg, #fafbf9 0%, #f5f7f5 100%);
+      }
+
+      /* Animations */
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+
+        to {
+          opacity: 1;
+        }
+      }
+
+      .animate-fade-in-up {
+        animation: fadeInUp 0.8s ease-out forwards;
+      }
+
+      .animate-fade-in {
+        animation: fadeIn 0.6s ease-out forwards;
+      }
+
+      .stagger-1 {
+        animation-delay: 0.1s;
+      }
+
+      .stagger-2 {
+        animation-delay: 0.2s;
+      }
+
+      .stagger-3 {
+        animation-delay: 0.3s;
+      }
+
+      .stagger-4 {
+        animation-delay: 0.4s;
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .story-card {
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .story-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 25px 50px -12px rgba(0, 86, 179, 0.15);
+      }
+
+      .story-card:hover .card-image {
+        transform: scale(1.05);
+      }
+
+      .card-image {
+        transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      /* Filters */
+      .filter-btn {
+        transition: all 0.3s ease;
+        position: relative;
+      }
+
+      .filter-btn::after {
+        content: "";
+        position: absolute;
+        bottom: -2px;
+        left: 50%;
+        width: 0;
+        height: 2px;
+        background: var(--primary);
+        transition: all 0.3s ease;
+        transform: translateX(-50%);
+      }
+
+      .filter-btn:hover::after,
+      .filter-btn.active::after {
+        width: 100%;
+      }
+
+      .filter-btn.active {
+        color: var(--primary);
+        font-weight: 600;
+      }
+
+      /* Badges & Buttons */
+      .visa-badge {
+        background: linear-gradient(
+          135deg,
+          var(--primary) 0%,
+          var(--primary-light) 100%
+        );
+        box-shadow: 0 4px 12px rgba(26, 127, 100, 0.3);
+      }
+
+      .btn-primary {
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s ease;
+        background-color: var(--primary);
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 30px rgba(26, 127, 100, 0.4);
+        background-color: var(--primary-light);
+      }
+
+      .btn-secondary {
+        background-color: var(--secondary);
+      }
+
+      .btn-secondary:hover {
+        box-shadow: 0 10px 30px rgba(0, 86, 179, 0.4);
+      }
+
+      /* Video Play Button */
+      .play-btn {
+        transition: all 0.3s ease;
+        background-color: var(--primary);
+      }
+
+      .video-card:hover .play-btn {
+        transform: scale(1.1);
+        background-color: var(--primary-light);
+      }
+
+      /* Stats */
+      .stat-number {
+        background: linear-gradient(
+          135deg,
+          var(--primary) 0%,
+          var(--secondary) 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      /* Featured Section */
+      .featured-gradient {
+        background: linear-gradient(
+          135deg,
+          rgba(0, 86, 179, 0.97) 0%,
+          rgba(26, 127, 100, 0.95) 100%
+        );
+      }
+
+      /* Responsive adjustments for logo */
+      .logo-img {
+        height: 45px;
+        width: auto;
+      }
+
+      @media (max-width: 640px) {
+        .logo-img {
+          height: 35px;
+        }
+      }
+
+      /* Reduced Motion */
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+
+      /* Focus States */
+      button:focus-visible,
+      a:focus-visible {
+        outline: 2px solid var(--primary);
+        outline-offset: 2px;
+
+       
+      }
+    </style>
+    <style>
+      footer {
+ padding-left: 100px;
+}
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar Placeholder -->
+    <div id="navbar-placeholder"></div>
+
+    <!-- Hero Section -->
+    <section class="hero-pattern relative min-h-[90vh] pt-24 flex items-center">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 relative z-10">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+          <div>
+            <p
+              class="text-primary font-semibold tracking-wider uppercase text-sm mb-4 animate-fade-in opacity-0"
+            >
+              Inspiring Journeys
+            </p>
+            <h1
+              class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-slate leading-tight mb-6 animate-fade-in-up opacity-0 stagger-1"
+            >
+              Our Students'<br />
+              <span class="text-secondary">Global Success</span><br />
+              Stories
+            </h1>
+            <p
+              class="text-lg sm:text-xl text-slate-600 leading-relaxed mb-8 max-w-xl animate-fade-in-up opacity-0 stagger-2"
+            >
+              Every success story is a testament to dedication, guidance, and
+              the right opportunities. Discover how we've helped students
+              transform their dreams into reality across the globe.
+            </p>
+            <div
+              class="flex flex-wrap gap-4 animate-fade-in-up opacity-0 stagger-3"
+            >
+              <a
+                href="#stories"
+                class="btn-secondary text-white font-semibold px-8 py-4 rounded-lg inline-flex items-center gap-2 shadow-lg"
+              >
+                Read Stories
+                <svg
+                  class="w-5 h-5"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </a>
+              <a href="share-story.html">
+                <button
+                  class="border-2 border-primary text-primary font-semibold px-8 py-4 rounded-lg hover:bg-primary hover:text-white transition-all duration-300"
+                >
+                  Share Your Story
+                </button>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Stats -->
+          <div
+            class="grid grid-cols-2 sm:grid-cols-3 gap-5 animate-fade-in-up opacity-0 stagger-4"
+          >
+            <div
+              class="bg-white rounded-2xl p-6 sm:p-8 shadow-lg border border-gray-100 hover:shadow-xl transition-shadow"
+            >
+              <div
+                class="text-3xl sm:text-4xl lg:text-5xl font-bold stat-number font-display mb-2"
+                data-target="500"
+              >
+                0
+              </div>
+              <p class="text-slate-500 text-sm sm:text-base font-medium">
+                Students Placed
+              </p>
+            </div>
+            <div
+              class="bg-white rounded-2xl p-6 sm:p-8 shadow-lg border border-gray-100 hover:shadow-xl transition-shadow"
+            >
+              <div
+                class="text-3xl sm:text-4xl lg:text-5xl font-bold stat-number font-display mb-2"
+                data-target="20"
+              >
+                0
+              </div>
+              <p class="text-slate-500 text-sm sm:text-base font-medium">
+                Countries
+              </p>
+            </div>
+            <div
+              class="bg-white rounded-2xl p-6 sm:p-8 shadow-lg border border-gray-100 hover:shadow-xl transition-shadow col-span-2 sm:col-span-1"
+            >
+              <div
+                class="text-3xl sm:text-4xl lg:text-5xl font-bold stat-number font-display mb-2"
+              >
+                <span data-target="95">0</span>%
+              </div>
+              <p class="text-slate-500 text-sm sm:text-base font-medium">
+                Visa Success
+              </p>
+            </div>
+            <div
+              class="bg-primary/5 rounded-2xl p-6 border border-primary/10 col-span-2 sm:col-span-3 text-center"
+            >
+              <p class="text-slate font-medium">
+                Trusted by students from
+                <span class="text-primary font-semibold">50+ institutions</span>
+                worldwide
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="absolute top-1/4 right-0 w-72 h-72 bg-secondary/5 rounded-full blur-3xl"
+      ></div>
+      <div
+        class="absolute bottom-0 left-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl"
+      ></div>
+    </section>
+
+    
+
+    <!-- Success Stories Grid -->
+    <section class="py-16 sm:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          id="stories-grid"
+          class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"
+        >
+          <!-- Rendered via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Story -->
+    <section class="py-16 sm:py-24 featured-gradient relative overflow-hidden">
+      <div class="absolute inset-0 opacity-10">
+        <div
+          class="absolute top-0 left-0 w-full h-full bg-[url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.4\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')]"
+        ></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-12 reveal">
+          <p
+            class="text-accent font-semibold tracking-wider uppercase text-sm mb-4"
+          >
+            Featured Journey
+          </p>
+          <h2
+            class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white"
+          >
+            Story of the Month
+          </h2>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-10 items-center reveal">
+          <div class="relative">
+            <div
+              class="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20"
+            >
+              <img
+                src="assets/success/image1.jpeg"
+                alt="Featured Student"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div
+              class="absolute -bottom-6 -right-6 bg-accent rounded-2xl p-6 shadow-xl border border-white/20"
+            >
+              <p class="text-white font-bold text-lg">Full Scholarship</p>
+              <p class="text-white/80 text-sm">$85,000 Value</p>
+            </div>
+          </div>
+
+          <div class="text-white">
+            <div class="flex items-center gap-3 mb-6">
+              <span
+                class="px-4 py-1.5 bg-white/20 text-white rounded-full text-sm font-medium"
+                >MBA</span
+              >
+              <span
+                class="px-4 py-1.5 bg-accent/80 text-white rounded-full text-sm font-medium"
+                >USA</span
+              >
+            </div>
+            <h3
+              class="font-display text-2xl sm:text-3xl lg:text-4xl font-bold mb-4"
+            >
+              Priya Sharma
+            </h3>
+            <p class="text-accent text-lg mb-6">
+              Stanford Graduate School of Business
+            </p>
+            <div class="space-y-4 text-white/80 leading-relaxed mb-8">
+              <p>
+                Priya came to us with a dream of pursuing an MBA at a top-tier
+                US university but faced multiple rejections. Her IELTS score of
+                6.5 and limited work experience seemed like barriers.
+              </p>
+              <p>
+                Our team worked with her intensively for 6 months. We helped her
+                retake IELTS (achieved 7.5), craft a compelling narrative, and
+                connected her with Stanford alumni for mentorship.
+              </p>
+            </div>
+            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/20">
+              <div>
+                <p class="text-2xl font-bold text-accent">7.5</p>
+                <p class="text-sm text-white/60">IELTS</p>
+              </div>
+              <div>
+                <p class="text-2xl font-bold text-accent">720</p>
+                <p class="text-sm text-white/60">GMAT</p>
+              </div>
+              <div>
+                <p class="text-2xl font-bold text-accent">$85K</p>
+                <p class="text-sm text-white/60">Scholarship</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Testimonials -->
+    <section class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 reveal">
+          <p
+            class="text-primary font-semibold tracking-wider uppercase text-sm mb-4"
+          >
+            Hear From Our Students
+          </p>
+          <h2
+            class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-slate"
+          >
+            Video Testimonials
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 reveal">
+          <div
+            class="video-card group relative rounded-2xl overflow-hidden cursor-pointer shadow-lg"
+            onclick="playVideo(this)"
+          >
+            <img
+              src="assets/success/image2.jpeg"
+              alt="Rahul Verma"
+              class="w-full aspect-video object-cover"
+            />
+            <div
+              class="absolute inset-0 bg-slate/40 group-hover:bg-slate/50 transition-colors flex items-center justify-center"
+            >
+              <div
+                class="play-btn w-16 h-16 rounded-full flex items-center justify-center shadow-lg"
+              >
+                <svg
+                  class="w-6 h-6 text-white ml-1"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-slate/80 to-transparent"
+            >
+              <p class="text-white font-semibold">Rahul Verma</p>
+              <p class="text-white/70 text-sm">University of Toronto</p>
+            </div>
+          </div>
+
+          <div
+            class="video-card group relative rounded-2xl overflow-hidden cursor-pointer shadow-lg"
+            onclick="playVideo(this)"
+          >
+            <img
+              src="assets/success/image3.jpeg"
+              alt="Ananya Singh"
+              class="w-full aspect-video object-cover"
+            />
+            <div
+              class="absolute inset-0 bg-slate/40 group-hover:bg-slate/50 transition-colors flex items-center justify-center"
+            >
+              <div
+                class="play-btn w-16 h-16 rounded-full flex items-center justify-center shadow-lg"
+              >
+                <svg
+                  class="w-6 h-6 text-white ml-1"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-slate/80 to-transparent"
+            >
+              <p class="text-white font-semibold">Ananya Singh</p>
+              <p class="text-white/70 text-sm">Imperial College London</p>
+            </div>
+          </div>
+
+          <div
+            class="video-card group relative rounded-2xl overflow-hidden cursor-pointer shadow-lg"
+            onclick="playVideo(this)"
+          >
+            <img
+              src="assets/success/image4.jpeg"
+              alt="Vikram Patel"
+              class="w-full aspect-video object-cover"
+            />
+            <div
+              class="absolute inset-0 bg-slate/40 group-hover:bg-slate/50 transition-colors flex items-center justify-center"
+            >
+              <div
+                class="play-btn w-16 h-16 rounded-full flex items-center justify-center shadow-lg"
+              >
+                <svg
+                  class="w-6 h-6 text-white ml-1"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </div>
+            </div>
+            <div
+              class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-slate/80 to-transparent"
+            >
+              <p class="text-white font-semibold">Vikram Patel</p>
+              <p class="text-white/70 text-sm">MIT, PhD CS</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before & After Section -->
+    <section class="py-16 sm:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 reveal">
+          <p
+            class="text-secondary font-semibold tracking-wider uppercase text-sm mb-4"
+          >
+            Transformation
+          </p>
+          <h2
+            class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-slate"
+          >
+            Before & After
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 reveal">
+          <!-- Before -->
+          <div
+            class="bg-white rounded-2xl p-8 border border-gray-200 shadow-md"
+          >
+            <div class="flex items-center gap-3 mb-6">
+              <div
+                class="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center text-red-500"
+              >
+                <svg
+                  class="w-6 h-6"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M6 18L18 6M6 6l12 12"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-display text-2xl font-bold text-slate-700">
+                Before
+              </h3>
+            </div>
+            <ul class="space-y-4 text-slate-600">
+              <li class="flex items-start gap-3">
+                <span class="text-red-400 mt-1">&#10007;</span> Confused about
+                country selection
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-red-400 mt-1">&#10007;</span> IELTS score 6.0
+                (below requirements)
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-red-400 mt-1">&#10007;</span> Rejected by 5
+                universities
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-red-400 mt-1">&#10007;</span> No scholarship
+                prospects
+              </li>
+            </ul>
+          </div>
+
+          <!-- After -->
+          <div
+            class="bg-gradient-to-br from-primary/5 to-secondary/5 rounded-2xl p-8 border border-primary/20 shadow-md"
+          >
+            <div class="flex items-center gap-3 mb-6">
+              <div
+                class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white"
+              >
+                <svg
+                  class="w-6 h-6"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  />
+                </svg>
+              </div>
+              <h3 class="font-display text-2xl font-bold text-primary">
+                After
+              </h3>
+            </div>
+            <ul class="space-y-4 text-slate font-medium">
+              <li class="flex items-start gap-3">
+                <span class="text-primary mt-1">&#10003;</span> Clear roadmap to
+                Top UK University
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-primary mt-1">&#10003;</span> IELTS improved
+                to 7.5
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-primary mt-1">&#10003;</span> Accepted at
+                University of Manchester
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="text-primary mt-1">&#10003;</span> Secured $25,000
+                Scholarship
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 sm:py-24 bg-white relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-12 reveal">
+          <p
+            class="text-primary font-semibold tracking-wider uppercase text-sm mb-4"
+          >
+            Our Impact
+          </p>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate">
+            Numbers That Speak
+          </h2>
+        </div>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+          <div class="text-center p-6 bg-slate-50 rounded-2xl shadow-sm">
+            <div
+              class="text-4xl sm:text-5xl font-bold font-display stat-number mb-2"
+            >
+              <span class="counter" data-target="1000">0</span>+
+            </div>
+            <p class="text-slate-600 font-medium">Students Guided</p>
+          </div>
+          <div class="text-center p-6 bg-slate-50 rounded-2xl shadow-sm">
+            <div
+              class="text-4xl sm:text-5xl font-bold font-display stat-number mb-2"
+            >
+              <span class="counter" data-target="300">0</span>+
+            </div>
+            <p class="text-slate-600 font-medium">Universities</p>
+          </div>
+          <div class="text-center p-6 bg-slate-50 rounded-2xl shadow-sm">
+            <div
+              class="text-4xl sm:text-5xl font-bold font-display stat-number mb-2"
+            >
+              <span class="counter" data-target="95">0</span>%
+            </div>
+            <p class="text-slate-600 font-medium">Visa Success</p>
+          </div>
+          <div class="text-center p-6 bg-slate-50 rounded-2xl shadow-sm">
+            <div
+              class="text-4xl sm:text-5xl font-bold font-display stat-number mb-2"
+            >
+              <span class="counter" data-target="10">0</span>+
+            </div>
+            <p class="text-slate-600 font-medium">Years Exp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 sm:py-24 featured-gradient relative">
+      <div
+        class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 reveal"
+      >
+        <h2
+          class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6"
+        >
+          Ready To Start Your<br /><span class="text-accent"
+            >Success Story?</span
+          >
+        </h2>
+        <p class="text-white/70 text-lg sm:text-xl mb-10 max-w-2xl mx-auto">
+          Join thousands of students who transformed their dreams into reality.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a
+            href="#"
+            class="btn-primary text-white font-semibold px-8 py-4 rounded-lg text-lg inline-flex items-center justify-center gap-2 shadow-lg"
+          >
+            Apply Now
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M17 8l4 4m0 0l-4 4m4-4H3"
+              />
+            </svg>
+          </a>
+          <a
+            href="#"
+            class="border-2 border-white/30 text-white font-semibold px-8 py-4 rounded-lg text-lg hover:bg-white/10 transition-all inline-flex items-center justify-center"
+          >
+            Book Free Consultation
+          </a>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <!-- Video Modal -->
+    <div
+      id="videoModal"
+      class="fixed inset-0 bg-slate/90 backdrop-blur-sm z-50 hidden items-center justify-center p-4"
+    >
+      <div class="relative w-full max-w-4xl">
+        <button
+          onclick="closeVideoModal()"
+          class="absolute -top-12 right-0 text-white hover:text-accent transition-colors"
+        >
+          <svg
+            class="w-8 h-8"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M6 18L18 6M6 6l12 12"
+            />
+          </svg>
+        </button>
+        <div
+          class="aspect-video bg-slate-800 rounded-2xl flex items-center justify-center text-white"
+        >
+          Video Placeholder
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script>
+      // Data
+      const studentStories = [
+        {
+          id: 1,
+          name: "Tonny Khan",
+          photo:
+            "assets/success/image1.jpeg",
+          destination: "UK",
+          country: "uk",
+          university: "University of Manchester",
+          program: "MSc Business Management",
+          degree: "master",
+          year: "2024",
+          story:
+            "From a small town in Gujarat to Manchester! Renaissance helped me improve my IELTS from 6.0 to 7.5. Secured a 50% scholarship.",
+          visaApproved: true,
+        },
+        {
+          id: 2,
+          name: "RAbu Arham Bhuyian",
+          photo:
+            "assets/success/image2.jpeg",
+          destination: "Australia",
+          country: "Australia",
+          university: "Boston University",
+          program: "MS Computer Science",
+          degree: "master",
+          year: "2024",
+          story:
+            "Dreams do come true! Got into my dream university with a $30,000 scholarship. The team's guidance on GRE prep was exceptional.",
+          visaApproved: true,
+        },
+        {
+          id: 3,
+          name: "Abu Arha Bhuyian",
+          photo:
+            "assets/success/image3.jpeg",
+          destination: "Australia",
+          country: "canada",
+          university: "University of Toronto",
+          program: "BSc Psychology",
+          degree: "bachelor",
+          year: "2023",
+          story:
+            "As a first-time study abroad applicant, I was nervous. Renaissance made the entire process seamless. Visa approved in 2 weeks!",
+          visaApproved: true,
+        },
+        {
+          id: 4,
+          name: "Jisan",
+          photo:
+            "assets/success/image4.jpeg",
+          destination: "UK",
+          country: "australia",
+          university: "University of Melbourne",
+          program: "PhD Biotechnology",
+          degree: "phd",
+          year: "2024",
+          story:
+            "Secured a fully-funded PhD position with a stipend. The research proposal guidance from Renaissance was game-changing.",
+          visaApproved: true,
+        },
+        {
+          id: 5,
+          name: "Md. Jisan Mia",
+          photo:
+            "assets/success/image5.jpeg",
+          destination: "USA",
+          country: "usa",
+          university: "Columbia University",
+          program: "MPH Public Health",
+          degree: "master",
+          year: "2024",
+          story:
+            "From medical background to Columbia! Renaissance helped me pivot careers and secure admission to an Ivy League.",
+          visaApproved: true,
+        },
+        {
+          id: 6,
+          name: "Niaz Ahmed Bhuiyan",
+          photo:
+            "assets/success/image6.jpeg",
+          destination: "USA",
+          country: "usa",
+          university: "Imperial College London",
+          program: "MEng Mechanical Eng",
+          degree: "master",
+          year: "2023",
+          story:
+            "Imperial was always my dream. Renaissance's alumni mentorship connected me with current students, making the difference.",
+          visaApproved: true,
+        },
+        {
+          id: 7,
+          name: "Neha Sharma",
+          photo:
+            "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=400&h=400&fit=crop",
+          destination: "Canada",
+          country: "canada",
+          university: "McGill University",
+          program: "Bachelor of Commerce",
+          degree: "bachelor",
+          year: "2024",
+          story:
+            "Got accepted to McGill with a CAD 15,000 entrance scholarship. The interview preparation sessions were incredibly helpful.",
+          visaApproved: true,
+        },
+        {
+          id: 8,
+          name: "Vikram Joshi",
+          photo:
+            "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop",
+          destination: "Australia",
+          country: "australia",
+          university: "Monash University",
+          program: "MBA",
+          degree: "master",
+          year: "2024",
+          story:
+            "Career transformation at 32! Renaissance helped me craft a compelling narrative for my MBA after 10 years in corporate.",
+          visaApproved: true,
+        },
+        {
+          id: 9,
+          name: "Isha Gupta",
+          photo:
+            "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&h=400&fit=crop",
+          destination: "USA",
+          country: "usa",
+          university: "Stanford University",
+          program: "PhD AI",
+          degree: "phd",
+          year: "2024",
+          story:
+            "Stanford PhD with full funding! The research statement workshops and faculty connection strategy were invaluable.",
+          visaApproved: true,
+        },
+      ];
+
+      let currentCountryFilter = "all";
+      let currentDegreeFilter = "all";
+
+      // Render Stories
+      function renderStories() {
+        const grid = document.getElementById("stories-grid");
+        grid.innerHTML = "";
+
+        const filtered = studentStories.filter(
+          (s) =>
+            (currentCountryFilter === "all" ||
+              s.country === currentCountryFilter) &&
+            (currentDegreeFilter === "all" || s.degree === currentDegreeFilter),
+        );
+
+        filtered.forEach((story, index) => {
+          const card = document.createElement("article");
+          card.className =
+            "story-card bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100 reveal";
+          card.style.animationDelay = `${index * 0.05}s`;
+
+          card.innerHTML = `
+          <div class="relative overflow-hidden">
+            <img src="${story.photo}" alt="${story.name}" class="card-image w-full aspect-square object-cover">
+            ${story.visaApproved ? `<div class="visa-badge absolute top-4 right-4 px-3 py-1 rounded-full text-white text-xs font-semibold flex items-center gap-1"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Visa Approved</div>` : ""}
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-3">
+              <span class="px-3 py-1 bg-secondary/10 text-secondary rounded-full text-xs font-medium">${story.destination}</span>
+              <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-medium capitalize">${story.degree}</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-slate mb-1">${story.name}</h3>
+            <p class="text-primary font-medium text-sm mb-1">${story.university}</p>
+            <p class="text-slate-400 text-sm mb-4">${story.program}</p>
+            <p class="text-slate-600 text-sm leading-relaxed">${story.story}</p>
+          </div>
+        `;
+          grid.appendChild(card);
+        });
+        observeElements();
+      }
+
+      // Filters
+      function initializeFilters() {
+        document.querySelectorAll("[data-filter]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            document
+              .querySelectorAll("[data-filter]")
+              .forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+            currentCountryFilter = btn.dataset.filter;
+            renderStories();
+          });
+        });
+        document.querySelectorAll(".degree-filter").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            document
+              .querySelectorAll(".degree-filter")
+              .forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+            currentDegreeFilter = btn.dataset.degree;
+            renderStories();
+          });
+        });
+      }
+
+      // Scroll Reveal
+      function observeElements() {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) entry.target.classList.add("active");
+            });
+          },
+          { threshold: 0.1 },
+        );
+        document
+          .querySelectorAll(".reveal")
+          .forEach((el) => observer.observe(el));
+      }
+
+      // Counters
+      function animateCounters() {
+        document.querySelectorAll(".counter").forEach((counter) => {
+          const target = +counter.dataset.target;
+          const duration = 2000;
+          const start = performance.now();
+          const step = (t) => {
+            const progress = Math.min((t - start) / duration, 1);
+            const ease = 1 - Math.pow(1 - progress, 4);
+            counter.textContent = Math.floor(ease * target);
+            if (progress < 1) requestAnimationFrame(step);
+            else counter.textContent = target;
+          };
+          const observer = new IntersectionObserver(
+            (entries) => {
+              if (entries[0].isIntersecting) {
+                requestAnimationFrame(step);
+                observer.disconnect();
+              }
+            },
+            { threshold: 0.5 },
+          );
+          observer.observe(counter);
+        });
+      }
+
+      // Hero Stats (simple loop)
+      function animateHeroStats() {
+        document
+          .querySelectorAll("[data-target]:not(.counter)")
+          .forEach((el) => {
+            const target = +el.dataset.target;
+            if (isNaN(target)) return;
+            let current = 0;
+            const increment = target / 50;
+            const timer = setInterval(() => {
+              current += increment;
+              if (current >= target) {
+                el.textContent = target;
+                clearInterval(timer);
+              } else {
+                el.textContent = Math.floor(current);
+              }
+            }, 40);
+          });
+      }
+
+      // Video Modal
+      function playVideo() {
+        document.getElementById("videoModal").classList.remove("hidden");
+        document.getElementById("videoModal").classList.add("flex");
+        document.body.style.overflow = "hidden";
+      }
+      function closeVideoModal() {
+        document.getElementById("videoModal").classList.add("hidden");
+        document.getElementById("videoModal").classList.remove("flex");
+        document.body.style.overflow = "";
+      }
+      document.getElementById("videoModal").addEventListener("click", (e) => {
+        if (e.target.id === "videoModal") closeVideoModal();
+      });
+
+      // Init
+      document.addEventListener("DOMContentLoaded", () => {
+        initializeFilters();
+        renderStories();
+        observeElements();
+        animateCounters();
+        setTimeout(animateHeroStats, 300);
+      });
+
+      // Navbar fetch
+      fetch("navbar.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("navbar-placeholder").innerHTML = data;
+          if (typeof window.initNavbar === "function") window.initNavbar();
+        })
+        .catch((error) => console.log("Navbar not loaded:", error));
+
+      
+    </script>
+    <script>
+      // Footer fetch
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer-placeholder").innerHTML = data;
+        })
+        .catch((error) => console.log("Footer not loaded:", error));
+    </script>
+  </body>
+</html>

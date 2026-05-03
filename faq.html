@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FAQ · Renaissance Education</title>
+    <meta
+      name="description"
+      content="Find answers to common questions about studying abroad, visas, costs, and IELTS requirements."
+    />
+
+    <!-- Fonts & Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/footer.css" />
+    <style>
+      :root {
+        --primary: #2563eb;
+        --primary-dark: #1d4ed8;
+        --primary-light: #3b82f6;
+        --accent: #0d9488;
+        --accent-light: #14b8a6;
+        --bg-body: #fafbfc;
+        --bg-card: #ffffff;
+        --text-main: #1e293b;
+        --text-muted: #64748b;
+        --text-light: #94a3b8;
+        --border: #e2e8f0;
+        --border-light: #f1f5f9;
+        --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+        --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+        --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.1);
+        --radius: 16px;
+        --radius-lg: 24px;
+        --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family:
+          "DM Sans",
+          system-ui,
+          -apple-system,
+          sans-serif;
+        background-color: var(--bg-body);
+        color: var(--text-main);
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      /* Background Pattern */
+      body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background:
+          radial-gradient(
+            ellipse 80% 50% at 20% -10%,
+            rgba(37, 99, 235, 0.08) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            ellipse 60% 40% at 80% 10%,
+            rgba(13, 148, 136, 0.06) 0%,
+            transparent 50%
+          );
+        pointer-events: none;
+        z-index: -1;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      /* --- Navbar --- */
+      .navbar {
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(20px);
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        padding: 16px 0;
+        border-bottom: 1px solid rgba(102, 126, 234, 0.1);
+      }
+
+      .nav-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+        transition: all 0.3s ease;
+      }
+
+      .brand-logo {
+        height: 50px;
+        width: auto;
+        max-width: 250px;
+        object-fit: contain;
+        transition:
+          transform 0.3s ease,
+          filter 0.3s ease;
+      }
+
+      .brand:hover .brand-logo {
+        transform: scale(1.02);
+        filter: drop-shadow(0 4px 12px rgba(102, 126, 234, 0.2));
+      }
+
+      .btn-back {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 24px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: #ffffff;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 500;
+        font-size: 15px;
+        transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+      }
+
+      .btn-back i {
+        font-size: 16px;
+        transition: transform 0.3s ease;
+      }
+
+      .btn-back:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 25px rgba(102, 126, 234, 0.4);
+        background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+      }
+
+      .btn-back:hover i {
+        transform: translateX(-4px);
+      }
+
+      .btn-back span {
+        display: inline;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .brand-logo {
+          height: 40px;
+          max-width: 200px;
+        }
+
+        .btn-back {
+          padding: 10px 20px;
+          font-size: 14px;
+        }
+
+        .btn-back span {
+          display: none;
+        }
+
+        .btn-back i {
+          font-size: 18px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .navbar {
+          padding: 12px 0;
+        }
+
+        .brand-logo {
+          height: 35px;
+        }
+
+        .btn-back {
+          padding: 8px 16px;
+        }
+      }
+
+      /* Hero Section */
+      .hero {
+        padding: 80px 0 60px;
+        text-align: center;
+        position: relative;
+      }
+
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: linear-gradient(
+          135deg,
+          rgba(37, 99, 235, 0.1) 0%,
+          rgba(13, 148, 136, 0.1) 100%
+        );
+        padding: 8px 20px;
+        border-radius: 100px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--primary);
+        margin-bottom: 24px;
+        border: 1px solid rgba(37, 99, 235, 0.15);
+      }
+
+      .hero h1 {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(2.5rem, 6vw, 4rem);
+        font-weight: 800;
+        margin: 0 0 20px;
+        color: var(--text-main);
+        letter-spacing: -0.03em;
+        line-height: 1.1;
+      }
+
+      .hero h1 span {
+        background: linear-gradient(
+          135deg,
+          var(--primary) 0%,
+          var(--accent) 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .hero p {
+        font-size: 1.15rem;
+        color: var(--text-muted);
+        max-width: 600px;
+        margin: 0 auto;
+        line-height: 1.7;
+      }
+
+      /* Search Box */
+      .search-wrapper {
+        position: relative;
+        max-width: 500px;
+        margin: 40px auto 0;
+      }
+
+      .search-wrapper input {
+        width: 100%;
+        padding: 18px 24px 18px 50px;
+        border: 2px solid var(--border);
+        border-radius: 100px;
+        font-size: 1rem;
+        font-family: inherit;
+        transition: var(--transition);
+        outline: none;
+        background: white;
+        box-shadow: var(--shadow-sm);
+      }
+
+      .search-wrapper input:focus {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+      }
+
+      .search-wrapper i {
+        position: absolute;
+        left: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--text-light);
+      }
+
+      /* FAQ Accordion Section */
+      .faq-section {
+        padding: 40px 0 80px;
+      }
+
+      .faq-category {
+        margin-bottom: 40px;
+      }
+
+      .faq-category-title {
+        font-family: "DM Sans", sans-serif;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--primary);
+        font-weight: 700;
+        margin-bottom: 16px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .faq-category-title::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: var(--border);
+      }
+
+      .accordion {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .accordion-item {
+        background: white;
+        border-radius: var(--radius);
+        border: 1px solid var(--border);
+        overflow: hidden;
+        transition: var(--transition);
+      }
+
+      .accordion-item:hover {
+        border-color: var(--primary-light);
+        box-shadow: var(--shadow-sm);
+      }
+
+      .accordion-header {
+        width: 100%;
+        background: none;
+        border: none;
+        padding: 24px 28px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        cursor: pointer;
+        text-align: left;
+        font-family: "DM Sans", sans-serif;
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--text-main);
+        transition: var(--transition);
+      }
+
+      .accordion-header:hover {
+        color: var(--primary);
+      }
+
+      .accordion-icon {
+        font-size: 1rem;
+        color: var(--text-muted);
+        transition: transform 0.3s ease;
+        background: var(--bg-body);
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        margin-left: 16px;
+      }
+
+      .accordion-item.active .accordion-icon {
+        transform: rotate(180deg);
+        background: var(--primary);
+        color: white;
+      }
+
+      .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        background: var(--bg-body);
+        transition: max-height 0.3s ease;
+      }
+
+      .accordion-content-inner {
+        padding: 24px 28px;
+        color: var(--text-muted);
+        line-height: 1.7;
+        border-top: 1px solid var(--border);
+        font-size: 1rem;
+      }
+
+      .accordion-content-inner ul {
+        margin-top: 10px;
+        padding-left: 20px;
+        list-style-type: disc;
+      }
+
+      .accordion-content-inner li {
+        margin-bottom: 6px;
+      }
+
+      /* CTA Block */
+      .cta-block {
+        background: linear-gradient(135deg, var(--text-main) 0%, #0f172a 100%);
+        padding: 60px 40px;
+        border-radius: var(--radius-lg);
+        text-align: center;
+        margin-bottom: 60px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .cta-block::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          ellipse 50% 50% at 20% 80%,
+          rgba(37, 99, 235, 0.2) 0%,
+          transparent 50%
+        );
+        pointer-events: none;
+      }
+
+      .cta-content {
+        position: relative;
+        z-index: 1;
+      }
+
+      .cta-block h2 {
+        font-family: "Playfair Display", serif;
+        font-size: 1.8rem;
+        color: white;
+        margin-bottom: 12px;
+      }
+
+      .cta-block p {
+        color: rgba(255, 255, 255, 0.7);
+        margin-bottom: 28px;
+        max-width: 400px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .btn-white {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: white;
+        color: var(--primary);
+        padding: 14px 28px;
+        border-radius: 100px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: var(--transition);
+      }
+
+      .btn-white:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      /* --- Footer --- */
+      footer {
+        background-color: #0f172a;
+        color: #94a3b8;
+        padding: 80px 0 30px;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        margin-bottom: 50px;
+      }
+
+      .footer-col h4 {
+        color: var(--white);
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+        font-family: "DM Sans", sans-serif;
+      }
+
+      .footer-col p {
+        margin-bottom: 20px;
+        line-height: 1.7;
+      }
+
+      .footer-links li {
+        margin-bottom: 12px;
+      }
+      .footer-links a {
+        color: #94a3b8;
+      }
+      .footer-links a:hover {
+        color: var(--white);
+        padding-left: 5px;
+      }
+
+      .footer-socials {
+        display: flex;
+        gap: 16px;
+        font-size: 1.2rem;
+        margin-top: 20px;
+      }
+      .footer-socials a {
+        color: #94a3b8;
+        transition: var(--transition);
+      }
+      .footer-socials a:hover {
+        color: var(--white);
+      }
+
+      .newsletter-form {
+        display: flex;
+        margin-top: 15px;
+      }
+
+      .newsletter-form input {
+        flex: 1;
+        padding: 12px 16px;
+        border: none;
+        border-radius: 8px 0 0 8px;
+        background: rgba(255, 255, 255, 0.1);
+        color: white;
+        font-family: inherit;
+      }
+
+      .newsletter-form input::placeholder {
+        color: #cbd5e1;
+      }
+
+      .newsletter-form button {
+        background: var(--primary);
+        color: white;
+        border: none;
+        padding: 0 20px;
+        border-radius: 0 8px 8px 0;
+        cursor: pointer;
+        transition: background 0.3s;
+      }
+
+      .newsletter-form button:hover {
+        background: var(--primary-dark);
+      }
+
+      .footer-bottom {
+        text-align: center;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 30px;
+        font-size: 0.9rem;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .hero {
+          padding: 60px 0 40px;
+        }
+        .accordion-header {
+          padding: 18px 20px;
+          font-size: 1rem;
+        }
+        .accordion-content-inner {
+          padding: 18px 20px;
+        }
+        .cta-block {
+          padding: 40px 24px;
+        }
+        .btn-back span {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container nav-content">
+        <a href="index.html" class="brand">
+          <img
+            src="assets/Logo Renaincance Full 3.png"
+            alt="Renaissance Educare"
+            class="brand-logo"
+          />
+        </a>
+        <a href="index.html" class="btn-back">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span>Back to Home</span>
+        </a>
+      </div>
+    </nav>
+
+    <div class="container">
+      <!-- Hero -->
+      <header class="hero">
+        <div class="hero-badge">
+          <i class="fa-solid fa-circle-question"></i>
+          Help Center
+        </div>
+        <h1>Frequently Asked <span>Questions</span></h1>
+        <p>
+          Everything you need to know about studying abroad. Can't find the
+          answer you're looking for? Feel free to contact our team.
+        </p>
+
+        <div class="search-wrapper">
+          <i class="fa-solid fa-search"></i>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search questions..."
+          />
+        </div>
+      </header>
+
+      <!-- FAQ Section -->
+      <section class="faq-section" id="faqContainer">
+        <!-- Category: Admissions -->
+        <div class="faq-category">
+          <div class="faq-category-title">Admissions & Requirements</div>
+          <div class="accordion">
+            <div class="accordion-item">
+              <button class="accordion-header" onclick="toggleAccordion(this)">
+                <span>Is IELTS required for studying abroad?</span>
+                <div class="accordion-icon">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </div>
+              </button>
+              <div class="accordion-content">
+                <div class="accordion-content-inner">
+                  <p>
+                    In most cases, yes, an English proficiency test is required.
+                    IELTS is the most widely accepted, but universities also
+                    accept TOEFL, PTE, and Duolingo English Test.
+                  </p>
+                  <p>
+                    <strong>Exceptions:</strong> Some universities waive this
+                    requirement if your previous education was conducted
+                    entirely in English. We can help you identify these
+                    institutions.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header" onclick="toggleAccordion(this)">
+                <span>How long does the admission process take?</span>
+                <div class="accordion-icon">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </div>
+              </button>
+              <div class="accordion-content">
+                <div class="accordion-content-inner">
+                  <p>The timeline varies by country and university:</p>
+                  <ul>
+                    <li>
+                      <strong>UK:</strong> Offer letters within 2-4 weeks.
+                    </li>
+                    <li>
+                      <strong>USA:</strong> Can take 4-8 weeks depending on the
+                      intake.
+                    </li>
+                    <li><strong>Canada:</strong> Typically 4-6 weeks.</li>
+                  </ul>
+                  <p>
+                    We recommend starting the process at least 6-8 months before
+                    your intended intake to allow time for visas and logistics.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header" onclick="toggleAccordion(this)">
+                <span>What documents are required for admission?</span>
+                <div class="accordion-icon">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </div>
+              </button>
+              <div class="accordion-content">
+                <div class="accordion-content-inner">
+                  <p>While requirements vary, standard documents include:</p>
+                  <ul>
+                    <li>Academic transcripts and certificates.</li>
+                    <li>English proficiency test score (IELTS/TOEFL).</li>
+                    <li>Passport copy.</li>
+                    <li>Statement of Purpose (SOP).</li>
+                    <li>Letters of Recommendation (LOR).</li>
+                    <li>CV/Resume.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Finance -->
+        <div class="faq-category">
+          <div class="faq-category-title">Costs & Scholarships</div>
+          <div class="accordion">
+            <div class="accordion-item">
+              <button class="accordion-header" onclick="toggleAccordion(this)">
+                <span>How much does it cost to study abroad?</span>
+                <div class="accordion-icon">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </div>
+              </button>
+              <div class="accordion-content">
+                <div class="accordion-content-inner">
+                  <p>
+                    Costs depend heavily on the country and course. Here is an
+                    approximate range for tuition fees per year:
+                  </p>
+                  <ul>
+                    <li>
+                      <strong>Bangladesh:</strong> BDT 50,000 - 5,00,000
+                      (Private Universities)
+                    </li>
+                    <li><strong>India:</strong> INR 2,00,000 - 10,00,000</li>
+                    <li><strong>USA:</strong> $15,000 - $45,000 USD</li>
+                    <li><strong>UK:</strong> £12,000 - £25,000 GBP</li>
+                    <li>
+                      <strong>Germany:</strong> Low or zero tuition (public
+                      universities), living costs ~€10,000/year.
+                    </li>
+                  </ul>
+                  <p>
+                    We help you find budget-friendly options and scholarships.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header" onclick="toggleAccordion(this)">
+                <span>Who can be a sponsor for my studies?</span>
+                <div class="accordion-icon">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </div>
+              </button>
+              <div class="accordion-content">
+                <div class="accordion-content-inner">
+                  <p>
+                    A sponsor is someone who agrees to cover your tuition and
+                    living expenses. Acceptable sponsors usually include:
+                  </p>
+                  <ul>
+                    <li>Parents (most preferred by embassies).</li>
+                    <li>Siblings.</li>
+                    <li>Spouse.</li>
+                    <li>
+                      Close relatives (Uncle/Aunt) - often require a notarized
+                      sponsorship affidavit.
+                    </li>
+                  </ul>
+                  <p>
+                    The sponsor must provide proof of funds (bank statements)
+                    and income source.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header" onclick="toggleAccordion(this)">
+                <span
+                  >Are scholarships available for international students?</span
+                >
+                <div class="accordion-icon">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </div>
+              </button>
+              <div class="accordion-content">
+                <div class="accordion-content-inner">
+                  <p>
+                    Yes! Many universities offer scholarships ranging from 10%
+                    to 100% tuition waiver based on academic merit. Countries
+                    like the UK and Australia have specific government
+                    scholarships (like Chevening or Australia Awards). We assist
+                    students in identifying and applying for these
+                    opportunities.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Visa -->
+        <div class="faq-category">
+          <div class="faq-category-title">Visa & Travel</div>
+          <div class="accordion">
+            <div class="accordion-item">
+              <button class="accordion-header" onclick="toggleAccordion(this)">
+                <span>Can I work while studying?</span>
+                <div class="accordion-icon">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </div>
+              </button>
+              <div class="accordion-content">
+                <div class="accordion-content-inner">
+                  <p>
+                    Most countries allow international students to work
+                    part-time:
+                  </p>
+                  <ul>
+                    <li>
+                      <strong>UK:</strong> Up to 20 hours per week during term
+                      time.
+                    </li>
+                    <li>
+                      <strong>USA:</strong> On-campus employment up to 20 hours;
+                      limited off-campus options.
+                    </li>
+                    <li>
+                      <strong>Canada:</strong> Up to 20 hours per week
+                      off-campus.
+                    </li>
+                    <li>
+                      <strong>Australia:</strong> Up to 48 hours per fortnight
+                      (recently updated).
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header" onclick="toggleAccordion(this)">
+                <span>What if my visa gets rejected?</span>
+                <div class="accordion-icon">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </div>
+              </button>
+              <div class="accordion-content">
+                <div class="accordion-content-inner">
+                  <p>
+                    We have a 98% success rate, but rejections can happen due to
+                    document discrepancies. If rejected, we analyze the refusal
+                    letter, rectify the issues (financial proofs, intent, etc.),
+                    and assist with a fresh application or appeal process.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Block -->
+      <div class="cta-block">
+        <div class="cta-content">
+          <h2>Still have questions?</h2>
+          <p>
+            Can't find the answer you're looking for? Our team is just a click
+            away.
+          </p>
+          <a href="index.html#contact" class="btn-white">
+            <i class="fa-solid fa-headset"></i> Contact Support
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script>
+      // Navbar Scroll
+      const navbar = document.getElementById("navbar");
+      window.addEventListener("scroll", () => {
+        if (window.pageYOffset > 50) navbar.classList.add("scrolled");
+        else navbar.classList.remove("scrolled");
+      });
+
+      // Accordion Logic
+      function toggleAccordion(button) {
+        const item = button.parentElement;
+        const content = item.querySelector(".accordion-content");
+        const isActive = item.classList.contains("active");
+
+        // Close all others
+        document.querySelectorAll(".accordion-item").forEach((otherItem) => {
+          if (otherItem !== item) {
+            otherItem.classList.remove("active");
+            otherItem.querySelector(".accordion-content").style.maxHeight =
+              null;
+          }
+        });
+
+        // Toggle current
+        if (isActive) {
+          item.classList.remove("active");
+          content.style.maxHeight = null;
+        } else {
+          item.classList.add("active");
+          content.style.maxHeight = content.scrollHeight + "px";
+        }
+      }
+
+      // Search Functionality
+      const searchInput = document.getElementById("searchInput");
+      searchInput.addEventListener("input", (e) => {
+        const term = e.target.value.toLowerCase();
+        const items = document.querySelectorAll(".accordion-item");
+        const categories = document.querySelectorAll(".faq-category");
+
+        items.forEach((item) => {
+          const text = item.textContent.toLowerCase();
+          if (text.includes(term)) {
+            item.style.display = "block";
+          } else {
+            item.style.display = "none";
+          }
+        });
+      });
+
+      // Footer fetch
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer-placeholder").innerHTML = data;
+        })
+        .catch((error) => console.log("Footer not loaded:", error));
+    </script>
+  </body>
+</html>

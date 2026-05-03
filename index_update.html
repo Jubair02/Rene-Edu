@@ -1,0 +1,1314 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Renaissance Education | Best Study Abroad Consultants in Bangladesh
+    </title>
+
+    <!-- Resource Hints for Faster Networking -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome (Async Loading for Speed) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      media="print"
+      onload="this.media = 'all'"
+    />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+
+    <!-- ========================================= -->
+    <!-- NEW: TAILWIND CSS & CUSTOM NAVBAR STYLES  -->
+    <!-- ========================================= -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"DM Sans"', 'sans-serif'], // Using your existing font
+            },
+            colors: {
+              primary: '#0f4c81', // Academic Blue matching your theme
+              secondary: '#3b82f6',
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      /* --- Glassmorphism & Navbar Overrides --- */
+      header {
+        /* Ensure glass effect overrides external CSS */
+        background-color: rgba(255, 255, 255, 0.9) !important; 
+        backdrop-filter: blur(12px) !important;
+        -webkit-backdrop-filter: blur(12px) !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+      }
+
+      /* --- Dropdown Animations --- */
+      .nav-dropdown {
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(10px);
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+      .group:hover .nav-dropdown {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+      .nav-item:hover .nav-arrow {
+        transform: rotate(180deg);
+        transition: transform 0.3s ease;
+      }
+
+      /* --- Link Hover Underline --- */
+      .nav-link {
+        position: relative;
+      }
+      .nav-link::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: 4px;
+        left: 50%;
+        background-color: #3b82f6;
+        transition: all 0.3s ease;
+        transform: translateX(-50%);
+      }
+      .nav-link:hover::after {
+        width: 80%;
+      }
+
+      /* --- Mobile Menu & Accordion --- */
+      .mobile-menu {
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease-in-out, opacity 0.3s ease-in-out;
+      }
+      .mobile-menu.open {
+        max-height: 500px;
+        opacity: 1;
+      }
+      .accordion-content {
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out, opacity 0.3s ease-out, margin 0.3s ease;
+      }
+      .accordion-content.show {
+        max-height: 200px;
+        opacity: 1;
+        margin-top: 0.5rem;
+      }
+
+      /* --- Smooth Scroll --- */
+      html { scroll-behavior: smooth; }
+    </style>
+    <!-- ========================================= -->
+    <!-- END NEW STYLES                             -->
+    <!-- ========================================= -->
+
+  </head>
+  <body>
+
+    <!-- ========================================= -->
+    <!-- NEW NAVBAR HTML START                     -->
+    <!-- ========================================= -->
+    <header
+      class="sticky top-0 z-50 transition-all duration-300 shadow-sm"
+      id="navbar"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          <!-- Logo -->
+          <div class="flex-shrink-0">
+            <a href="#" class="flex items-center">
+              <!-- Using your existing logo link -->
+              <img
+                src="https://z-cdn-media.chatglm.cn/files/f5ad76fc-5ffa-4e91-a40b-284d0301cce8.png?auth_key=1872613682-a0314c0b2d3c43e1a79eb0e2aa86c067-0-31542bdf9fd2688b259b319c0541fdbf"
+                alt="Renaissance Educare"
+                class="h-10 w-auto transition-transform duration-300 hover:scale-105"
+              />
+            </a>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="hidden lg:flex items-center space-x-1">
+            <!-- Home -->
+            <a
+              href="#"
+              class="nav-link relative px-4 py-2 text-slate-700 font-medium hover:text-primary transition-colors"
+              >Home</a
+            >
+
+            <!-- About Dropdown -->
+            <div class="nav-item relative group">
+              <button
+                class="nav-link relative px-4 py-2 text-slate-700 font-medium hover:text-primary transition-colors flex items-center gap-1"
+              >
+                About
+                <svg
+                  class="nav-arrow w-4 h-4 transition-transform duration-300"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+              <div
+                class="nav-dropdown absolute left-0 mt-3 w-56 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-gray-100 py-2 z-50"
+              >
+                <a href="#" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">About Us</a>
+                <a href="#" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">Mission & Vision</a>
+                <a href="#" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">Why Choose Us</a>
+                <a href="#" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">Our Team</a>
+              </div>
+            </div>
+
+            <!-- Services Dropdown -->
+            <div class="nav-item relative group">
+              <button
+                class="nav-link relative px-4 py-2 text-slate-700 font-medium hover:text-primary transition-colors flex items-center gap-1"
+              >
+                Services
+                <svg
+                  class="nav-arrow w-4 h-4 transition-transform duration-300"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <div
+                class="nav-dropdown absolute left-0 mt-3 w-60 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-gray-100 py-2 z-50"
+              >
+                <a href="#services" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">Study Abroad Consultation</a>
+                <a href="#" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">IELTS Preparation</a>
+                <a href="#" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">University Admission</a>
+                <a href="#" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">Visa Processing</a>
+                <a href="#" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">Scholarship Guidance</a>
+              </div>
+            </div>
+
+            <!-- Destinations Dropdown -->
+            <div class="nav-item relative group">
+              <button
+                class="nav-link relative px-4 py-2 text-slate-700 font-medium hover:text-primary transition-colors flex items-center gap-1"
+              >
+                Destinations
+                <svg
+                  class="nav-arrow w-4 h-4 transition-transform duration-300"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <div
+                class="nav-dropdown absolute left-0 mt-3 w-48 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-gray-100 py-2 z-50"
+              >
+                <a href="Destinations/uk.html" class="flex items-center gap-2 px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">UK</a>
+                <a href="Destinations/usa.html" class="flex items-center gap-2 px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">USA</a>
+                <a href="Destinations/canada.html" class="flex items-center gap-2 px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">Canada</a>
+                <a href="Destinations/australia.html" class="flex items-center gap-2 px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">Australia</a>
+                <a href="#" class="flex items-center gap-2 px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">Europe</a>
+              </div>
+            </div>
+
+            <!-- Success Dropdown -->
+            <div class="nav-item relative group">
+              <button
+                class="nav-link relative px-4 py-2 text-slate-700 font-medium hover:text-primary transition-colors flex items-center gap-1"
+              >
+                Success
+                <svg
+                  class="nav-arrow w-4 h-4 transition-transform duration-300"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <div
+                class="nav-dropdown absolute left-0 mt-3 w-48 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-gray-100 py-2 z-50"
+              >
+                <a href="#testimonials" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">Testimonials</a>
+                <a href="#gallery-preview" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">Gallery</a>
+              </div>
+            </div>
+
+            <!-- Blog -->
+            <a href="#blog-preview" class="nav-link relative px-4 py-2 text-slate-700 font-medium hover:text-primary transition-colors">Blog</a>
+
+            <!-- Resources Dropdown -->
+            <div class="nav-item relative group">
+              <button
+                class="nav-link relative px-4 py-2 text-slate-700 font-medium hover:text-primary transition-colors flex items-center gap-1"
+              >
+                Resources
+                <svg
+                  class="nav-arrow w-4 h-4 transition-transform duration-300"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <div
+                class="nav-dropdown absolute left-0 mt-3 w-48 bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-gray-100 py-2 z-50"
+              >
+                <a href="#" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">FAQ</a>
+                <a href="#" class="block px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors">IELTS Tips</a>
+              </div>
+            </div>
+
+             <!-- Social Dropdown -->
+            <div class="nav-item relative group">
+              <button
+                class="nav-link relative px-4 py-2 text-slate-700 font-medium hover:text-primary transition-colors flex items-center gap-1"
+              >
+                Social
+                <svg
+                  class="nav-arrow w-4 h-4"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+              <div
+                class="nav-dropdown absolute left-0 mt-2 w-44 bg-white rounded-xl shadow-xl border border-gray-100 py-2 z-50"
+              >
+                <a
+                  href="#"
+                  class="flex items-center gap-2 px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors"
+                >
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                    />
+                  </svg>
+                  Facebook
+                </a>
+                <a
+                  href="#"
+                  class="flex items-center gap-2 px-5 py-2.5 text-sm text-slate-600 hover:bg-primary/5 hover:text-primary transition-colors"
+                >
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                    />
+                  </svg>
+                  LinkedIn
+                </a>
+              </div>
+            </div>
+
+
+
+            
+
+            <!-- Contact -->
+            <a href="#contact" class="nav-link relative px-4 py-2 text-slate-700 font-medium hover:text-primary transition-colors">Contact</a>
+          </nav>
+
+
+          <!-- Mobile Menu Button -->
+          <div class="lg:hidden">
+            <button
+              id="mobileMenuBtn"
+              class="p-2 rounded-lg text-slate-600 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all"
+            >
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <div id="mobileMenu" class="mobile-menu lg:bg-white border-t border-gray-100 shadow-xl bg-white">
+        <div class="px-4 py-2 space-y-1">
+          <a href="#" class="block px-4 py-3 rounded-lg text-slate-700 font-medium hover:bg-primary/5">Home</a>
+
+          <!-- Mobile Accordions (Simplified for brevity, keeping core structure) -->
+          <div class="mobile-accordion">
+            <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center px-4 py-3 rounded-lg text-slate-700 font-medium hover:bg-primary/5">
+              About <svg class="w-5 h-5 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </button>
+            <div class="accordion-content hidden pl-4 space-y-1 bg-gray-50/50 rounded-lg">
+              <a href="#" class="block px-4 py-2 text-sm text-slate-600 hover:text-primary">About Us</a>
+              <a href="#" class="block px-4 py-2 text-sm text-slate-600 hover:text-primary">Mission & Vision</a>
+            </div>
+          </div>
+
+          <div class="mobile-accordion">
+            <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center px-4 py-3 rounded-lg text-slate-700 font-medium hover:bg-primary/5">
+              Services <svg class="w-5 h-5 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </button>
+            <div class="accordion-content hidden pl-4 space-y-1 bg-gray-50/50 rounded-lg">
+               <a href="#services" class="block px-4 py-2 text-sm text-slate-600 hover:text-primary">All Services</a>
+               <a href="#" class="block px-4 py-2 text-sm text-slate-600 hover:text-primary">IELTS Prep</a>
+            </div>
+          </div>
+
+          <div class="mobile-accordion">
+            <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center px-4 py-3 rounded-lg text-slate-700 font-medium hover:bg-primary/5">
+              Destinations <svg class="w-5 h-5 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+            </button>
+            <div class="accordion-content hidden pl-4 space-y-1 bg-gray-50/50 rounded-lg">
+              <a href="Destinations/uk.html" class="block px-4 py-2 text-sm text-slate-600 hover:text-primary">UK</a>
+              <a href="Destinations/usa.html" class="block px-4 py-2 text-sm text-slate-600 hover:text-primary">USA</a>
+              <a href="Destinations/canada.html" class="block px-4 py-2 text-sm text-slate-600 hover:text-primary">Canada</a>
+              <a href="Destinations/australia.html" class="block px-4 py-2 text-sm text-slate-600 hover:text-primary">Australia</a>
+            </div>
+          </div>
+
+          <a href="#contact" class="block px-4 py-3 rounded-lg text-slate-700 font-medium hover:bg-primary/5">Contact</a>
+          
+          <div class="pt-6 pb-2">
+            <a href="#contact" class="flex items-center justify-center gap-2 bg-primary text-white font-semibold px-6 py-3 rounded-lg w-full shadow-lg">
+              Apply Now <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- ========================================= -->
+    <!-- NEW NAVBAR HTML END                       -->
+    <!-- ========================================= -->
+
+    <!-- Hero Section with Video -->
+    <section id="hero" class="hero">
+      <video
+        class="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        poster="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1280&q=80"
+      >
+        <source src="assets/Hero_video.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-globe"></i> UK • USA • CANADA • AUSTRALIA
+        </div>
+
+        <!-- Updated H1 for Typewriter -->
+        <h1>
+          <span id="typewriter-text"></span
+          ><span class="typewriter-cursor"></span>
+        </h1>
+
+        <!-- Paragraph and Buttons need IDs/Classes for JS triggers -->
+        <p id="hero-subtitle">
+          Expert guidance for university admissions, visa processing, and career
+          counseling. Let us help you achieve your dreams of studying abroad.
+        </p>
+        <div class="hero-buttons" id="hero-btns">
+          <a href="#contact" class="btn btn-primary">Book Free Consultation</a>
+          <a href="#services" class="btn btn-outline">Explore Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding">
+      <div class="container">
+        <div class="section-header fade-up">
+          <h2>What We Offer</h2>
+          <p>
+            Comprehensive support tailored to your academic and career goals.
+          </p>
+        </div>
+        <div class="services-grid">
+          <!-- Card 1: Career Counseling -->
+          <div class="service-card fade-up">
+            <img
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=600"
+              alt="Career Counseling"
+              class="service-bg-img"
+            />
+            <div class="service-overlay"></div>
+            <div class="service-content">
+              <div class="service-icon">
+                <i class="fa-solid fa-comments"></i>
+              </div>
+              <h3>Career Counseling</h3>
+              <p>
+                Expert advice to map your academic path and align it with future
+                career trends.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2: University Selection -->
+          <div class="service-card fade-up" style="transition-delay: 0.1s">
+            <img
+              src="https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=600"
+              alt="University"
+              class="service-bg-img"
+            />
+            <div class="service-overlay"></div>
+            <div class="service-content">
+              <div class="service-icon">
+                <i class="fa-solid fa-building-columns"></i>
+              </div>
+              <h3>University Selection</h3>
+              <p>
+                Find the perfect institution tailored to your profile and
+                preferences.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3: Admission Support -->
+          <div class="service-card fade-up" style="transition-delay: 0.2s">
+            <img
+              src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=600"
+              alt="Admission"
+              class="service-bg-img"
+            />
+            <div class="service-overlay"></div>
+            <div class="service-content">
+              <div class="service-icon">
+                <i class="fa-solid fa-file-signature"></i>
+              </div>
+              <h3>Admission Support</h3>
+              <p>
+                End-to-end handling of applications to ensure error-free
+                submissions.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 4: Visa Assistance -->
+          <div class="service-card fade-up" style="transition-delay: 0.3s">
+            <img
+              src="assets/Visa Assistance.jpg"
+              alt="Visa"
+              class="service-bg-img"
+            />
+            <div class="service-overlay"></div>
+            <div class="service-content">
+              <div class="service-icon">
+                <i class="fa-solid fa-passport"></i>
+              </div>
+              <h3>Visa Assistance</h3>
+              <p>
+                Specialized support for visa applications and interview
+                preparation.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 5: Scholarship Guidance -->
+          <div class="service-card fade-up" style="transition-delay: 0.4s">
+            <img
+              src="assets/Scholarship Guidance.jpg"
+              alt="Scholarship"
+              class="service-bg-img"
+            />
+            <div class="service-overlay"></div>
+            <div class="service-content">
+              <div class="service-icon">
+                <i class="fa-solid fa-hand-holding-dollar"></i>
+              </div>
+              <h3>Scholarship Guidance</h3>
+              <p>
+                Identify opportunities and secure financial aid for your
+                studies.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 6: Pre-Departure Briefing -->
+          <div class="service-card fade-up" style="transition-delay: 0.5s">
+            <img
+              src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=600"
+              alt="Travel"
+              class="service-bg-img"
+            />
+            <div class="service-overlay"></div>
+            <div class="service-content">
+              <div class="service-icon">
+                <i class="fa-solid fa-plane-departure"></i>
+              </div>
+              <h3>Pre-Departure Briefing</h3>
+              <p>
+                Prepare for your new life with travel tips and accommodation
+                advice.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="section-padding destinations">
+      <div class="container">
+        <div class="section-header fade-up">
+          <h2>Study Destinations</h2>
+          <p>Explore world-class education systems across the globe.</p>
+        </div>
+        <div class="destination-grid">
+          <!-- UK Card linked to uk.html -->
+          <a
+            href="Destinations/uk.html"
+            class="dest-card fade-up"
+            style="text-decoration: none; color: inherit"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600&q=80"
+              alt="UK"
+            />
+            <div class="dest-overlay">
+              <h3>UK</h3>
+              <p>Historic universities & rich heritage.</p>
+            </div>
+          </a>
+
+          <!-- USA Card linked to usa.html -->
+          <a
+            href="Destinations/usa.html"
+            class="dest-card fade-up"
+            style="
+              text-decoration: none;
+              color: inherit;
+              transition-delay: 0.1s;
+            "
+          >
+            <img
+              src="https://images.unsplash.com/photo-1485738422979-f5c462d49f74?w=600&q=80"
+              alt="USA"
+            />
+            <div class="dest-overlay">
+              <h3>USA</h3>
+              <p>Innovation & diverse opportunities.</p>
+            </div>
+          </a>
+
+          <!-- Canada Card linked to canada.html -->
+          <a
+            href="Destinations/canada.html"
+            class="dest-card fade-up"
+            style="
+              text-decoration: none;
+              color: inherit;
+              transition-delay: 0.2s;
+            "
+          >
+            <img
+              src="https://images.unsplash.com/photo-1517935706615-2717063c2225?w=600&q=80"
+              alt="Canada"
+            />
+            <div class="dest-overlay">
+              <h3>Canada</h3>
+              <p>Safe, welcoming & high quality life.</p>
+            </div>
+          </a>
+
+          <!-- Australia Card linked to australia.html -->
+          <a
+            href="Destinations/australia.html"
+            class="dest-card fade-up"
+            style="
+              text-decoration: none;
+              color: inherit;
+              transition-delay: 0.3s;
+            "
+          >
+            <img
+              src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?w=600&q=80"
+              alt="Australia"
+            />
+            <div class="dest-overlay">
+              <h3>Australia</h3>
+              <p>Vibrant cities & top research hubs.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="section-padding">
+      <div class="container">
+        <div class="section-header fade-up">
+          <h2>Our Process</h2>
+          <p>Simple steps to start your journey.</p>
+        </div>
+        <div class="process-steps">
+          <div class="step-item fade-up">
+            <div class="step-number">1</div>
+            <h3>Consult</h3>
+            <p>Assess your profile and goals.</p>
+          </div>
+          <div class="step-item fade-up" style="transition-delay: 0.1s">
+            <div class="step-number">2</div>
+            <h3>Apply</h3>
+            <p>Submit perfect applications.</p>
+          </div>
+          <div class="step-item fade-up" style="transition-delay: 0.2s">
+            <div class="step-number">3</div>
+            <h3>Visa</h3>
+            <p>Secure your entry clearance.</p>
+          </div>
+          <div class="step-item fade-up" style="transition-delay: 0.3s">
+            <div class="step-number">4</div>
+            <h3>Fly</h3>
+            <p>Begin your global journey.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Section (New) -->
+    <section id="blog-preview" class="section-padding blog-section">
+      <div class="container">
+        <div class="section-header fade-up">
+          <h2>Latest Articles</h2>
+          <p>Resources and tips to help you succeed.</p>
+        </div>
+        <div class="blog-grid">
+          <!-- Blog Card 1 -->
+          <a href="blog.html" class="blog-card fade-up">
+            <img
+              src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800&q=80"
+              alt="Student studying"
+              class="blog-card-img"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="blog-card-content">
+              <span class="blog-tag tag-ielts">IELTS</span>
+              <h3>Top IELTS Preparation Tips: The Ultimate Guide</h3>
+              <p>
+                Master the IELTS with our comprehensive study plan and expert
+                tips.
+              </p>
+              <div class="read-more">
+                Read Guide <i class="fa-solid fa-arrow-right"></i>
+              </div>
+            </div>
+          </a>
+          <!-- Blog Card 2 -->
+          <a
+            href="blog.html"
+            class="blog-card fade-up"
+            style="transition-delay: 0.1s"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1544085311-11a028465b03?w=600&q=80"
+              alt="Visa"
+              class="blog-card-img"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="blog-card-content">
+              <span class="blog-tag tag-visa">Visa</span>
+              <h3>Student Visa Application Guidelines</h3>
+              <p>Complete checklist and step-by-step application guidance.</p>
+              <div class="read-more">
+                View Guidelines <i class="fa-solid fa-arrow-right"></i>
+              </div>
+            </div>
+          </a>
+          <!-- Blog Card 3 -->
+          <a
+            href="blog.html"
+            class="blog-card fade-up"
+            style="transition-delay: 0.2s"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600&q=80"
+              alt="UK"
+              class="blog-card-img"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="blog-card-content">
+              <span class="blog-tag tag-country">Countries</span>
+              <h3>UK vs Canada: Where to Study?</h3>
+              <p>Compare tuition, work opportunities, and lifestyle.</p>
+              <div class="read-more">
+                Compare Now <i class="fa-solid fa-arrow-right"></i>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div style="text-align: center" class="fade-up">
+          <a href="blog.html" class="btn btn-secondary">View All Articles</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section (New) -->
+    <section id="gallery-preview" class="section-padding gallery-section">
+      <div class="container">
+        <div class="section-header fade-up">
+          <h2>Campus Life & Events</h2>
+          <p>A glimpse into student life around the world.</p>
+        </div>
+        <div class="gallery-grid-preview">
+          <div class="gallery-item-preview fade-up">
+            <img
+              src="https://images.unsplash.com/photo-1607013407627-6ee814329547?q=80&w=964&auto=format&fit=crop"
+              alt="Graduation"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="gallery-overlay-preview">
+              <i class="fa-solid fa-expand"></i>
+            </div>
+          </div>
+          <div
+            class="gallery-item-preview fade-up"
+            style="transition-delay: 0.1s"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=600&q=80"
+              alt="Campus"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="gallery-overlay-preview">
+              <i class="fa-solid fa-expand"></i>
+            </div>
+          </div>
+          <div
+            class="gallery-item-preview fade-up"
+            style="transition-delay: 0.2s"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=600&q=80"
+              alt="Students"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="gallery-overlay-preview">
+              <i class="fa-solid fa-expand"></i>
+            </div>
+          </div>
+          <div
+            class="gallery-item-preview fade-up"
+            style="transition-delay: 0.3s"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?w=600&q=80"
+              alt="Success"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="gallery-overlay-preview">
+              <i class="fa-solid fa-expand"></i>
+            </div>
+          </div>
+          <div
+            class="gallery-item-preview fade-up"
+            style="transition-delay: 0.4s"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=600&q=80"
+              alt="Teamwork"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="gallery-overlay-preview">
+              <i class="fa-solid fa-expand"></i>
+            </div>
+          </div>
+          <div
+            class="gallery-item-preview fade-up"
+            style="transition-delay: 0.5s"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&q=80"
+              alt="Research"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="gallery-overlay-preview">
+              <i class="fa-solid fa-expand"></i>
+            </div>
+          </div>
+        </div>
+        <div style="text-align: center" class="fade-up">
+          <a href="gallery.html" class="btn btn-secondary"
+            >Explore Full Gallery</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section-padding testimonials">
+      <div class="container">
+        <div class="section-header fade-up">
+          <h2>Success Stories</h2>
+          <p>Hear from our students currently studying abroad.</p>
+        </div>
+        <div class="testimonial-grid">
+          <div class="testimonial-card fade-up">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p>
+              "Renaissance made my dream of studying in London a reality. The
+              team was supportive from day one."
+            </p>
+            <div class="student-info">
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80"
+                class="student-avatar"
+                alt="Student"
+                loading="lazy"
+                decoding="async"
+              />
+              <div>
+                <h4>Ahmed Rahman</h4>
+                <small>University of London, UK</small>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card fade-up" style="transition-delay: 0.1s">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <p>
+              "The guidance for my Canadian visa was exceptional. I got my
+              approval in just 3 weeks!"
+            </p>
+            <div class="student-info">
+              <img
+                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80"
+                class="student-avatar"
+                alt="Student"
+                loading="lazy"
+                decoding="async"
+              />
+              <div>
+                <h4>Sarah Islam</h4>
+                <small>University of Toronto, Canada</small>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card fade-up" style="transition-delay: 0.2s">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p>
+              "Professional and transparent. They handled everything from IELTS
+              prep to my flight booking."
+            </p>
+            <div class="student-info">
+              <img
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80"
+                class="student-avatar"
+                alt="Student"
+                loading="lazy"
+                decoding="async"
+              />
+              <div>
+                <h4>Michael Hossain</h4>
+                <small>Monash University, Australia</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+      <div class="container">
+        <div class="section-header fade-up">
+          <h2>Start Your Journey</h2>
+          <p>Book a free consultation today.</p>
+        </div>
+        <div class="contact-wrapper fade-up">
+          <div class="contact-info">
+            <h3>Contact Us</h3>
+            <p style="margin-bottom: 30px; opacity: 0.9">
+              We are here to answer any questions regarding your study abroad
+              plans.
+            </p>
+
+            <div class="info-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span
+                >Road 29, House 409, Level 5/A,<br />DOHS Mohakhali, Dhaka</span
+              >
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-phone"></i>
+              <span>+880 1685-583369<br />+880 1958-618222</span>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-envelope"></i>
+              <span>info@renaissanceeducare.com</span>
+            </div>
+
+            <div class="footer-socials" style="margin-top: 30px">
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <form
+              onsubmit="
+                event.preventDefault();
+                alert('Thank you! We will contact you shortly.');
+              "
+            >
+              <div class="form-group">
+                <label>Full Name</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input
+                  type="tel"
+                  class="form-control"
+                  placeholder="Enter your phone"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label>Preferred Destination</label>
+                <select class="form-control">
+                  <option>United Kingdom</option>
+                  <option>USA</option>
+                  <option>Canada</option>
+                  <option>Australia</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Message</label>
+                <textarea
+                  class="form-control"
+                  rows="4"
+                  placeholder="How can we help?"
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%">
+                Submit Request
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Mobile Sticky Bar -->
+    <div class="mobile-sticky-bar">
+      <div class="sticky-bar-content">
+        <a href="https://wa.me/8801685583369" class="sticky-whatsapp"
+          ><i class="fa-brands fa-whatsapp"></i> WhatsApp</a
+        >
+        <a href="#contact" class="sticky-consult">Book Free Consultation</a>
+      </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" title="Go to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Desktop WhatsApp & Chat Widgets -->
+    <a
+      href="https://wa.me/8801685583369"
+      target="_blank"
+      class="whatsapp-float"
+      title="Chat on WhatsApp"
+    >
+      <i class="fa-brands fa-whatsapp" style="font-size: 28px"></i>
+    </a>
+
+    <div class="chat-widget-container">
+      <div class="chat-window" id="chatWindow">
+        <div class="chat-header">
+          <h3>Live Support</h3>
+          <button onclick="toggleChat()">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="chat-body" id="chatBody">
+          <div class="message received">Hello! How can we help you today?</div>
+        </div>
+        <form class="chat-footer" id="chatForm" onsubmit="sendMessage(event)">
+          <input
+            type="text"
+            id="chatInput"
+            placeholder="Type a message..."
+            autocomplete="off"
+          />
+          <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+      <button
+        class="chat-launcher"
+        onclick="toggleChat()"
+        title="Open Live Chat"
+      >
+        <i class="fa-solid fa-comments"></i>
+      </button>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+      // ==========================================
+      // NEW: NAVBAR SPECIFIC LOGIC
+      // ==========================================
+      
+      // Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      if(mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener("click", () => {
+          mobileMenu.classList.toggle("open");
+          // Toggle Hamburger to X
+          const iconPath = mobileMenuBtn.querySelector('path');
+          if (mobileMenu.classList.contains('open')) {
+            iconPath.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+          } else {
+            iconPath.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+          }
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+          if (!mobileMenu.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+            mobileMenu.classList.remove('open');
+            const iconPath = mobileMenuBtn.querySelector('path');
+            iconPath.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+          }
+        });
+      }
+
+      // Accordion Function for Mobile
+      function toggleAccordion(button) {
+        const content = button.nextElementSibling;
+        const arrow = button.querySelector("svg");
+        const isHidden = content.classList.contains("hidden");
+
+        // Close other accordions
+        document.querySelectorAll('.accordion-content').forEach(el => {
+          if(el !== content) {
+            el.classList.add('hidden');
+            el.classList.remove('show');
+            const otherArrow = el.previousElementSibling.querySelector("svg");
+            if(otherArrow) otherArrow.classList.remove("rotate-180");
+          }
+        });
+
+        // Toggle current
+        if (isHidden) {
+          content.classList.remove("hidden");
+          setTimeout(() => {
+            content.classList.add("show");
+          }, 10);
+          arrow.classList.add("rotate-180");
+        } else {
+          content.classList.remove("show");
+          setTimeout(() => {
+            content.classList.add("hidden");
+          }, 300);
+          arrow.classList.remove("rotate-180");
+        }
+      }
+      // ==========================================
+      // END NEW NAVBAR LOGIC
+      // ==========================================
+
+      // --- EXISTING WEBSITE LOGIC ---
+
+      // Navbar Scroll Shadow (Updated to work with new Navbar)
+      const navbar = document.getElementById("navbar");
+      window.addEventListener("scroll", () => {
+        if (navbar) {
+          if (window.scrollY > 10) {
+            navbar.classList.add("shadow-md");
+          } else {
+            navbar.classList.remove("shadow-md");
+          }
+        }
+      });
+
+      // --- OPTIMIZED Hero Text Animation ---
+      const typeWriter = document.getElementById("typewriter-text");
+      const heroSubtitle = document.getElementById("hero-subtitle");
+      const heroBtns = document.getElementById("hero-btns");
+
+      if (typeWriter) {
+        const textToType = "Build Your Future\nWith Global Education";
+        const typingSpeed = 50; 
+        let charIndex = 0;
+
+        function typeText() {
+          if (charIndex < textToType.length) {
+            if (textToType.charAt(charIndex) === "\n") {
+              typeWriter.innerHTML += "<br>";
+            } else {
+              typeWriter.innerHTML += textToType.charAt(charIndex);
+            }
+            charIndex++;
+            setTimeout(typeText, typingSpeed);
+          } else {
+            triggerSlideUp();
+          }
+        }
+
+        function triggerSlideUp() {
+          setTimeout(() => {
+            if(heroSubtitle) heroSubtitle.classList.add("animate-slide-up");
+          }, 100);
+          setTimeout(() => {
+            if(heroBtns) heroBtns.classList.add("animate-slide-up");
+          }, 200);
+        }
+
+        window.addEventListener("load", () => {
+          setTimeout(typeText, 300);
+        });
+      }
+
+      // Scroll Animations (Fade Up)
+      const observerOptions = { threshold: 0.1 };
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll(".fade-up").forEach((el) => observer.observe(el));
+
+      // Chat Logic
+      let chatOpen = false;
+      function toggleChat() {
+        chatOpen = !chatOpen;
+        const chatWindow = document.getElementById("chatWindow");
+        if(chatWindow) {
+          chatWindow.classList.toggle("active");
+          if (chatOpen) {
+            const chatInput = document.getElementById("chatInput");
+            if(chatInput) chatInput.focus();
+          }
+        }
+      }
+
+      function sendMessage(e) {
+        e.preventDefault();
+        const input = document.getElementById("chatInput");
+        const text = input.value.trim();
+        if (!text) return;
+        addMessage(text, "sent");
+        input.value = "";
+        setTimeout(() => {
+          addMessage(
+            "Thanks for your message! Our team will get back to you shortly.",
+            "received",
+          );
+        }, 800);
+      }
+
+      function addMessage(text, type) {
+        const chatBody = document.getElementById("chatBody");
+        const div = document.createElement("div");
+        div.className = "message " + type;
+        div.textContent = text;
+        chatBody.appendChild(div);
+        chatBody.scrollTop = chatBody.scrollHeight;
+      }
+
+      // Back to Top Logic
+      const backToTopBtn = document.getElementById("backToTop");
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 300) backToTopBtn.classList.add("visible");
+        else backToTopBtn.classList.remove("visible");
+      });
+      backToTopBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      // Footer fetch
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer-placeholder").innerHTML = data;
+        })
+        .catch((error) => console.log("Footer not loaded:", error));
+    </script>
+  </body>
+</html>

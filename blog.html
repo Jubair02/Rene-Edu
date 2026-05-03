@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blog & Resources · Renaissance Education</title>
+    <meta
+      name="description"
+      content="Articles and resources: IELTS tips, visa guidelines, country comparisons and scholarship advice for students."
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/blog.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container nav-content">
+        <a href="index.html" class="brand">
+          <img
+            src="assets/Logo Renaincance Full 3.png"
+            alt="Renaissance Educare"
+            class="brand-logo"
+          />
+        </a>
+        <a href="index.html" class="btn-back">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span>Back to Home</span>
+        </a>
+      </div>
+    </nav>
+
+    <div class="container">
+      <header class="hero">
+        <div class="hero-badge">
+          <i class="fa-solid fa-sparkles"></i>
+          Knowledge Hub for Students
+        </div>
+        <h1>Student <span>Resources</span> Hub</h1>
+        <p>
+          Expert guides on IELTS preparation, visa applications, country
+          comparisons, and scholarship opportunities to help you succeed in your
+          international education journey.
+        </p>
+
+        <div class="stats-row">
+          <div class="stat-item">
+            <div class="stat-number">50+</div>
+            <div class="stat-label">Expert Guides</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">10K+</div>
+            <div class="stat-label">Students Helped</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">98%</div>
+            <div class="stat-label">Success Rate</div>
+          </div>
+        </div>
+      </header>
+
+      <div class="controls">
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">
+            All Topics
+          </button>
+          <button class="filter-btn" data-filter="ielts">IELTS</button>
+          <button class="filter-btn" data-filter="visa">Visa</button>
+          <button class="filter-btn" data-filter="country">Countries</button>
+          <button class="filter-btn" data-filter="scholarship">Funding</button>
+        </div>
+
+        <div class="search-wrapper">
+          <i class="fa-solid fa-search"></i>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search articles, topics, or keywords..."
+          />
+          <div class="clear-search" id="clearSearch">
+            <i class="fa-solid fa-xmark"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="resource-grid" id="resourceGrid">
+        <!-- Featured IELTS Guide -->
+        <a
+          class="card featured"
+          href="Blog/ielts_tips.html"
+          data-category="ielts"
+        >
+          <div class="featured-badge">
+            <i class="fa-solid fa-star"></i>
+            Featured Guide
+          </div>
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800&q=80"
+              alt="Student studying with books and laptop for IELTS preparation"
+            />
+          </div>
+          <div class="card-content">
+            <div class="card-tags">
+              <span class="tag tag-ielts">IELTS</span>
+              <span class="tag tag-ielts">Complete Guide</span>
+            </div>
+            <h3>Top IELTS Preparation Tips: The Ultimate Guide</h3>
+            <p>
+              Master the IELTS with our comprehensive study plan, proven
+              strategies for each section, and expert tips to achieve your
+              target band score efficiently.
+            </p>
+            <div class="card-footer">
+              Read Full Guide
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </div>
+          </div>
+        </a>
+
+        <!-- Visa Application Guide -->
+        <a class="card" href="Blog/visa_guideline.html" data-category="visa">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1544085311-11a028465b03?w=600&q=80"
+              alt="Passport and visa documents on desk with official stamps"
+            />
+          </div>
+          <div class="card-content">
+            <div class="card-tags">
+              <span class="tag tag-visa">Visa</span>
+              <span class="tag tag-visa">Essential</span>
+            </div>
+            <h3>Student Visa Application Guidelines</h3>
+            <p>
+              Navigate the visa process with confidence. Complete checklist,
+              common mistakes to avoid, and step-by-step application guidance.
+            </p>
+            <div class="card-footer">
+              View Guidelines
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </div>
+          </div>
+        </a>
+
+        <!-- Country Comparison -->
+        <a
+          class="card"
+          href="Blog/country_comparison.html"
+          data-category="country"
+        >
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600&q=80"
+              alt="London Tower Bridge and Big Ben representing UK study destination"
+            />
+          </div>
+          <div class="card-content">
+            <div class="card-tags">
+              <span class="tag tag-country">Comparison</span>
+              <span class="tag tag-country">UK</span>
+            </div>
+            <h3>UK vs Canada: Where to Study?</h3>
+            <p>
+              Compare tuition fees, work opportunities, post-study visas, and
+              lifestyle to choose the perfect destination for your goals.
+            </p>
+            <div class="card-footer">
+              Compare Countries
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </div>
+          </div>
+        </a>
+
+        <!-- Scholarship Guide -->
+        <a
+          class="card"
+          href="Blog/scholarship_tips.html"
+          data-category="scholarship"
+        >
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1659080925666-16001612bc3e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Happy graduate student celebrating with scholarship award"
+            />
+          </div>
+          <div class="card-content">
+            <div class="card-tags">
+              <span class="tag tag-scholarship">Funding</span>
+              <span class="tag tag-scholarship">Tips</span>
+            </div>
+            <h3>Scholarship Application Secrets</h3>
+            <p>
+              Discover hidden funding opportunities and learn to write
+              compelling personal statements that win scholarships.
+            </p>
+            <div class="card-footer">
+              Get Funding Tips
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </div>
+          </div>
+        </a>
+
+        <!-- IELTS Speaking -->
+        <a class="card" href="Blog/speaking_test.html" data-category="ielts">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1544531586-fde5298cdd40?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Confident young professional speaking during interview or presentation"
+            />
+          </div>
+          <div class="card-content">
+            <div class="card-tags">
+              <span class="tag tag-ielts">IELTS</span>
+              <span class="tag tag-ielts">Speaking</span>
+            </div>
+            <h3>Ace Your IELTS Speaking Test</h3>
+            <p>
+              Common topics, fluency techniques, and proven strategies to speak
+              confidently without memorizing scripts.
+            </p>
+            <div class="card-footer">
+              Improve Speaking
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </div>
+          </div>
+        </a>
+
+        <!-- Work Rights Guide -->
+        <a class="card" href="Blog/work_rights.html" data-category="visa">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600&q=80"
+              alt="International student working part-time at cafe or office"
+            />
+          </div>
+          <div class="card-content">
+            <div class="card-tags">
+              <span class="tag tag-visa">Visa</span>
+              <span class="tag tag-visa">Work Rights</span>
+            </div>
+            <h3>International Student Work Rights</h3>
+            <p>
+              Understanding work hour limits, post-study work visas, and
+              employment opportunities while studying abroad.
+            </p>
+            <div class="card-footer">
+              Learn More
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </div>
+          </div>
+        </a>
+
+        <!-- Australia Guide -->
+        <a
+          class="card"
+          href="Blog/australia_guide.html"
+          data-category="country"
+        >
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?w=600&q=80"
+              alt="Sydney Opera House and Harbor Bridge representing Australia study destination"
+            />
+          </div>
+          <div class="card-content">
+            <div class="card-tags">
+              <span class="tag tag-country">Australia</span>
+              <span class="tag tag-country">Guide</span>
+            </div>
+            <h3>Studying in Australia: Complete Guide</h3>
+            <p>
+              Everything you need to know about Australian universities, visa
+              requirements, and student life down under.
+            </p>
+            <div class="card-footer">
+              Explore Australia
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </div>
+          </div>
+        </a>
+
+        <!-- IELTS Writing -->
+        <a class="card" href="Blog/writing_tips.html" data-category="ielts">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600&q=80"
+              alt="Student writing essay with pen and notebook for IELTS preparation"
+            />
+          </div>
+          <div class="card-content">
+            <div class="card-tags">
+              <span class="tag tag-ielts">IELTS</span>
+              <span class="tag tag-ielts">Writing</span>
+            </div>
+            <h3>IELTS Writing: Band 7+ Strategies</h3>
+            <p>
+              Task 1 and Task 2 templates, vocabulary boosters, and common
+              mistakes that prevent high scores.
+            </p>
+            <div class="card-footer">
+              Master Writing
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </div>
+          </div>
+        </a>
+
+        <!-- Financial Planning -->
+        <a
+          class="card"
+          href="Blog/financial_planning.html"
+          data-category="scholarship"
+        >
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=80"
+              alt="Financial planning and budget calculation for international students"
+            />
+          </div>
+          <div class="card-content">
+            <div class="card-tags">
+              <span class="tag tag-scholarship">Finance</span>
+              <span class="tag tag-scholarship">Planning</span>
+            </div>
+            <h3>Financial Planning for Students</h3>
+            <p>
+              Budgeting tips, cost of living comparisons, and smart ways to
+              manage expenses while studying abroad.
+            </p>
+            <div class="card-footer">
+              Plan Finances
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </div>
+          </div>
+        </a>
+
+        <!-- Financial Planning -->
+        <a
+          class="card"
+          href="Blog/financial_planning.html"
+          data-category="scholarship"
+        >
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=80"
+              alt="Financial planning and budget calculation for international students"
+            />
+          </div>
+          <div class="card-content">
+            <div class="card-tags">
+              <span class="tag tag-scholarship">Finance</span>
+              <span class="tag tag-scholarship">Planning</span>
+            </div>
+            <h3>Financial Planning for Students</h3>
+            <p>
+              Budgeting tips, cost of living comparisons, and smart ways to
+              manage expenses while studying abroad.
+            </p>
+            <div class="card-footer">
+              Plan Finances
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="newsletter">
+        <div class="newsletter-content">
+          <h2>Stay Ahead of Opportunities</h2>
+          <p>
+            Get the latest scholarship alerts, visa updates, and study abroad
+            tips delivered directly to your inbox.
+          </p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input
+              type="email"
+              placeholder="Enter your email address"
+              required
+            />
+            <button type="submit">Subscribe Now</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // Initialize variables first
+        const navbar = document.getElementById("navbar");
+        const filterBtns = document.querySelectorAll(".filter-btn");
+        const cards = document.querySelectorAll(".card");
+        const searchInput = document.getElementById("searchInput");
+        const clearSearchBtn = document.getElementById("clearSearch");
+        const grid = document.getElementById("resourceGrid");
+        const newsletterForm = document.getElementById("newsletterForm");
+
+        let currentCategory = "all";
+
+        // Animate cards on load with stagger
+        function animateCards() {
+          cards.forEach((card, index) => {
+            setTimeout(() => {
+              card.classList.add("visible");
+            }, index * 100);
+          });
+        }
+
+        // Run animation
+        animateCards();
+
+        // Navbar scroll effect
+        let lastScroll = 0;
+        window.addEventListener("scroll", () => {
+          const currentScroll = window.pageYOffset;
+          if (currentScroll > 50) {
+            navbar.classList.add("scrolled");
+          } else {
+            navbar.classList.remove("scrolled");
+          }
+          lastScroll = currentScroll;
+        });
+
+        // Category Filter
+        filterBtns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            filterBtns.forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+            currentCategory = btn.getAttribute("data-filter");
+            applyFilters();
+          });
+        });
+
+        // Search Input
+        searchInput.addEventListener("input", () => {
+          toggleClearButton();
+          applyFilters();
+        });
+
+        // Clear Search
+        clearSearchBtn.addEventListener("click", () => {
+          searchInput.value = "";
+          toggleClearButton();
+          searchInput.focus();
+          applyFilters();
+        });
+
+        function toggleClearButton() {
+          if (searchInput.value.length > 0) {
+            clearSearchBtn.classList.add("visible");
+          } else {
+            clearSearchBtn.classList.remove("visible");
+          }
+        }
+
+        // Unified Filter Function
+        function applyFilters() {
+          const searchTerm = searchInput.value.toLowerCase().trim();
+          let visibleCount = 0;
+
+          cards.forEach((card) => {
+            const cardCategory = card.getAttribute("data-category");
+            const title = card.querySelector("h3").textContent.toLowerCase();
+            const desc = card.querySelector("p").textContent.toLowerCase();
+            const tags = Array.from(card.querySelectorAll(".tag"))
+              .map((t) => t.textContent.toLowerCase())
+              .join(" ");
+            const cardText = `${title} ${desc} ${tags}`;
+
+            const matchesCategory =
+              currentCategory === "all" || cardCategory === currentCategory;
+            const matchesSearch = cardText.includes(searchTerm);
+
+            if (matchesCategory && matchesSearch) {
+              card.classList.remove("hidden");
+              card.classList.add("visible");
+              visibleCount++;
+            } else {
+              card.classList.add("hidden");
+              card.classList.remove("visible");
+            }
+          });
+
+          updateNoResultsMessage(visibleCount, searchTerm);
+        }
+
+        // No Results Message
+        function updateNoResultsMessage(count, term) {
+          const existingMsg = document.querySelector(".no-results");
+          if (existingMsg) existingMsg.remove();
+
+          if (count === 0) {
+            const msg = document.createElement("div");
+            msg.className = "no-results";
+
+            let text = "No resources found in this category.";
+            if (term) {
+              text = `No results found for "${term}" in this category. Try a different search term or browse all topics.`;
+            }
+
+            msg.innerHTML = `
+            <div class="no-results-icon">
+              <i class="fa-regular fa-folder-open"></i>
+            </div>
+            <h3>No Results Found</h3>
+            <p>${text}</p>
+          `;
+            grid.appendChild(msg);
+          }
+        }
+
+        // Newsletter Form
+        newsletterForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const btn = newsletterForm.querySelector("button");
+          const originalText = btn.textContent;
+          btn.textContent = "Subscribed!";
+          btn.style.background =
+            "linear-gradient(135deg, #059669 0%, #10b981 100%)";
+
+          setTimeout(() => {
+            btn.textContent = originalText;
+            btn.style.background = "";
+            newsletterForm.reset();
+          }, 2000);
+        });
+      });
+
+      // Footer fetch
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer-placeholder").innerHTML = data;
+        })
+        .catch((error) => console.log("Footer not loaded:", error));
+    </script>
+  </body>
+</html>

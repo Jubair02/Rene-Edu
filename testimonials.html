@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>Student Success Stories · Renaissance Education</title>
+    <meta
+      content="Read reviews and success stories from students who successfully went abroad with Renaissance Education."
+      name="description"
+    />
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" crossorigin="" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/footer.css">
+
+    <style>
+      :root {
+        --primary: #2563eb;
+        --primary-dark: #1d4ed8;
+        --primary-light: #3b82f6;
+        --accent: #0d9488;
+        --accent-light: #14b8a6;
+        --accent-gold: #d4af37;
+        --bg-body: #fafbfc;
+        --bg-card: #ffffff;
+        --text-main: #1e293b;
+        --text-muted: #64748b;
+        --text-light: #94a3b8;
+        --border: #e2e8f0;
+        --border-light: #f1f5f9;
+        --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+        --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+        --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.1);
+        --radius: 16px;
+        --radius-lg: 24px;
+        --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family:
+          "DM Sans",
+          system-ui,
+          -apple-system,
+          sans-serif;
+        background-color: var(--bg-body);
+        color: var(--text-main);
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      /* Enhanced Background */
+      body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background:
+          radial-gradient(
+            ellipse 80% 50% at 20% -10%,
+            rgba(37, 99, 235, 0.12) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            ellipse 60% 40% at 80% 100%,
+            rgba(13, 148, 136, 0.08) 0%,
+            transparent 50%
+          );
+        pointer-events: none;
+        z-index: -1;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      /* Modern Navbar */
+      .navbar {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(20px);
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        padding: 20px 0;
+        border-bottom: 1px solid rgba(37, 99, 235, 0.08);
+        transition: var(--transition);
+      }
+
+      .nav-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+        transition: all 0.3s ease;
+      }
+
+      .brand-logo {
+        height: 50px;
+        width: auto;
+        max-width: 250px;
+        object-fit: contain;
+        transition:
+          transform 0.3s ease,
+          filter 0.3s ease;
+      }
+
+      .brand:hover .brand-logo {
+        transform: scale(1.02);
+        filter: drop-shadow(0 4px 12px rgba(37, 99, 235, 0.15));
+      }
+
+      .btn-back {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 14px 28px;
+        background: linear-gradient(135deg, #2563eb 0%, #0d9488 100%);
+        color: #ffffff;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 15px;
+        transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        box-shadow: 0 4px 15px rgba(37, 99, 235, 0.25);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .btn-back::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(255, 255, 255, 0.2),
+          transparent
+        );
+        transition: left 0.5s;
+      }
+
+      .btn-back:hover::before {
+        left: 100%;
+      }
+
+      .btn-back i {
+        font-size: 16px;
+        transition: transform 0.3s ease;
+      }
+
+      .btn-back:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(37, 99, 235, 0.35);
+      }
+
+      .btn-back:hover i {
+        transform: translateX(-4px);
+      }
+
+      .btn-back span {
+        display: inline;
+      }
+
+      /* Enhanced Hero Section */
+      .hero {
+        padding: 100px 0 80px;
+        text-align: center;
+        position: relative;
+      }
+
+      /* Floating Decorative Elements */
+      .hero::before,
+      .hero::after {
+        content: "";
+        position: absolute;
+        border-radius: 50%;
+        opacity: 0.15;
+        animation: float 6s ease-in-out infinite;
+      }
+
+      .hero::before {
+        width: 300px;
+        height: 300px;
+        background: linear-gradient(135deg, #2563eb, #0d9488);
+        top: 50px;
+        left: -100px;
+        animation-delay: 0s;
+      }
+
+      .hero::after {
+        width: 200px;
+        height: 200px;
+        background: linear-gradient(135deg, #0d9488, #d4af37);
+        bottom: 50px;
+        right: -50px;
+        animation-delay: 3s;
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-20px);
+        }
+      }
+
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: linear-gradient(
+          135deg,
+          rgba(37, 99, 235, 0.1) 0%,
+          rgba(13, 148, 136, 0.1) 100%
+        );
+        padding: 12px 28px;
+        border-radius: 100px;
+        font-size: 0.9rem;
+        font-weight: 700;
+        color: var(--primary);
+        margin-bottom: 32px;
+        border: 1.5px solid rgba(37, 99, 235, 0.2);
+        box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
+        position: relative;
+        z-index: 1;
+      }
+
+      .hero-badge i {
+        color: #d4af37;
+        font-size: 1rem;
+      }
+
+      .hero h1 {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(3rem, 7vw, 4.5rem);
+        font-weight: 800;
+        margin: 0 0 28px;
+        color: var(--text-main);
+        letter-spacing: -0.04em;
+        line-height: 1.1;
+        position: relative;
+        z-index: 1;
+      }
+
+      .hero h1 span {
+        background: linear-gradient(
+          135deg,
+          var(--primary) 0%,
+          var(--accent) 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        position: relative;
+      }
+
+      .hero p {
+        font-size: 1.25rem;
+        color: var(--text-muted);
+        max-width: 720px;
+        margin: 0 auto;
+        line-height: 1.8;
+        position: relative;
+        z-index: 1;
+      }
+
+      /* Enhanced Stats Row */
+      .stats-row {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 24px;
+        margin: 50px auto 80px;
+        max-width: 900px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .stat-item {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        border-radius: var(--radius-lg);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        padding: 32px 24px;
+        text-align: center;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+        transition: var(--transition);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .stat-item::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, var(--primary), var(--accent));
+      }
+
+      .stat-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 40px rgba(37, 99, 235, 0.15);
+      }
+
+      .stat-number {
+        font-family: "Playfair Display", serif;
+        font-size: 3rem;
+        font-weight: 700;
+        background: linear-gradient(
+          135deg,
+          var(--primary) 0%,
+          var(--accent) 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 8px;
+      }
+
+      .stat-label {
+        font-size: 0.95rem;
+        color: var(--text-muted);
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+
+      /* Testimonial Section */
+      .testimonial-section {
+        padding: 20px 0 100px;
+        position: relative;
+      }
+
+      .section-header {
+        text-align: center;
+        margin-bottom: 60px;
+      }
+
+      .section-header h2 {
+        font-family: "Playfair Display", serif;
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 16px;
+        color: var(--text-main);
+      }
+
+      .section-header p {
+        font-size: 1.1rem;
+        color: var(--text-muted);
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      .test-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+        gap: 32px;
+      }
+
+      /* Enhanced Testimonial Card */
+      .test-card {
+        background: white;
+        border-radius: var(--radius-lg);
+        border: 1px solid var(--border);
+        padding: 40px;
+        transition: var(--transition);
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+        overflow: hidden;
+      }
+
+      .test-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 3px;
+        background: linear-gradient(90deg, var(--primary), var(--accent));
+        transform: scaleX(0);
+        transition: transform 0.4s ease;
+      }
+
+      .test-card:hover::before {
+        transform: scaleX(1);
+      }
+
+      .test-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 50px rgba(37, 99, 235, 0.12);
+        border-color: rgba(37, 99, 235, 0.1);
+      }
+
+      .quote-icon {
+        position: absolute;
+        top: 28px;
+        right: 28px;
+        font-size: 2.5rem;
+        color: var(--primary);
+        opacity: 0.1;
+        transition: var(--transition);
+      }
+
+      .test-card:hover .quote-icon {
+        opacity: 0.2;
+        transform: scale(1.1);
+      }
+
+      .stars {
+        color: var(--accent-gold);
+        margin-bottom: 24px;
+        font-size: 1rem;
+        display: flex;
+        gap: 4px;
+      }
+
+      .test-text {
+        font-size: 1.05rem;
+        color: var(--text-muted);
+        line-height: 1.8;
+        margin-bottom: 32px;
+        flex-grow: 1;
+        font-weight: 500;
+      }
+
+      .student-profile {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        border-top: 2px solid var(--border-light);
+        padding-top: 24px;
+      }
+
+      .student-avatar {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid var(--border);
+        transition: var(--transition);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+
+      .test-card:hover .student-avatar {
+        border-color: var(--primary);
+        transform: scale(1.05);
+      }
+
+      .student-info h4 {
+        font-family: "DM Sans", sans-serif;
+        font-size: 1.15rem;
+        color: var(--text-main);
+        margin-bottom: 6px;
+        font-weight: 700;
+      }
+
+      .student-info p {
+        font-size: 0.9rem;
+        color: var(--primary);
+        font-weight: 700;
+        margin-bottom: 2px;
+      }
+
+      .student-info small {
+        display: block;
+        font-size: 0.85rem;
+        color: var(--text-light);
+        margin-top: 4px;
+        font-weight: 500;
+      }
+
+      /* Enhanced CTA Section */
+      .cta-section {
+        background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        padding: 80px 50px;
+        border-radius: var(--radius-lg);
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        margin-top: 40px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+      }
+
+      .cta-section::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(
+            ellipse 50% 50% at 20% 80%,
+            rgba(37, 99, 235, 0.3) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            ellipse 40% 40% at 80% 20%,
+            rgba(13, 148, 136, 0.2) 0%,
+            transparent 50%
+          );
+        pointer-events: none;
+      }
+
+      .cta-content {
+        position: relative;
+        z-index: 1;
+      }
+
+      .cta-section h2 {
+        font-family: "Playfair Display", serif;
+        font-size: 2.5rem;
+        color: white;
+        margin-bottom: 16px;
+        font-weight: 800;
+      }
+
+      .cta-section p {
+        color: rgba(255, 255, 255, 0.8);
+        margin-bottom: 36px;
+        max-width: 550px;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 1.15rem;
+        line-height: 1.7;
+      }
+
+      .btn-white {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+        color: var(--primary);
+        padding: 18px 36px;
+        border-radius: 100px;
+        font-weight: 700;
+        font-size: 1.05rem;
+        text-decoration: none;
+        transition: var(--transition);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .btn-white::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(37, 99, 235, 0.1),
+          transparent
+        );
+        transition: left 0.5s;
+      }
+
+      .btn-white:hover::before {
+        left: 100%;
+      }
+
+      .btn-white:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+      }
+
+      .btn-white i {
+        font-size: 1.1rem;
+      }
+
+      /* Footer Placeholder */
+      #footer-placeholder {
+        margin-top: 0;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .hero {
+          padding: 80px 0 60px;
+        }
+
+        .hero::before,
+        .hero::after {
+          display: none;
+        }
+
+        .hero h1 {
+          font-size: 2.5rem;
+        }
+
+        .hero p {
+          font-size: 1.1rem;
+        }
+
+        .stats-row {
+          grid-template-columns: 1fr;
+          gap: 16px;
+        }
+
+        .stat-item {
+          padding: 24px 20px;
+        }
+
+        .stat-number {
+          font-size: 2.5rem;
+        }
+
+        .test-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .test-card {
+          padding: 32px 24px;
+        }
+
+        .btn-back span {
+          display: none;
+        }
+
+        .btn-back {
+          padding: 12px 20px;
+        }
+
+        .brand-logo {
+          height: 40px;
+          max-width: 200px;
+        }
+
+        .cta-section {
+          padding: 60px 30px;
+        }
+
+        .cta-section h2 {
+          font-size: 2rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .navbar {
+          padding: 14px 0;
+        }
+
+        .brand-logo {
+          height: 35px;
+        }
+
+        .btn-back {
+          padding: 10px 16px;
+        }
+
+        .test-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container nav-content">
+        <a class="brand" href="index.html">
+          <img
+            alt="Renaissance Educare"
+            class="brand-logo"
+            src="assets/Logo Renaincance Full 3.png"
+          />
+        </a>
+        <a class="btn-back" href="index.html">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span>Back to Home</span>
+        </a>
+      </div>
+    </nav>
+
+    <div class="container">
+      <header class="hero">
+        <div class="hero-badge">
+          <i class="fa-solid fa-star"></i> Success Stories
+        </div>
+        <h1>Student <span>Testimonials</span></h1>
+        <p>
+          Real stories from real students. See how Renaissance Education helped
+          them turn their study abroad dreams into reality.
+        </p>
+      </header>
+
+      <div class="stats-row">
+        <div class="stat-item">
+          <div class="stat-number">5000+</div>
+          <div class="stat-label">Students Placed</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">98%</div>
+          <div class="stat-label">Visa Success</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">4.9/5</div>
+          <div class="stat-label">Average Rating</div>
+        </div>
+      </div>
+
+      <section class="testimonial-section">
+        <div class="section-header">
+          <h2>What Our Students Say</h2>
+          <p>
+            Discover success stories from students who achieved their dreams
+            with our guidance
+          </p>
+        </div>
+
+        <div class="test-grid">
+          <!-- Testimonial 1 -->
+          <div class="test-card">
+            <i class="fa-solid fa-quote-right quote-icon"></i>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="test-text">
+              "Renaissance made my dream of studying in London a reality. The
+              team was supportive from day one. They helped me choose the right
+              university and guided me through the visa process seamlessly.
+              Highly recommended!"
+            </p>
+            <div class="student-profile">
+              <img
+                alt="Ahmed"
+                class="student-avatar"
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80"
+              />
+              <div class="student-info">
+                <h4>Ahmed Rahman</h4>
+                <p>University of London</p>
+                <small>UK · MBA</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="test-card">
+            <i class="fa-solid fa-quote-right quote-icon"></i>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="test-text">
+              "The guidance for my Canadian visa was exceptional. I got my
+              approval in just 3 weeks! The mock interview sessions gave me the
+              confidence I needed. Thank you to the entire team."
+            </p>
+            <div class="student-profile">
+              <img
+                alt="Sarah"
+                class="student-avatar"
+                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80"
+              />
+              <div class="student-info">
+                <h4>Sarah Islam</h4>
+                <p>University of Toronto</p>
+                <small>Canada · Computer Science</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="test-card">
+            <i class="fa-solid fa-quote-right quote-icon"></i>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <p class="test-text">
+              "Professional and transparent. They handled everything from IELTS
+              prep to my flight booking. I couldn't have navigated the complex
+              US admission process without their expert advice."
+            </p>
+            <div class="student-profile">
+              <img
+                alt="Michael"
+                class="student-avatar"
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80"
+              />
+              <div class="student-info">
+                <h4>Michael Hossain</h4>
+                <p>Arizona State University</p>
+                <small>USA · Engineering</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 4 -->
+          <div class="test-card">
+            <i class="fa-solid fa-quote-right quote-icon"></i>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="test-text">
+              "I was confused about which country to choose. The career
+              counseling session cleared all my doubts. I am now studying in
+              Australia with a scholarship, thanks to Renaissance!"
+            </p>
+            <div class="student-profile">
+              <img
+                alt="Nadia"
+                class="student-avatar"
+                src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80"
+              />
+              <div class="student-info">
+                <h4>Nadia Chowdhury</h4>
+                <p>Monash University</p>
+                <small>Australia · Data Science</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 5 -->
+          <div class="test-card">
+            <i class="fa-solid fa-quote-right quote-icon"></i>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="test-text">
+              "The documentation support was top-notch. They reviewed every
+              paper meticulously. My visa was approved on the first attempt. I
+              am forever grateful for their dedication."
+            </p>
+            <div class="student-profile">
+              <img
+                alt="Rakib"
+                class="student-avatar"
+                src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80"
+              />
+              <div class="student-info">
+                <h4>Rakib Hasan</h4>
+                <p>Technical University of Munich</p>
+                <small>Germany · Mechanical Eng</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 6 -->
+          <div class="test-card">
+            <i class="fa-solid fa-quote-right quote-icon"></i>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="test-text">
+              "Scholarship guidance was a game changer for me. They helped me
+              write a winning SOP and I secured a 50% tuition waiver. Best
+              consultancy in Dhaka!"
+            </p>
+            <div class="student-profile">
+              <img
+                alt="Farhana"
+                class="student-avatar"
+                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80"
+              />
+              <div class="student-info">
+                <h4>Farhana Akter</h4>
+                <p>University College Dublin</p>
+                <small>Ireland · Business Analytics</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="cta-section">
+          <div class="cta-content">
+            <h2>Ready to Write Your Story?</h2>
+            <p>
+              Join thousands of successful students who started their journey
+              with us.
+            </p>
+            <a class="btn-white" href="appointment.html">
+              <i class="fa-solid fa-rocket"></i> Start Your Journey
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script>
+      // Footer fetch
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer-placeholder").innerHTML = data;
+        })
+        .catch((error) => console.log("Footer not loaded:", error));
+    </script>
+  </body>
+</html>

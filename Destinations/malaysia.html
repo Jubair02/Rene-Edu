@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study in Malaysia | Renaissance Education</title>
+  <meta name="description" content="Affordable world-class education with branch campuses of top UK and Australian universities. Low tuition and cost of living.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+
+  <style>
+    /* Theme CSS */
+    :root {
+      --primary: #2563eb; --primary-dark: #1d4ed8; --primary-light: #3b82f6;
+      --accent: #0d9488; --accent-light: #14b8a6;
+      --bg-body: #fafbfc; --bg-card: #ffffff;
+      --text-main: #1e293b; --text-muted: #64748b; --text-light: #94a3b8;
+      --border: #e2e8f0; --border-light: #f1f5f9;
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.08); --shadow-lg: 0 20px 40px rgba(0,0,0,0.1);
+      --radius: 16px; --radius-lg: 24px;
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; background-color: var(--bg-body); color: var(--text-main); line-height: 1.6; }
+    body::before { content: ''; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(ellipse at 20% 80%, rgba(37, 99, 235, 0.05) 0%, transparent 50%); pointer-events: none; z-index: -1; }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+    /* --- Navbar --- */
+      .navbar {
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(20px);
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        padding: 16px 0;
+        border-bottom: 1px solid rgba(102, 126, 234, 0.1);
+      }
+
+      .nav-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+        transition: all 0.3s ease;
+      }
+
+      .brand-logo {
+        height: 50px;
+        width: auto;
+        max-width: 250px;
+        object-fit: contain;
+        transition:
+          transform 0.3s ease,
+          filter 0.3s ease;
+      }
+
+      .brand:hover .brand-logo {
+        transform: scale(1.02);
+        filter: drop-shadow(0 4px 12px rgba(102, 126, 234, 0.2));
+      }
+
+      .btn-back {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 24px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: #ffffff;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 500;
+        font-size: 15px;
+        transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+      }
+
+      .btn-back i {
+        font-size: 16px;
+        transition: transform 0.3s ease;
+      }
+
+      .btn-back:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 25px rgba(102, 126, 234, 0.4);
+        background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+      }
+
+      .btn-back:hover i {
+        transform: translateX(-4px);
+      }
+
+      .btn-back span {
+        display: inline;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .brand-logo {
+          height: 40px;
+          max-width: 200px;
+        }
+
+        .btn-back {
+          padding: 10px 20px;
+          font-size: 14px;
+        }
+
+        .btn-back span {
+          display: none;
+        }
+
+        .btn-back i {
+          font-size: 18px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .navbar {
+          padding: 12px 0;
+        }
+
+        .brand-logo {
+          height: 35px;
+        }
+
+        .btn-back {
+          padding: 8px 16px;
+        }
+      }
+
+    /* Hero */
+    .hero { padding: 80px 0 60px; text-align: center; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, rgba(13, 148, 136, 0.1), rgba(37, 99, 235, 0.1)); padding: 8px 20px; border-radius: 100px; font-size: 0.85rem; font-weight: 600; color: var(--accent); margin-bottom: 24px; border: 1px solid rgba(13, 148, 136, 0.15); }
+    .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.5rem, 6vw, 4rem); font-weight: 800; margin: 0 0 20px; line-height: 1.1; }
+    .hero h1 span { background: linear-gradient(135deg, var(--accent), var(--primary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero p { font-size: 1.15rem; color: var(--text-muted); max-width: 600px; margin: 0 auto 40px; }
+    .hero-stats { display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; margin-top: 40px; }
+    .stat-item { text-align: center; }
+    .stat-number { font-family: 'Playfair Display', serif; font-size: 2.5rem; font-weight: 700; color: var(--text-main); }
+    .stat-label { font-size: 0.85rem; color: var(--text-muted); margin-top: 4px; }
+
+    /* Content */
+    .content-grid { display: grid; grid-template-columns: 1fr 320px; gap: 48px; padding-bottom: 80px; }
+    .main-content h2 { font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 20px; color: var(--text-main); margin-top: 40px; }
+    .main-content h2:first-child { margin-top: 0; }
+    
+    .info-card { background: var(--bg-card); border-radius: var(--radius); padding: 28px; border: 1px solid var(--border); margin-bottom: 24px; transition: var(--transition); }
+    .info-card:hover { box-shadow: var(--shadow-md); border-color: transparent; }
+    .info-card h3 { font-size: 1.2rem; margin-bottom: 16px; color: var(--text-main); display: flex; align-items: center; gap: 10px; }
+    .info-card h3 i { color: var(--primary); }
+    
+    .list-check { list-style: none; }
+    .list-check li { padding: 8px 0; color: var(--text-muted); display: flex; align-items: flex-start; gap: 10px; }
+    .list-check li i { color: var(--accent); margin-top: 5px; font-size: 0.8rem; }
+
+    /* Sidebar */
+    .sidebar-card { background: var(--bg-card); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); position: sticky; top: 100px; }
+    .sidebar-header { background: linear-gradient(135deg, #f59e0b, #d97706); color: white; padding: 24px; }
+    .sidebar-header h3 { font-size: 1.2rem; margin-bottom: 4px; }
+    .sidebar-body { padding: 24px; }
+    .detail-row { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border-light); font-size: 0.95rem; }
+    .detail-row:last-child { border-bottom: none; }
+    .detail-label { color: var(--text-muted); display: flex; align-items: center; gap: 8px; }
+    .detail-value { font-weight: 600; color: var(--text-main); text-align: right; }
+
+    /* CTA */
+    .cta-box { background: linear-gradient(135deg, var(--accent), var(--primary)); color: white; padding: 40px; border-radius: var(--radius); text-align: center; margin-top: 40px; }
+    .cta-box h2 { font-family: 'Playfair Display', serif; font-size: 1.8rem; margin-bottom: 16px; }
+    .cta-box p { color: rgba(255,255,255,0.9); margin-bottom: 24px; }
+    .btn-cta { display: inline-block; background: white; color: var(--primary); padding: 14px 32px; border-radius: 100px; text-decoration: none; font-weight: 700; transition: var(--transition); }
+    .btn-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
+
+    footer { text-align: center; padding: 40px 0; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.9rem; }
+
+    @media (max-width: 900px) {
+      .content-grid { grid-template-columns: 1fr; }
+      .sidebar-card { position: static; margin-top: 40px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="/index.html" class="brand">
+        <div class="brand-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        Renaissance
+      </a>
+      <a href="/destinations.html" class="btn-back">
+        <i class="fa-solid fa-arrow-left"></i>
+        <span>Back to Destinations</span>
+      </a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <header class="hero">
+      <div class="hero-badge">
+        <i class="fa-solid fa-piggy-bank"></i> Best Value Education
+      </div>
+      <h1>Study in <span>Malaysia</span></h1>
+      <p>Get UK and Australian degrees at a fraction of the cost. Malaysia is a top choice for affordable, high-quality education in a multicultural environment.</p>
+      
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-number">$4k/yr</div>
+          <div class="stat-label">Avg Tuition</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">Twinning</div>
+          <div class="stat-label">Degree Programs</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">Top 20</div>
+          <div class="stat-label">Most Peaceful</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="content-grid">
+      <div class="main-content">
+        
+        <div class="info-card">
+          <h3><i class="fa-solid fa-check-circle"></i> Why Choose Malaysia?</h3>
+          <ul class="list-check">
+            <li><i class="fa-solid fa-circle-check"></i> Branch campuses of Monash, Nottingham, and Reading University.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Extremely affordable tuition and living costs.</li>
+            <li><i class="fa-solid fa-circle-check"></i> English is widely spoken as a medium of instruction.</li>
+            <li><i class="fa-solid fa-circle-check"></i> "2+1" Twinning programs: Study 2 years in Malaysia, 1 year in UK/Australia.</li>
+          </ul>
+        </div>
+
+        <h2>Top Universities</h2>
+        <p>Malaysian universities offer globally recognized degrees, often in partnership with top Western institutions.</p>
+        
+        <div class="info-card">
+          <h3><i class="fa-solid fa-university"></i> Recommended Institutions</h3>
+          <ul class="list-check">
+            <li><i class="fa-solid fa-landmark"></i> University of Malaya (UM) - Top 70 globally</li>
+            <li><i class="fa-solid fa-landmark"></i> Monash University Malaysia Campus</li>
+            <li><i class="fa-solid fa-landmark"></i> University of Nottingham Malaysia</li>
+            <li><i class="fa-solid fa-landmark"></i> Taylor's University</li>
+            <li><i class="fa-solid fa-landmark"></i> Universiti Teknologi Malaysia (UTM)</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3><i class="fa-solid fa-file-alt"></i> Admission Requirements</h3>
+          <ul class="list-check">
+            <li><i class="fa-solid fa-circle-check"></i> IELTS: 5.5 - 6.0 overall (Flexible requirements).</li>
+            <li><i class="fa-solid fa-circle-check"></i> Academic: Minimum 50% in previous studies.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Gap in education acceptable with valid reasons.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Processing time is fast (2-4 weeks).</li>
+          </ul>
+        </div>
+
+        <div class="cta-box">
+          <h2>Quality on a Budget</h2>
+          <p>Explore your options in Malaysia and save up to 70% on tuition fees.</p>
+          <a href="index.html#contact" class="btn-cta">Consult Now</a>
+        </div>
+      </div>
+
+      <aside class="sidebar">
+        <div class="sidebar-card">
+          <div class="sidebar-header">
+            <h3>Quick Facts</h3>
+            <p>Cost-effective pathway</p>
+          </div>
+          <div class="sidebar-body">
+            <div class="detail-row">
+              <span class="detail-label"><i class="fa-regular fa-calendar"></i> Intakes</span>
+              <span class="detail-value">Year-round</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label"><i class="fa-solid fa-coins"></i> Avg Tuition</span>
+              <span class="detail-value">MYR 15,000 - 25,000</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label"><i class="fa-solid fa-language"></i> IELTS Min</span>
+              <span class="detail-value">5.5 Overall</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label"><i class="fa-solid fa-briefcase"></i> Work Rights</span>
+              <span class="detail-value">20 hrs/week</span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-label"><i class="fa-solid fa-clock"></i> Visa Process</span>
+              <span class="detail-value">2-4 Weeks</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>© 2024 Renaissance Education. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

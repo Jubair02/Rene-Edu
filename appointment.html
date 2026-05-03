@@ -1,0 +1,1096 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Free Consultation - Renaissance Educare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["DM Sans", "sans-serif"],
+              serif: ["Playfair Display", "serif"],
+            },
+            colors: {
+              primary: "#1a7f64",
+              primaryLight: "#22a77f",
+              secondary: "#0056b3",
+              accent: "#f59e0b",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        font-family: "DM Sans", sans-serif;
+        background: linear-gradient(135deg, #fafbfc 0%, #f1f5f9 100%);
+      }
+
+      .navbar-contrast {
+        background: linear-gradient(
+          135deg,
+          #0f172a 0%,
+          #1e3a8a 50%,
+          #1e40af 100%
+        );
+      }
+
+      .nav-dropdown {
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(10px);
+        transition: all 0.3s ease;
+        backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.98);
+      }
+      .nav-item:hover .nav-dropdown {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+
+      .nav-arrow {
+        transition: transform 0.3s ease;
+      }
+      .nav-item:hover .nav-arrow {
+        transform: rotate(180deg);
+      }
+
+      .nav-link {
+        position: relative;
+        color: rgba(255, 255, 255, 0.95);
+        transition: all 0.3s ease;
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: -2px;
+        left: 50%;
+        width: 0;
+        height: 2px;
+        background: rgba(255, 255, 255, 0.9);
+        transition: all 0.3s ease;
+        transform: translateX(-50%);
+      }
+      .nav-link:hover {
+        color: #ffffff;
+        transform: translateY(-2px);
+      }
+      .nav-link:hover::after {
+        width: 80%;
+      }
+
+      .dropdown-item {
+        transition: all 0.2s ease;
+      }
+      .dropdown-item:hover {
+        background: linear-gradient(
+          90deg,
+          rgba(26, 127, 100, 0.1) 0%,
+          rgba(22, 160, 133, 0.1) 100%
+        );
+        padding-left: 1.5rem;
+      }
+
+      .mobile-menu {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease-out;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(10px);
+      }
+      .mobile-menu.open {
+        max-height: 1500px;
+      }
+
+      .btn-cta {
+        background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+      }
+      .btn-cta:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 25px rgba(245, 158, 11, 0.5);
+      }
+
+      .time-slot {
+        transition: all 0.3s ease;
+      }
+      .time-slot:hover:not(.disabled) {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 16px rgba(26, 127, 100, 0.2);
+      }
+      .time-slot.selected {
+        background: linear-gradient(135deg, #1a7f64 0%, #22a77f 100%);
+        color: white;
+        border-color: transparent;
+      }
+      .time-slot.disabled {
+        opacity: 0.4;
+        cursor: not-allowed;
+      }
+
+      .form-input {
+        transition: all 0.3s ease;
+      }
+      .form-input:focus {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(26, 127, 100, 0.15);
+      }
+
+      .step-indicator {
+        transition: all 0.3s ease;
+      }
+      .step-indicator.active {
+        background: linear-gradient(135deg, #1a7f64 0%, #22a77f 100%);
+        color: white;
+        transform: scale(1.1);
+      }
+      .step-indicator.completed {
+        background: #1a7f64;
+        color: white;
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .animate-fade-in-up {
+        animation: fadeInUp 0.6s ease-out forwards;
+      }
+
+      .whatsapp-btn {
+        background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+        transition: all 0.3s ease;
+      }
+      .whatsapp-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-50">
+
+    <!-- Navbar Placeholder -->
+    <div id="navbar-placeholder"></div>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <!-- Hero Section -->
+      <div class="text-center mb-12 animate-fade-in-up">
+        <h1 class="font-serif text-5xl font-bold text-slate-800 mb-4">
+          Book Your Free Consultation
+        </h1>
+        <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+          Take the first step toward your international education journey. Our
+          expert counselors are ready to guide you.
+        </p>
+      </div>
+
+      <!-- Steps Indicator -->
+      <div class="flex justify-center items-center gap-4 mb-12">
+        <div
+          class="step-indicator active w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm border-2 border-primary"
+        >
+          1
+        </div>
+        <div class="w-16 h-1 bg-gray-300 rounded"></div>
+        <div
+          class="step-indicator w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm border-2 border-gray-300 bg-gray-100"
+        >
+          2
+        </div>
+        <div class="w-16 h-1 bg-gray-300 rounded"></div>
+        <div
+          class="step-indicator w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm border-2 border-gray-300 bg-gray-100"
+        >
+          3
+        </div>
+      </div>
+
+      <!-- Appointment Form -->
+      <div class="grid lg:grid-cols-3 gap-8">
+        <!-- Main Form -->
+        <div class="lg:col-span-2">
+          <form
+            id="appointmentForm"
+            class="bg-white rounded-2xl shadow-lg p-8 border border-gray-100"
+          >
+            <!-- Step 1: Personal Information -->
+            <div id="step1" class="space-y-6">
+              <h2
+                class="text-2xl font-bold text-slate-800 mb-6 flex items-center gap-3"
+              >
+                <i class="material-icons text-primary text-3xl">person</i>
+                Personal Information
+              </h2>
+
+              <div class="grid md:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-sm font-semibold text-slate-700 mb-2"
+                    >Full Name *</label
+                  >
+                  <input
+                    type="text"
+                    id="fullName"
+                    required
+                    class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-primary bg-gray-50 focus:bg-white"
+                    placeholder="Enter your full name"
+                  />
+                </div>
+                <div>
+                  <label class="block text-sm font-semibold text-slate-700 mb-2"
+                    >Email Address *</label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    required
+                    class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-primary bg-gray-50 focus:bg-white"
+                    placeholder="your@email.com"
+                  />
+                </div>
+              </div>
+
+              <div class="grid md:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-sm font-semibold text-slate-700 mb-2"
+                    >Phone Number *</label
+                  >
+                  <input
+                    type="tel"
+                    id="phone"
+                    required
+                    class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-primary bg-gray-50 focus:bg-white"
+                    placeholder="+880"
+                  />
+                </div>
+                <div>
+                  <label class="block text-sm font-semibold text-slate-700 mb-2"
+                    >Age</label
+                  >
+                  <input
+                    type="number"
+                    id="age"
+                    min="16"
+                    max="60"
+                    class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-primary bg-gray-50 focus:bg-white"
+                    placeholder="Your age"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-2"
+                  >Current Education Level *</label
+                >
+                <select
+                  id="educationLevel"
+                  required
+                  class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-primary bg-gray-50 focus:bg-white"
+                >
+                  <option value="">Select your education level</option>
+                  <option value="High School / A-Levels">
+                    High School / A-Levels
+                  </option>
+                  <option value="Bachelor's Degree">Bachelor's Degree</option>
+                  <option value="Master's Degree">Master's Degree</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <button
+                type="button"
+                onclick="nextStep(2)"
+                class="w-full bg-gradient-to-r from-primary to-primaryLight text-white font-semibold py-4 rounded-xl hover:shadow-lg transition-all flex items-center justify-center gap-2"
+              >
+                Continue to Select Date
+                <i class="material-icons">arrow_forward</i>
+              </button>
+            </div>
+
+            <!-- Step 2: Date & Time -->
+            <div id="step2" class="space-y-6 hidden">
+              <h2
+                class="text-2xl font-bold text-slate-800 mb-6 flex items-center gap-3"
+              >
+                <i class="material-icons text-primary text-3xl">event</i>
+                Select Date & Time
+              </h2>
+
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-2"
+                  >Preferred Date *</label
+                >
+                <input
+                  type="date"
+                  id="appointmentDate"
+                  required
+                  class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-primary bg-gray-50 focus:bg-white"
+                />
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-3"
+                  >Preferred Time Slot *</label
+                >
+                <div class="grid grid-cols-3 gap-3">
+                  <button
+                    type="button"
+                    class="time-slot px-4 py-3 border-2 border-gray-200 rounded-xl text-sm font-medium"
+                    onclick="selectTime(this, '11:00 AM')"
+                  >
+                    11:00 AM
+                  </button>
+                  <button
+                    type="button"
+                    class="time-slot px-4 py-3 border-2 border-gray-200 rounded-xl text-sm font-medium"
+                    onclick="selectTime(this, '12:00 PM')"
+                  >
+                    12:00 PM
+                  </button>
+                  <button
+                    type="button"
+                    class="time-slot disabled px-4 py-3 border-2 border-gray-200 rounded-xl text-sm font-medium opacity-40"
+                  >
+                    1:00 PM
+                  </button>
+                  <button
+                    type="button"
+                    class="time-slot px-4 py-3 border-2 border-gray-200 rounded-xl text-sm font-medium"
+                    onclick="selectTime(this, '2:00 PM')"
+                  >
+                    2:00 PM
+                  </button>
+                  <button
+                    type="button"
+                    class="time-slot px-4 py-3 border-2 border-gray-200 rounded-xl text-sm font-medium"
+                    onclick="selectTime(this, '3:00 PM')"
+                  >
+                    3:00 PM
+                  </button>
+                  <button
+                    type="button"
+                    class="time-slot px-4 py-3 border-2 border-gray-200 rounded-xl text-sm font-medium"
+                    onclick="selectTime(this, '4:00 PM')"
+                  >
+                    4:00 PM
+                  </button>
+                  <button
+                    type="button"
+                    class="time-slot px-4 py-3 border-2 border-gray-200 rounded-xl text-sm font-medium"
+                    onclick="selectTime(this, '5:00 PM')"
+                  >
+                    5:00 PM
+                  </button>
+                  <button
+                    type="button"
+                    class="time-slot px-4 py-3 border-2 border-gray-200 rounded-xl text-sm font-medium"
+                    onclick="selectTime(this, '6:00 PM')"
+                  >
+                    6:00 PM
+                  </button>
+                  <button
+                    type="button"
+                    class="time-slot px-4 py-3 border-2 border-gray-200 rounded-xl text-sm font-medium"
+                    onclick="selectTime(this, '7:00 PM')"
+                  >
+                    7:00 PM
+                  </button>
+                </div>
+                <input type="hidden" id="selectedTime" name="selectedTime" />
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-2"
+                  >Consultation Type *</label
+                >
+                <div class="grid grid-cols-3 gap-3">
+                  <button
+                    type="button"
+                    class="time-slot px-4 py-3 border-2 border-gray-200 rounded-xl text-sm font-medium flex flex-col items-center gap-1"
+                    onclick="selectConsultation(this, 'In-Person')"
+                  >
+                    <i class="material-icons">person</i>
+                    <span>In-Person</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="time-slot px-4 py-3 border-2 border-gray-200 rounded-xl text-sm font-medium flex flex-col items-center gap-1"
+                    onclick="selectConsultation(this, 'Online')"
+                  >
+                    <i class="material-icons">videocam</i>
+                    <span>Online</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="time-slot px-4 py-3 border-2 border-gray-200 rounded-xl text-sm font-medium flex flex-col items-center gap-1"
+                    onclick="selectConsultation(this, 'Phone')"
+                  >
+                    <i class="material-icons">phone</i>
+                    <span>Phone</span>
+                  </button>
+                </div>
+                <input
+                  type="hidden"
+                  id="selectedConsultation"
+                  name="selectedConsultation"
+                />
+              </div>
+
+              <div class="flex gap-3">
+                <button
+                  type="button"
+                  onclick="prevStep(1)"
+                  class="flex-1 bg-gray-200 text-slate-700 font-semibold py-4 rounded-xl hover:bg-gray-300 transition-all flex items-center justify-center gap-2"
+                >
+                  <i class="material-icons">arrow_back</i>
+                  Back
+                </button>
+                <button
+                  type="button"
+                  onclick="nextStep(3)"
+                  class="flex-1 bg-gradient-to-r from-primary to-primaryLight text-white font-semibold py-4 rounded-xl hover:shadow-lg transition-all flex items-center justify-center gap-2"
+                >
+                  Continue to Study Preferences
+                  <i class="material-icons">arrow_forward</i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 3: Study Preferences -->
+            <div id="step3" class="space-y-6 hidden">
+              <h2
+                class="text-2xl font-bold text-slate-800 mb-6 flex items-center gap-3"
+              >
+                <i class="material-icons text-primary text-3xl">school</i>
+                Study Preferences
+              </h2>
+
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-2"
+                  >Preferred Study Destination *</label
+                >
+                <select
+                  id="destination"
+                  required
+                  class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-primary bg-gray-50 focus:bg-white"
+                >
+                  <option value="">Select destination</option>
+                  <option value="United Kingdom">United Kingdom</option>
+                  <option value="Canada">Canada</option>
+                  <option value="Australia">Australia</option>
+                  <option value="USA">USA</option>
+                  <option value="Germany">Germany</option>
+                  <option value="France">France</option>
+                  <option value="Netherlands">Netherlands</option>
+                  <option value="Italy">Italy</option>
+                  <option value="Spain">Spain</option>
+                  <option value="Sweden">Sweden</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-2"
+                  >Intended Program/Field of Study *</label
+                >
+                <select
+                  id="program"
+                  required
+                  class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-primary bg-gray-50 focus:bg-white"
+                >
+                  <option value="">Select program</option>
+                  <option value="Engineering & Technology">
+                    Engineering & Technology
+                  </option>
+                  <option value="Business & Management">
+                    Business & Management
+                  </option>
+                  <option value="Medicine & Health Sciences">
+                    Medicine & Health Sciences
+                  </option>
+                  <option value="Computer Science & IT">
+                    Computer Science & IT
+                  </option>
+                  <option value="Arts, Design & Architecture">
+                    Arts, Design & Architecture
+                  </option>
+                  <option value="Law & Legal Studies">
+                    Law & Legal Studies
+                  </option>
+                  <option value="Natural Sciences">Natural Sciences</option>
+                  <option value="Hospitality & Tourism">
+                    Hospitality & Tourism
+                  </option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-2"
+                  >Intended Intake</label
+                >
+                <select
+                  id="intake"
+                  class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-primary bg-gray-50 focus:bg-white"
+                >
+                  <option value="">Select intake</option>
+                  <option value="Spring 2026">Spring 2026</option>
+                  <option value="Fall 2026">Fall 2026</option>
+                  <option value="Spring 2027">Spring 2027</option>
+                  <option value="Fall 2027">Fall 2027</option>
+                  <option value="Not Sure Yet">Not Sure Yet</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-2"
+                  >Additional Notes</label
+                >
+                <textarea
+                  id="notes"
+                  rows="4"
+                  class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-primary bg-gray-50 focus:bg-white resize-none"
+                  placeholder="Any specific questions or requirements..."
+                ></textarea>
+              </div>
+
+              <div class="flex gap-3">
+                <button
+                  type="button"
+                  onclick="prevStep(2)"
+                  class="flex-1 bg-gray-200 text-slate-700 font-semibold py-4 rounded-xl hover:bg-gray-300 transition-all flex items-center justify-center gap-2"
+                >
+                  <i class="material-icons">arrow_back</i>
+                  Back
+                </button>
+                <button
+                  type="submit"
+                  class="flex-1 whatsapp-btn text-white font-semibold py-4 rounded-xl flex items-center justify-center gap-2"
+                >
+                  <i class="material-icons">chat</i>
+                  Send via WhatsApp
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="space-y-6">
+          <!-- Why Book Card -->
+          <div
+            class="bg-gradient-to-br from-primary to-primaryLight rounded-2xl p-6 text-white shadow-lg"
+          >
+            <h3 class="text-xl font-bold mb-4 flex items-center gap-2">
+              <i class="material-icons">stars</i>
+              Why Book a Consultation?
+            </h3>
+            <ul class="space-y-3 text-sm">
+              <li class="flex items-start gap-2">
+                <i class="material-icons text-base mt-0.5">check_circle</i>
+                <span>Free expert guidance</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="material-icons text-base mt-0.5">check_circle</i>
+                <span>Personalized study plan</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="material-icons text-base mt-0.5">check_circle</i>
+                <span>Scholarship opportunities</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="material-icons text-base mt-0.5">check_circle</i>
+                <span>Visa assistance</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="material-icons text-base mt-0.5">check_circle</i>
+                <span>Application support</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- WhatsApp Info -->
+          <div
+            class="bg-white rounded-2xl p-6 shadow-lg border border-gray-100"
+          >
+            <h3
+              class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2"
+            >
+              <i class="material-icons text-green-600">chat</i>
+              WhatsApp Support
+            </h3>
+            <p class="text-sm text-slate-600 mb-4">
+              Your appointment details will be sent directly to our WhatsApp for
+              quick response.
+            </p>
+            <div class="bg-green-50 border border-green-200 rounded-xl p-3">
+              <p class="text-sm text-green-800 font-medium">
+                <i class="material-icons text-base align-middle mr-1">phone</i>
+                +880 1777867365
+              </p>
+            </div>
+          </div>
+
+          <!-- Contact Info -->
+          <div
+            class="bg-white rounded-2xl p-6 shadow-lg border border-gray-100"
+          >
+            <h3 class="text-lg font-bold text-slate-800 mb-4">Need Help?</h3>
+            <div class="space-y-3">
+              <a
+                href="tel:+880 1777867365 "
+                class="flex items-center gap-3 text-slate-600 hover:text-primary transition-colors"
+              >
+                <i class="material-icons text-primary">phone</i>
+                <span class="text-sm font-medium">+880 1777867365</span>
+              </a>
+              <a
+                href="mailto:info@renaissanceeducation.com"
+                class="flex items-center gap-3 text-slate-600 hover:text-primary transition-colors"
+              >
+                <i class="material-icons text-primary">email</i>
+                <span class="text-sm font-medium"
+                  >info@renaissanceeducation.com</span
+                >
+              </a>
+            </div>
+          </div>
+
+          <!-- Office Hours -->
+          <div
+            class="bg-white rounded-2xl p-6 shadow-lg border border-gray-100"
+          >
+            <h3
+              class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2"
+            >
+              <i class="material-icons text-primary">schedule</i>
+              Office Hours
+            </h3>
+            <div class="space-y-2 text-sm">
+              <div class="flex justify-between">
+                <span class="text-slate-600">Saturday - Thursday</span>
+                <span class="font-semibold text-slate-800">10 AM - 8 PM</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-slate-600">Friday</span>
+                <span class="font-semibold text-red-600">Closed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-white py-12 px-4">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-4 gap-8">
+          <div>
+            <h3 class="text-xl font-bold mb-4">Renaissance Educare</h3>
+            <p class="text-sm text-gray-400 mb-4">Your Future, Our Concern</p>
+          </div>
+
+          <div>
+            <h4 class="font-semibold mb-4">Quick Links</h4>
+            <ul class="space-y-2 text-sm text-gray-400">
+              <li>
+                <a href="about.html" class="hover:text-white transition-colors"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="services.html"
+                  class="hover:text-white transition-colors"
+                  >Services</a
+                >
+              </li>
+              <li>
+                <a
+                  href="destinations.html"
+                  class="hover:text-white transition-colors"
+                  >Destinations</a
+                >
+              </li>
+              <li>
+                <a
+                  href="success.html"
+                  class="hover:text-white transition-colors"
+                  >Success Stories</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-semibold mb-4">Study Destinations</h4>
+            <ul class="space-y-2 text-sm text-gray-400">
+              <li>
+                <a
+                  href="Destinations/uk.html"
+                  class="hover:text-white transition-colors"
+                  >UK</a
+                >
+              </li>
+              <li>
+                <a
+                  href="Destinations/canada.html"
+                  class="hover:text-white transition-colors"
+                  >Canada</a
+                >
+              </li>
+              <li>
+                <a
+                  href="Destinations/australia.html"
+                  class="hover:text-white transition-colors"
+                  >Australia</a
+                >
+              </li>
+              <li>
+                <a
+                  href="Destinations/europe.html"
+                  class="hover:text-white transition-colors"
+                  >Europe</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-semibold mb-4">Contact Us</h4>
+            <ul class="space-y-2 text-sm text-gray-400">
+              <li class="flex items-center gap-2">
+                <i class="material-icons text-base">email</i>
+                <span>info@renaissanceeducation.com</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="material-icons text-base">phone</i>
+                <span>+880 1777867365</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-gray-800 mt-8 pt-8 text-center text-sm text-gray-500"
+        >
+          <p>&copy; 2026 Renaissance Educare. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      mobileMenuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("open");
+      });
+
+      // Sticky Navbar Shadow on Scroll
+      window.addEventListener("scroll", () => {
+        const navbar = document.getElementById("navbar");
+        if (window.scrollY > 10) {
+          navbar.classList.add("shadow-xl");
+        } else {
+          navbar.classList.remove("shadow-xl");
+        }
+      });
+
+      // Step Navigation
+      function nextStep(step) {
+        // Validate current step before proceeding
+        if (step === 2) {
+          const fullName = document.getElementById("fullName").value;
+          const email = document.getElementById("email").value;
+          const phone = document.getElementById("phone").value;
+          const educationLevel =
+            document.getElementById("educationLevel").value;
+
+          if (!fullName || !email || !phone || !educationLevel) {
+            alert("Please fill in all required fields");
+            return;
+          }
+        }
+
+        if (step === 3) {
+          const appointmentDate =
+            document.getElementById("appointmentDate").value;
+          const selectedTime = document.getElementById("selectedTime").value;
+          const selectedConsultation = document.getElementById(
+            "selectedConsultation",
+          ).value;
+
+          if (!appointmentDate || !selectedTime || !selectedConsultation) {
+            alert("Please select date, time, and consultation type");
+            return;
+          }
+        }
+
+        document.getElementById("step1").classList.add("hidden");
+        document.getElementById("step2").classList.add("hidden");
+        document.getElementById("step3").classList.add("hidden");
+
+        document.getElementById("step" + step).classList.remove("hidden");
+
+        // Update indicators
+        const indicators = document.querySelectorAll(".step-indicator");
+        indicators.forEach((ind, index) => {
+          ind.classList.remove("active", "completed");
+          if (index + 1 < step) {
+            ind.classList.add("completed");
+          } else if (index + 1 === step) {
+            ind.classList.add("active");
+          }
+        });
+
+        // Scroll to top of form
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function prevStep(step) {
+        nextStep(step);
+      }
+
+      // Time Selection
+      function selectTime(button, time) {
+        document.querySelectorAll(".time-slot").forEach((btn) => {
+          if (!btn.classList.contains("disabled")) {
+            btn.classList.remove("selected");
+          }
+        });
+        button.classList.add("selected");
+        document.getElementById("selectedTime").value = time;
+      }
+
+      // Consultation Type Selection
+      function selectConsultation(button, type) {
+        const consultationButtons =
+          button.parentElement.querySelectorAll(".time-slot");
+        consultationButtons.forEach((btn) => {
+          btn.classList.remove("selected");
+        });
+        button.classList.add("selected");
+        document.getElementById("selectedConsultation").value = type;
+      }
+
+      // Set minimum date to today
+      const today = new Date().toISOString().split("T")[0];
+      document.getElementById("appointmentDate").setAttribute("min", today);
+
+      // Form Submission with WhatsApp Integration
+      document
+        .getElementById("appointmentForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // Get all form data
+          const fullName = document.getElementById("fullName").value;
+          const email = document.getElementById("email").value;
+          const phone = document.getElementById("phone").value;
+          const age = document.getElementById("age").value || "Not specified";
+          const educationLevel =
+            document.getElementById("educationLevel").value;
+          const appointmentDate =
+            document.getElementById("appointmentDate").value;
+          const selectedTime = document.getElementById("selectedTime").value;
+          const selectedConsultation = document.getElementById(
+            "selectedConsultation",
+          ).value;
+          const destination = document.getElementById("destination").value;
+          const program = document.getElementById("program").value;
+          const intake =
+            document.getElementById("intake").value || "Not specified";
+          const notes = document.getElementById("notes").value || "None";
+
+          // Validate required fields
+          if (!destination || !program) {
+            alert("Please fill in all required fields");
+            return;
+          }
+
+          // Format date for display
+          const dateObj = new Date(appointmentDate);
+          const formattedDate = dateObj.toLocaleDateString("en-US", {
+            weekday: "long",
+            year: "numeric",
+            month: "long",
+            day: "numeric",
+          });
+
+          // Create WhatsApp message
+          const message = `🎓 *NEW APPOINTMENT BOOKING*
+━━━━━━━━━━━━━━━━━━━━
+
+👤 *Personal Information*
+• Name: ${fullName}
+• Email: ${email}
+• Phone: ${phone}
+• Age: ${age}
+• Education: ${educationLevel}
+
+📅 *Appointment Details*
+• Date: ${formattedDate}
+• Time: ${selectedTime}
+• Type: ${selectedConsultation}
+
+🎯 *Study Preferences*
+• Destination: ${destination}
+• Program: ${program}
+• Intake: ${intake}
+
+📝 *Additional Notes*
+${notes}
+
+━━━━━━━━━━━━━━━━━━━━
+_Sent from Renaissance Educare Website_`;
+
+          // WhatsApp number (without +)
+          const whatsappNumber = "01777867365";
+
+          // Encode message for URL
+          const encodedMessage = encodeURIComponent(message);
+
+          // Create WhatsApp URL
+          const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+
+          // Open WhatsApp
+          window.open(whatsappURL, "_blank");
+
+          // Show success message
+          const step3 = document.getElementById("step3");
+          step3.innerHTML = `
+                <div class="text-center py-12">
+                    <div class="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="material-icons text-white text-5xl">check_circle</i>
+                    </div>
+                    <h2 class="text-3xl font-bold text-slate-800 mb-4">Opening WhatsApp...</h2>
+                    <p class="text-slate-600 mb-6">Your appointment details have been prepared. Please send the message on WhatsApp to complete your booking.</p>
+                    
+                    <div class="bg-green-50 border border-green-200 rounded-xl p-4 max-w-md mx-auto mb-6">
+                        <p class="text-sm text-green-800">
+                            <i class="material-icons text-base align-middle mr-1">info</i>
+                            If WhatsApp doesn't open automatically, click the button below.
+                        </p>
+                    </div>
+                    
+                    <button onclick="sendToWhatsApp()" class="whatsapp-btn text-white font-semibold px-8 py-4 rounded-xl inline-flex items-center gap-2 mb-4">
+                        <i class="material-icons">chat</i>
+                        Open WhatsApp
+                    </button>
+                    
+                    <div class="mt-6">
+                        <a href="index.html" class="inline-flex items-center gap-2 text-primary font-semibold hover:underline">
+                            <i class="material-icons">home</i>
+                            Return to Home
+                        </a>
+                    </div>
+                </div>
+            `;
+
+          // Update all indicators to completed
+          document.querySelectorAll(".step-indicator").forEach((ind) => {
+            ind.classList.remove("active");
+            ind.classList.add("completed");
+          });
+        });
+
+      // Function to send to WhatsApp (for manual button)
+      function sendToWhatsApp() {
+        const whatsappNumber = "8801755773077";
+        const fullName = document.getElementById("fullName").value;
+        const email = document.getElementById("email").value;
+        const phone = document.getElementById("phone").value;
+        const age = document.getElementById("age").value || "Not specified";
+        const educationLevel = document.getElementById("educationLevel").value;
+        const appointmentDate =
+          document.getElementById("appointmentDate").value;
+        const selectedTime = document.getElementById("selectedTime").value;
+        const selectedConsultation = document.getElementById(
+          "selectedConsultation",
+        ).value;
+        const destination = document.getElementById("destination").value;
+        const program = document.getElementById("program").value;
+        const intake =
+          document.getElementById("intake").value || "Not specified";
+        const notes = document.getElementById("notes").value || "None";
+
+        const dateObj = new Date(appointmentDate);
+        const formattedDate = dateObj.toLocaleDateString("en-US", {
+          weekday: "long",
+          year: "numeric",
+          month: "long",
+          day: "numeric",
+        });
+
+        const message = `🎓 *NEW APPOINTMENT BOOKING*
+━━━━━━━━━━━━━━━━━━━━
+
+👤 *Personal Information*
+• Name: ${fullName}
+• Email: ${email}
+• Phone: ${phone}
+• Age: ${age}
+• Education: ${educationLevel}
+
+📅 *Appointment Details*
+• Date: ${formattedDate}
+• Time: ${selectedTime}
+• Type: ${selectedConsultation}
+
+🎯 *Study Preferences*
+• Destination: ${destination}
+• Program: ${program}
+• Intake: ${intake}
+
+📝 *Additional Notes*
+${notes}
+
+━━━━━━━━━━━━━━━━━━━━
+_Sent from Renaissance Educare Website_`;
+
+        const encodedMessage = encodeURIComponent(message);
+        const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+        window.open(whatsappURL, "_blank");
+      }
+
+
+
+
+    </script>
+    <script>
+      // Navbar fetch
+      fetch("navbar.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("navbar-placeholder").innerHTML = data;
+          if (typeof window.initNavbar === "function") window.initNavbar();
+        })
+        .catch((error) => console.log("Navbar not loaded:", error));
+    </script>
+  </body>
+</html>

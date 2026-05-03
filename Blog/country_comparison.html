@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Country Comparison: UK vs Canada · Renaissance Education</title>
+  <meta name="description" content="Compare the UK and Canada for study: costs, work opportunities, visa pathways, and post-study prospects.">
+  
+  <!-- Fonts: Inter for a clean, modern UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Icons: FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* --- CSS Variables & Reset --- */
+    :root {
+      --primary: #2563eb;       /* Royal Blue */
+      --primary-dark: #1e40af;
+      --secondary: #0f172a;     /* Dark Slate */
+      --accent: #f59e0b;        /* Amber/Gold for highlights */
+      --bg-body: #f8fafc;
+      --bg-card: #ffffff;
+      --text-main: #334155;
+      --text-muted: #64748b;
+      --radius-lg: 16px;
+      --radius-md: 10px;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+      --shadow-lg: 0 10px 30px -5px rgba(0, 0, 0, 0.1);
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { text-decoration: none; color: inherit; transition: var(--transition); }
+    ul { list-style: none; }
+
+    /* --- Layout Utilities --- */
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-spacer { padding: 80px 0; }
+
+    /* --- Header / Nav --- */
+    header {
+      padding: 24px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--secondary);
+      letter-spacing: -0.02em;
+    }
+
+    .back-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .back-link:hover { color: var(--primary); transform: translateX(-3px); }
+
+    /* --- Hero Section --- */
+    .hero {
+      text-align: center;
+      padding: 80px 0 60px;
+      background: radial-gradient(circle at 50% 0%, #e0e7ff 0%, transparent 70%);
+    }
+
+    .tag-pill {
+      display: inline-block;
+      background: #dbeafe;
+      color: var(--primary-dark);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 16px;
+      border-radius: 50px;
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 800;
+      color: var(--secondary);
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.25rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* --- Comparison Cards Grid --- */
+    .comparison-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 32px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(0,0,0,0.03);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(37, 99, 235, 0.2);
+    }
+
+    /* Top accent line for cards */
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      opacity: 0;
+      transition: var(--transition);
+    }
+    .card:hover::before { opacity: 1; }
+
+    .card-icon {
+      width: 56px;
+      height: 56px;
+      background: #eff6ff;
+      color: var(--primary);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 24px;
+    }
+
+    .card h2 {
+      font-size: 1.5rem;
+      color: var(--secondary);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .card-content p {
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      font-size: 1rem;
+    }
+
+    /* Specific styling for UK vs Canada inside cards */
+    .vs-list {
+      margin-top: auto;
+      border-top: 1px solid #f1f5f9;
+      padding-top: 20px;
+    }
+
+    .vs-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .vs-item:last-child { margin-bottom: 0; }
+
+    .flag-icon {
+      font-size: 1.2rem;
+      min-width: 24px;
+      margin-top: 2px;
+    }
+
+    .vs-text strong { display: block; color: var(--text-main); margin-bottom: 4px; }
+    .vs-text span { font-size: 0.9rem; color: var(--text-muted); }
+
+    /* --- Visual Summary Section --- */
+    .summary-section {
+      background: var(--secondary);
+      color: white;
+      border-radius: 24px;
+      padding: 60px 40px;
+      margin: 80px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      align-items: center;
+      text-align: center;
+    }
+
+    .summary-section h2 { font-size: 2rem; margin-bottom: 10px; }
+    .summary-section p { color: #94a3b8; max-width: 500px; }
+
+    .features-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      width: 100%;
+    }
+
+    .feature-pill {
+      background: rgba(255,255,255,0.1);
+      padding: 12px 24px;
+      border-radius: 50px;
+      font-weight: 500;
+      border: 1px solid rgba(255,255,255,0.1);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    /* --- CTA Section --- */
+    .cta-box {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto;
+      background: white;
+      padding: 50px;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .cta-box h3 { font-size: 1.8rem; color: var(--secondary); margin-bottom: 16px; }
+    .cta-box p { color: var(--text-muted); margin-bottom: 32px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--primary);
+      color: white;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 1rem;
+      box-shadow: 0 4px 14px 0 rgba(37, 99, 235, 0.39);
+    }
+
+    .btn:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px 0 rgba(37, 99, 235, 0.23);
+    }
+
+    /* --- Footer --- */
+    footer {
+      text-align: center;
+      padding: 40px 0;
+      border-top: 1px solid #e2e8f0;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.5rem; }
+      .summary-section { padding: 40px 24px; }
+      .cta-box { padding: 30px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-inner">
+      <div class="brand">Renaissance Education</div>
+      <a href="/blog.html" class="back-link">
+        <i class="fa-solid fa-arrow-left"></i> Back to Blog
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero container">
+      <span class="tag-pill">Study Abroad Guide</span>
+      <h1>UK vs Canada</h1>
+      <p>An in-depth comparison of tuition, lifestyle, work rules, and post-study pathways to help you choose your future.</p>
+    </section>
+
+    <!-- Main Comparison Grid -->
+    <section class="container section-spacer">
+      <div class="comparison-grid">
+
+        <!-- Card 1: Costs -->
+        <article class="card">
+          <div class="card-icon">
+            <i class="fa-solid fa-wallet"></i>
+          </div>
+          <h2>Tuition & Living Costs</h2>
+          <div class="card-content">
+            <p>Financial planning is crucial. Both countries offer value, but there are distinct differences in living expenses and tuition structures.</p>
+            
+            <div class="vs-list">
+              <div class="vs-item">
+                <span class="flag-icon">🇬🇧</span>
+                <div class="vs-text">
+                  <strong>United Kingdom</strong>
+                  <span>Tuition is generally higher (£10k-£30k+), but programs are often shorter (3 years for bachelors, 1 year for masters), saving on living costs overall.</span>
+                </div>
+              </div>
+              <div class="vs-item">
+                <span class="flag-icon">🇨🇦</span>
+                <div class="vs-text">
+                  <strong>Canada</strong>
+                  <span>Generally lower annual tuition and living costs. However, degrees often take longer (4 years bachelors, 2 years masters), increasing total time spent.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Work & Visa -->
+        <article class="card">
+          <div class="card-icon">
+            <i class="fa-solid fa-briefcase"></i>
+          </div>
+          <h2>Work Opportunities</h2>
+          <div class="card-content">
+            <p>Earning while studying and staying after graduation is a top priority for international students.</p>
+            
+            <div class="vs-list">
+              <div class="vs-item">
+                <span class="flag-icon">🇬🇧</span>
+                <div class="vs-text">
+                  <strong>Graduate Route</strong>
+                  <span>Work up to 20 hours/week during term. Eligible for a 2-year (3-year for PhD) post-study work visa regardless of grades.</span>
+                </div>
+              </div>
+              <div class="vs-item">
+                <span class="flag-icon">🇨🇦</span>
+                <div class="vs-text">
+                  <strong>PGWP Pathway</strong>
+                  <span>Work up to 20 hours/week. The Post-Graduation Work Permit (PGWP) length matches your program duration (up to 3 years) and leads directly to PR.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Reputation -->
+        <article class="card">
+          <div class="card-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <h2>University Reputation</h2>
+          <div class="card-content">
+            <p>Both nations boast world-renowned institutions recognized globally by employers.</p>
+            
+            <div class="vs-list">
+              <div class="vs-item">
+                <span class="flag-icon">🇬🇧</span>
+                <div class="vs-text">
+                  <strong>Historic Prestige</strong>
+                  <span>Home to Oxford, Cambridge, and Imperial. Known for intensive, specialized curriculum and strong research output.</span>
+                </div>
+              </div>
+              <div class="vs-item">
+                <span class="flag-icon">🇨🇦</span>
+                <div class="vs-text">
+                  <strong>Research & Tech</strong>
+                  <span>Top schools include UofT, UBC, McGill. Known for inclusivity, diverse research facilities, and strong tech integration.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Summary Visual Section -->
+    <section class="container">
+      <div class="summary-section">
+        <h2>Which path fits you?</h2>
+        <p>Choose the UK for speed, prestige, and European travel. Choose Canada for immigration pathways, nature, and a slower pace of life.</p>
+        
+        <div class="features-row">
+          <div class="feature-pill"><i class="fa-solid fa-check"></i> Global Recognition</div>
+          <div class="feature-pill"><i class="fa-solid fa-earth-americas"></i> Cultural Diversity</div>
+          <div class="feature-pill"><i class="fa-solid fa-users"></i> Safe Environments</div>
+          <div class="feature-pill"><i class="fa-solid fa-language"></i> English Speaking</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="container section-spacer">
+      <div class="cta-box">
+        <h3>Still Deciding?</h3>
+        <p>Every student's profile is unique. Contact Renaissance Education today for a tailored comparison based on your specific budget, course preferences, and long-term career goals.</p>
+        <a href="#" class="btn">
+          Get Free Consultation <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2023 Renaissance Education. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

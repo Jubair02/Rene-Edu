@@ -1,0 +1,229 @@
+<!-- FontAwesome (Required for icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+/* ===== CHAT + WHATSAPP STYLES ===== */
+
+:root {
+    --accent-color: #3b82f6;
+    --whatsapp-color: #25D366;
+    --shadow-lg: 0 10px 15px rgba(0,0,0,0.1);
+}
+
+/* Chat Container */
+.chat-widget-container {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 1rem;
+}
+
+/* Launcher Button */
+.chat-launcher {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: var(--shadow-lg);
+}
+
+/* Chat Window */
+.chat-window {
+    width: 320px;
+    height: 450px;
+    background: white;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transform: scale(0);
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.chat-window.active {
+    transform: scale(1);
+    opacity: 1;
+}
+
+/* Header */
+.chat-header {
+    background: #0f172a;
+    color: white;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Body */
+.chat-body {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    background: #f1f5f9;
+}
+
+/* Messages */
+.message {
+    padding: 8px 12px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    max-width: 80%;
+    font-size: 14px;
+}
+
+.sent {
+    background: var(--accent-color);
+    color: white;
+    margin-left: auto;
+}
+
+.received {
+    background: white;
+}
+
+/* Footer */
+.chat-footer {
+    padding: 10px;
+    border-top: 1px solid #ddd;
+    display: flex;
+    gap: 5px;
+}
+
+.chat-footer input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+.send-btn {
+    background: var(--accent-color);
+    border: none;
+    color: white;
+    width: 36px;
+    border-radius: 50%;
+}
+
+/* WhatsApp Button */
+.whatsapp-float {
+    position: fixed;
+    bottom: 2rem;
+    right: 5rem;
+    width: 50px;
+    height: 50px;
+    background: var(--whatsapp-color);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 24px;
+}
+</style>
+
+
+<!-- ===== WHATSAPP BUTTON ===== -->
+<a href="https://wa.me/1234567890" target="_blank" class="whatsapp-float">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+
+<!-- ===== CHAT WIDGET ===== -->
+<div class="chat-widget-container">
+
+    <div class="chat-window" id="chatWindow">
+        <div class="chat-header">
+            <span>Live Support</span>
+            <button onclick="toggleChat()">✖</button>
+        </div>
+
+        <div class="chat-body" id="chatBody">
+            <div class="message received">
+                Hello! How can I help you?
+            </div>
+        </div>
+
+        <form class="chat-footer" onsubmit="sendMsg(event)">
+            <input type="text" id="chatInput" placeholder="Type message...">
+            <button class="send-btn"><i class="fa fa-paper-plane"></i></button>
+        </form>
+    </div>
+
+    <button class="chat-launcher" onclick="toggleChat()">
+        <i class="fa fa-comment"></i>
+    </button>
+
+</div>
+
+
+<script>
+let isOpen = false;
+const chatWindow = document.getElementById("chatWindow");
+const chatBody = document.getElementById("chatBody");
+const chatInput = document.getElementById("chatInput");
+// Optional Socket.io support: if a Socket.io server is available at the same origin,
+// the client will connect automatically. Otherwise the widget falls back to canned replies.
+let socket = null;
+try {
+    // socket.io client script is expected to be served at /socket.io/socket.io.js by the server
+    const s = document.createElement('script');
+    s.src = '/socket.io/socket.io.js';
+    s.onload = () => {
+        if (typeof io !== 'undefined') {
+            socket = io();
+            socket.on('connect', () => addMessage('Support connected (real-time).', 'received'));
+            socket.on('message', (msg) => addMessage(msg, 'received'));
+        }
+    };
+    s.onerror = () => {
+        console.info('Socket.io client not available — using fallback replies.');
+    };
+    document.head.appendChild(s);
+} catch (err) {
+    console.warn('Socket setup error', err);
+}
+
+function toggleChat() {
+    isOpen = !isOpen;
+    chatWindow.classList.toggle('active');
+}
+
+function sendMsg(e) {
+    e.preventDefault();
+    const text = chatInput.value.trim();
+    if(!text) return;
+    addMessage(text, 'sent');
+
+    if (socket && socket.connected) {
+        socket.emit('message', text);
+    } else {
+        setTimeout(() => {
+            if(text.toLowerCase().includes('whatsapp')){
+                addMessage(`<a href="https://wa.me/8801685583369" target="_blank">Open WhatsApp</a>`, 'received');
+            } else {
+                addMessage('Thanks! Our team will reply soon.', 'received');
+            }
+        }, 800);
+    }
+
+    chatInput.value = '';
+}
+
+function addMessage(text,type){
+    const div = document.createElement('div');
+    div.className = 'message ' + type;
+    div.innerHTML = text;
+    chatBody.appendChild(div);
+    chatBody.scrollTop = chatBody.scrollHeight;
+}
+</script>

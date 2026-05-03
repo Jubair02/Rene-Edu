@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biology Study Guide: Photosynthesis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:ital,wght@0,300;0,700;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/footer.css">
+    <style>
+        :root {
+            --primary-color: #2E7D32; /* Nature Green */
+            --secondary-color: #81C784; /* Light Green */
+            --accent-color: #FFC107; /* Warning/Tip Yellow */
+            --text-dark: #1F2937;
+            --text-light: #6B7280;
+            --bg-body: #F3F4F6;
+            --bg-card: #FFFFFF;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --radius: 12px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-dark);
+            line-height: 1.6;
+            padding-bottom: 40px;
+        }
+
+
+         /* --- Navbar --- */
+      .navbar {
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(20px);
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        padding: 16px 0;
+        border-bottom: 1px solid rgba(102, 126, 234, 0.1);
+      }
+
+      .nav-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+        transition: all 0.3s ease;
+      }
+
+      .brand-logo {
+        height: 50px;
+        width: auto;
+        max-width: 250px;
+        object-fit: contain;
+        transition:
+          transform 0.3s ease,
+          filter 0.3s ease;
+      }
+
+      .brand:hover .brand-logo {
+        transform: scale(1.02);
+        filter: drop-shadow(0 4px 12px rgba(102, 126, 234, 0.2));
+      }
+
+      .btn-back {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 24px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: #ffffff;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 500;
+        font-size: 15px;
+        transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+      }
+
+      .btn-back i {
+        font-size: 16px;
+        transition: transform 0.3s ease;
+      }
+
+      .btn-back:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 25px rgba(102, 126, 234, 0.4);
+        background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+      }
+
+      .btn-back:hover i {
+        transform: translateX(-4px);
+      }
+
+      .btn-back span {
+        display: inline;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .brand-logo {
+          height: 40px;
+          max-width: 200px;
+        }
+
+        .btn-back {
+          padding: 10px 20px;
+          font-size: 14px;
+        }
+
+        .btn-back span {
+          display: none;
+        }
+
+        .btn-back i {
+          font-size: 18px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .navbar {
+          padding: 12px 0;
+        }
+
+        .brand-logo {
+          height: 35px;
+        }
+
+        .btn-back {
+          padding: 8px 16px;
+        }
+      }
+        
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #1B5E20);
+            color: white;
+            padding: 3rem 1.5rem;
+            text-align: center;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+            box-shadow: var(--shadow);
+            margin-bottom: 2rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        header .subtitle {
+            font-size: 1.25rem;
+            font-weight: 300;
+            opacity: 0.9;
+            margin-bottom: 1rem;
+        }
+
+        header .author {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            font-style: italic;
+        }
+
+        /* Container */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Table of Contents */
+        .toc {
+            background: var(--bg-card);
+            padding: 1.5rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            margin-bottom: 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+        }
+
+        .toc h2 {
+            grid-column: 1 / -1;
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+        }
+
+        .toc a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            padding: 0.5rem;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            display: block;
+            text-align: center;
+            border: 1px solid #e5e7eb;
+        }
+
+        .toc a:hover {
+            background-color: var(--secondary-color);
+            color: white;
+            transform: translateY(-2px);
+            border-color: var(--secondary-color);
+        }
+
+        /* Sections */
+        section {
+            background: var(--bg-card);
+            padding: 2rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            margin-bottom: 2rem;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        section h2 {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+        }
+
+        section h2::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 24px;
+            background-color: var(--accent-color);
+            margin-right: 12px;
+            border-radius: 4px;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            margin: 1.5rem 0 0.5rem;
+            color: var(--text-dark);
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+        }
+
+        .highlight {
+            background-color: #E8F5E9;
+            padding: 0 4px;
+            border-radius: 4px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        /* Key Terms Glossary */
+        .terms-list dt {
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-top: 1rem;
+        }
+        .terms-list dd {
+            margin-left: 0;
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Diagram Visual */
+        .diagram-container {
+            background-color: #F0F9F0;
+            border: 2px dashed var(--secondary-color);
+            border-radius: var(--radius);
+            padding: 2rem;
+            text-align: center;
+            margin: 1.5rem 0;
+        }
+
+        .process-flow {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .process-step {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            width: 140px;
+            position: relative;
+        }
+        
+        .process-step strong { display: block; color: var(--primary-color); margin-bottom: 5px; }
+        .arrow { font-size: 1.5rem; color: var(--text-light); }
+
+        /* Practice Questions */
+        .question-block {
+            background-color: #FAFAFA;
+            border: 1px solid #E5E7EB;
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .question-text {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .options label {
+            display: block;
+            margin: 5px 0;
+            cursor: pointer;
+        }
+
+        /* Quick Notes / Tips */
+        .tip-box {
+            background-color: #FFF8E1;
+            border-left: 5px solid var(--accent-color);
+            padding: 1.5rem;
+            border-radius: 0 var(--radius) var(--radius) 0;
+            margin: 2rem 0;
+        }
+
+        .tip-box h3 {
+            color: #D97706;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            border-top: 1px solid #E5E7EB;
+            margin-top: 2rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2rem; }
+            .process-step { width: 100%; }
+            .arrow { transform: rotate(90deg); margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container nav-content">
+        <a href="index.html" class="brand">
+          <img
+            src="assets/Logo Renaincance Full 3.png"
+            alt="Renaissance Educare"
+            class="brand-logo"
+          />
+        </a>
+        <a href="index.html" class="btn-back">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span>Back to Home</span>
+        </a>
+      </div>
+    </nav>
+
+    <header>
+        <div class="container">
+            <h1>Biology Study Guide</h1>
+            <p class="subtitle">Chapter: Photosynthesis</p>
+            <p>Learn the basic process of how plants produce energy.</p>
+            <p class="author">Author: BioMaster • Updated: 2023</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Table of Contents -->
+        <nav class="toc">
+            <h2>Table of Contents</h2>
+            <a href="#overview">Overview</a>
+            <a href="#objectives">Objectives</a>
+            <a href="#concepts">Key Concepts</a>
+            <a href="#terms">Key Terms</a>
+            <a href="#diagram">Diagram</a>
+            <a href="#examples">Examples</a>
+            <a href="#practice">Practice</a>
+            <a href="#summary">Summary</a>
+        </nav>
+
+        <!-- Overview -->
+        <section id="overview">
+            <h2>Overview</h2>
+            <p style="font-size: 1.1rem; color: var(--text-light);">
+                Photosynthesis is the fundamental biological process by which green plants, algae, and some bacteria convert light energy (usually from the sun) into chemical energy stored in glucose. This process not only sustains the plant but also produces oxygen as a byproduct, which is essential for most life on Earth.
+            </p>
+        </section>
+
+        <!-- Learning Objectives -->
+        <section id="objectives">
+            <h2>Learning Objectives</h2>
+            <ul>
+                <li>✅ Understand the definition and equation of photosynthesis.</li>
+                <li>✅ Identify the role of chlorophyll and chloroplasts.</li>
+                <li>✅ Explain the difference between the light-dependent reactions and the Calvin cycle (light-independent reactions).</li>
+                <li>✅ Analyze the factors affecting the rate of photosynthesis.</li>
+            </ul>
+        </section>
+
+        <!-- Key Concepts -->
+        <section id="concepts">
+            <h2>Key Concepts</h2>
+            
+            <h3>1. Light-Dependent Reactions</h3>
+            <p>These reactions occur in the <span class="highlight">thylakoid membranes</span> of the chloroplasts. They require direct light to make energy-carrier molecules.</p>
+            <ul>
+                <li>Light energy is absorbed by chlorophyll.</li>
+                <li>Water molecules are split (Photolysis), releasing Oxygen.</li>
+                <li>Produces ATP and NADPH (energy carriers).</li>
+            </ul>
+
+            <h3>2. The Calvin Cycle (Light-Independent Reactions)</h3>
+            <p>Also known as the "Dark Reactions," these occur in the <span class="highlight">stroma</span> of the chloroplast.</p>
+            <ul>
+                <li>Uses ATP and NADPH from the light reactions.</li>
+                <li>Takes in Carbon Dioxide (CO2) from the air.</li>
+                <li>Produces Glucose (sugar).</li>
+            </ul>
+        </section>
+
+        <!-- Key Terms -->
+        <section id="terms">
+            <h2>Key Terms</h2>
+            <dl class="terms-list">
+                <dt>Chlorophyll</dt>
+                <dd>A green pigment found in plants that absorbs light energy for photosynthesis.</dd>
+
+                <dt>Chloroplast</dt>
+                <dd>The organelle in plant cells where photosynthesis takes place.</dd>
+
+                <dt>Stomata</dt>
+                <dd>Small openings on the undersides of leaves that allow CO2 in and Oxygen out.</dd>
+
+                <dt>Glucose</dt>
+                <dd>A type of sugar (C6H12O6) that is the primary product of photosynthesis.</dd>
+            </dl>
+        </section>
+
+        <!-- Diagram -->
+        <section id="diagram">
+            <h2>Visual Process</h2>
+            <div class="diagram-container">
+                <h3>Photosynthesis Flow</h3>
+                <div class="process-flow">
+                    <div class="process-step">
+                        <strong>Inputs</strong>
+                        Sunlight + H2O + CO2
+                    </div>
+                    <div class="arrow">➔</div>
+                    <div class="process-step" style="border: 2px solid var(--primary-color);">
+                        <strong>Chloroplast</strong>
+                        (Light Reactions + Calvin Cycle)
+                    </div>
+                    <div class="arrow">➔</div>
+                    <div class="process-step">
+                        <strong>Outputs</strong>
+                        Glucose (Sugar) + Oxygen
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Examples -->
+        <section id="examples">
+            <h2>Real-World Examples</h2>
+            <div style="background-color: #E3F2FD; padding: 1rem; border-radius: 8px; border-left: 4px solid #2196F3;">
+                <strong>Example 1:</strong> A sunflower uses its broad leaves to capture maximum sunlight, converting it into glucose to grow tall and produce seeds.
+            </div>
+            <div style="background-color: #E3F2FD; padding: 1rem; border-radius: 8px; border-left: 4px solid #2196F3; margin-top: 10px;">
+                <strong>Example 2:</strong> Aquatic algae perform photosynthesis underwater, producing a significant portion of the Earth's oxygen supply.
+            </div>
+        </section>
+
+        <!-- Practice Questions -->
+        <section id="practice">
+            <h2>Practice Questions</h2>
+            
+            <div class="question-block">
+                <p class="question-text">1. Where does the light-dependent reaction take place?</p>
+                <div class="options">
+                    <label><input type="radio" name="q1"> A) Stroma</label>
+                    <label><input type="radio" name="q1"> B) Thylakoid Membrane</label>
+                    <label><input type="radio" name="q1"> C) Mitochondria</label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <p class="question-text">2. What are the products of photosynthesis?</p>
+                <div class="options">
+                    <label><input type="radio" name="q2"> A) Carbon Dioxide and Water</label>
+                    <label><input type="radio" name="q2"> B) Glucose and Oxygen</label>
+                    <label><input type="radio" name="q2"> C) ATP and NADPH only</label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Notes / Tips -->
+        <div class="tip-box">
+            <h3>📝 Quick Exam Tip</h3>
+            <p>Remember: <strong>"Energy In, Sugar Out."</strong> The equation is: 6CO2 + 6H2O + Light Energy → C6H12O6 + 6O2. Don't forget that Oxygen is released, not consumed!</p>
+        </div>
+
+        <!-- Summary -->
+        <section id="summary">
+            <h2>Summary</h2>
+            <p>
+                Photosynthesis is the vital process by which plants convert light energy into chemical energy (glucose). It involves two main stages: the light-dependent reactions, which produce ATP and NADPH, and the Calvin cycle, which uses these molecules to synthesize sugar from carbon dioxide. This process is the foundation of the food chain and responsible for atmospheric oxygen.
+            </p>
+        </section>
+    </div>
+
+     <!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+
+    <script>
+        // Footer fetch
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer-placeholder").innerHTML = data;
+        })
+        .catch((error) => console.log("Footer not loaded:", error));
+    </script>
+
+</body>
+</html>

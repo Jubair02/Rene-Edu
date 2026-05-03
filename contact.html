@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Renaissance Educare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/footer.css">
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["DM Sans", "sans-serif"],
+              serif: ["Playfair Display", "serif"],
+            },
+            colors: {
+              primary: "#1a7f64",
+              primaryLight: "#22a77f",
+              secondary: "#0056b3",
+              accent: "#f59e0b",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        font-family: "DM Sans", sans-serif;
+        background: linear-gradient(135deg, #fafbfc 0%, #f1f5f9 100%);
+      }
+
+      /* Navbar Gradient */
+      .navbar-contrast {
+        background: linear-gradient(
+          135deg,
+          #0f172a 0%,
+          #1e3a8a 50%,
+          #1e40af 100%
+        );
+      }
+
+      /* Dropdown Animation */
+      .nav-dropdown {
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(10px);
+        transition: all 0.3s ease;
+        backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.98);
+      }
+      .nav-item:hover .nav-dropdown {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+
+      .nav-arrow {
+        transition: transform 0.3s ease;
+      }
+      .nav-item:hover .nav-arrow {
+        transform: rotate(180deg);
+      }
+
+      .nav-link {
+        position: relative;
+        color: rgba(255, 255, 255, 0.95);
+        transition: all 0.3s ease;
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: -2px;
+        left: 50%;
+        width: 0;
+        height: 2px;
+        background: rgba(255, 255, 255, 0.9);
+        transition: all 0.3s ease;
+        transform: translateX(-50%);
+      }
+      .nav-link:hover {
+        color: #ffffff;
+        transform: translateY(-2px);
+      }
+      .nav-link:hover::after {
+        width: 80%;
+      }
+
+      .dropdown-item {
+        transition: all 0.2s ease;
+      }
+      .dropdown-item:hover {
+        background: linear-gradient(
+          90deg,
+          rgba(26, 127, 100, 0.1) 0%,
+          rgba(22, 160, 133, 0.1) 100%
+        );
+        padding-left: 1.5rem;
+      }
+
+      .mobile-menu {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease-out;
+        background: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(10px);
+      }
+      .mobile-menu.open {
+        max-height: 1500px;
+      }
+
+      .btn-cta {
+        background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+      }
+      .btn-cta:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 25px rgba(245, 158, 11, 0.5);
+      }
+
+      .contact-card {
+        transition: all 0.3s ease;
+      }
+      .contact-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+      }
+
+      .contact-icon-wrapper {
+        transition: all 0.3s ease;
+      }
+      .contact-card:hover .contact-icon-wrapper {
+        transform: scale(1.1) rotate(5deg);
+        background: linear-gradient(135deg, #1a7f64 0%, #16a085 100%);
+        color: white;
+      }
+
+      .form-input {
+        transition: all 0.3s ease;
+      }
+      .form-input:focus {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(26, 127, 100, 0.15);
+      }
+
+      .social-icon {
+        transition: all 0.3s ease;
+      }
+      .social-icon:hover {
+        transform: translateY(-5px) scale(1.1);
+        background: linear-gradient(135deg, #1a7f64 0%, #16a085 100%);
+        color: white;
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .animate-fade-in-up {
+        animation: fadeInUp 0.8s ease-out forwards;
+      }
+    </style>
+    <style>
+      footer{
+        padding-left: 100px;
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-50">
+   <!-- Navbar Placeholder -->
+    <div id="navbar-placeholder"></div>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <!-- Hero Section -->
+      <div class="text-center mb-12 animate-fade-in-up">
+        <h1 class="font-serif text-5xl font-bold text-slate-800 mb-4">
+          Get in Touch
+        </h1>
+        <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+          We're here to help you achieve your study abroad dreams. Reach out
+          today and start your journey to world-class education.
+        </p>
+      </div>
+
+      <!-- Contact Cards Grid -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        <!-- Phone -->
+        <div
+          class="contact-card bg-white rounded-xl p-6 shadow-md border border-gray-100"
+          style="animation: fadeInUp 0.6s ease-out 0.1s backwards"
+        >
+          <div
+            class="contact-icon-wrapper w-14 h-14 bg-gradient-to-br from-primary/10 to-primaryLight/10 rounded-xl flex items-center justify-center mb-4"
+          >
+            <i class="material-icons text-primary text-3xl">phone</i>
+          </div>
+          <h3
+            class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-2"
+          >
+            Phone
+          </h3>
+          <p class="text-slate-800 font-semibold">+880 1777867365</p>
+          
+        </div>
+
+        <!-- Email -->
+        <div
+          class="contact-card bg-white rounded-xl p-6 shadow-md border border-gray-100"
+          style="animation: fadeInUp 0.6s ease-out 0.2s backwards"
+        >
+          <div
+            class="contact-icon-wrapper w-14 h-14 bg-gradient-to-br from-primary/10 to-primaryLight/10 rounded-xl flex items-center justify-center mb-4"
+          >
+            <i class="material-icons text-primary text-3xl">email</i>
+          </div>
+          <h3
+            class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-2"
+          >
+            Email
+          </h3>
+          <p class="text-slate-800 font-semibold text-sm">
+            info@renaissanceeducation.com <br>
+            rnseducare@gmail.com
+
+          </p>
+        </div>
+
+        <!-- Address -->
+        <div
+          class="contact-card bg-white rounded-xl p-6 shadow-md border border-gray-100"
+          style="animation: fadeInUp 0.6s ease-out 0.3s backwards"
+        >
+          <div
+            class="contact-icon-wrapper w-14 h-14 bg-gradient-to-br from-primary/10 to-primaryLight/10 rounded-xl flex items-center justify-center mb-4"
+          >
+            <i class="material-icons text-primary text-3xl">location_on</i>
+          </div>
+          <h3
+            class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-2"
+          >
+            Address
+          </h3>
+          <p class="text-slate-800 font-semibold text-sm leading-relaxed">
+           Road 29, House 409, Level 5/A,
+<br />DOHS Mohakhali, Dhaka-1206
+          </p>
+        </div>
+
+        <!-- Office Hours -->
+        <div
+          class="contact-card bg-white rounded-xl p-6 shadow-md border border-gray-100"
+          style="animation: fadeInUp 0.6s ease-out 0.4s backwards"
+        >
+          <div
+            class="contact-icon-wrapper w-14 h-14 bg-gradient-to-br from-primary/10 to-primaryLight/10 rounded-xl flex items-center justify-center mb-4"
+          >
+            <i class="material-icons text-primary text-3xl">schedule</i>
+          </div>
+          <h3
+            class="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-2"
+          >
+            Office Hours
+          </h3>
+          <p class="text-slate-800 font-semibold">Sat - Thu: 10am - 8pm</p>
+          <p class="text-slate-500 text-sm mt-1">Closed on Fridays</p>
+        </div>
+      </div>
+
+      <!-- Contact Form Section -->
+      <div class="grid lg:grid-cols-5 gap-8 mb-12">
+        <!-- Form -->
+        <div
+          class="lg:col-span-3"
+          style="animation: fadeInUp 0.6s ease-out 0.5s backwards"
+        >
+          <div
+            class="bg-white rounded-2xl p-8 shadow-lg border border-gray-100"
+          >
+            <h2
+              class="font-serif text-3xl font-bold text-slate-800 mb-6 text-center"
+            >
+              Make an Enquiry
+            </h2>
+            <form id="contactForm" class="space-y-5">
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-2"
+                  >Full Name *</label
+                >
+                <input
+                  type="text"
+                  id="name"
+                  required
+                  class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-primary bg-gray-50 focus:bg-white"
+                  placeholder="Enter your full name"
+                />
+              </div>
+
+              <div class="grid md:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-sm font-semibold text-slate-700 mb-2"
+                    >Email Address *</label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    required
+                    class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-primary bg-gray-50 focus:bg-white"
+                    placeholder="your@email.com"
+                  />
+                </div>
+                <div>
+                  <label class="block text-sm font-semibold text-slate-700 mb-2"
+                    >Phone Number *</label
+                  >
+                  <input
+                    type="tel"
+                    id="phone"
+                    required
+                    class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-primary bg-gray-50 focus:bg-white"
+                    placeholder="+880"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-2"
+                  >Subject *</label
+                >
+                <input
+                  type="text"
+                  id="subject"
+                  required
+                  class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-primary bg-gray-50 focus:bg-white"
+                  placeholder="What is your enquiry about?"
+                />
+              </div>
+
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-2"
+                  >Message *</label
+                >
+                <textarea
+                  id="message"
+                  rows="5"
+                  required
+                  class="form-input w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-primary bg-gray-50 focus:bg-white resize-none"
+                  placeholder="Tell us more about your study abroad goals..."
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full btn-cta text-white font-semibold py-4 rounded-xl flex items-center justify-center gap-2 text-lg"
+              >
+                <i class="material-icons">send</i>
+                Submit Enquiry
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <div
+          class="lg:col-span-2"
+          style="animation: fadeInUp 0.6s ease-out 0.6s backwards"
+        >
+          <!-- Social Media Card -->
+          <div
+            class="bg-white rounded-2xl p-6 shadow-lg border border-gray-100 mb-6"
+          >
+            <h3 class="text-lg font-bold text-slate-800 mb-4 text-center">
+              Connect With Us
+            </h3>
+            <div class="grid grid-cols-2 gap-4">
+              <a
+                href="https://www.facebook.com/share/1K7Th3rsH1/?mibextid=wwXIfr"
+                target="_blank"
+                class="social-icon bg-gradient-to-br from-primary/10 to-primaryLight/10 rounded-xl p-4 flex flex-col items-center justify-center gap-2 cursor-pointer"
+              >
+                <i class="material-icons text-3xl text-primary">facebook</i>
+                <span class="text-xs font-semibold text-slate-600"
+                  >Facebook</span
+                >
+              </a>
+              <a
+                href="https://wa.me/8801777867365"
+                target="_blank"
+                class="social-icon bg-gradient-to-br from-primary/10 to-primaryLight/10 rounded-xl p-4 flex flex-col items-center justify-center gap-2 cursor-pointer"
+              >
+                <i class="material-icons text-3xl text-primary">forum</i>
+                <span class="text-xs font-semibold text-slate-600"
+                  >WhatsApp</span
+                >
+              </a>
+              <a
+                href="https://www.linkedin.com/company/renaissanceeducare"
+                target="_blank"
+                class="social-icon bg-gradient-to-br from-primary/10 to-primaryLight/10 rounded-xl p-4 flex flex-col items-center justify-center gap-2 cursor-pointer"
+              >
+                <i class="material-icons text-3xl text-primary">photo_camera</i>
+                <span class="text-xs font-semibold text-slate-600"
+                  >linkedin</span
+                >
+              </a>
+              <a
+                href="#"
+                class="social-icon bg-gradient-to-br from-primary/10 to-primaryLight/10 rounded-xl p-4 flex flex-col items-center justify-center gap-2 cursor-pointer"
+              >
+                <i class="material-icons text-3xl text-primary"
+                  >smart_display</i
+                >
+                <span class="text-xs font-semibold text-slate-600"
+                  >YouTube</span
+                >
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick CTA -->
+          <div
+            class="bg-gradient-to-br from-primary to-primaryLight rounded-2xl p-6 text-white shadow-lg"
+          >
+            <h3 class="text-lg font-bold mb-3">Ready to Start?</h3>
+            <p class="text-sm opacity-90 mb-4">
+              Book a free consultation with our expert counselors today!
+            </p>
+            <a
+              href="appointment.html"
+              class="inline-flex items-center gap-2 bg-white text-primary font-semibold px-6 py-3 rounded-xl hover:bg-gray-100 transition-all"
+            >
+              <i class="material-icons">event</i>
+              Book Appointment
+            </a>
+          </div>
+        </div>
+      </div>
+
+      
+    </main>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script>
+      // Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener("click", () => {
+          mobileMenu.classList.toggle("open");
+        });
+      }
+
+      // Sticky Navbar Shadow on Scroll
+      window.addEventListener("scroll", () => {
+        const navbar = document.getElementById("navbar");
+        if (navbar) { // Check if navbar exists before accessing classList
+          if (window.scrollY > 10) {
+            navbar.classList.add("shadow-xl");
+          } else {
+            navbar.classList.remove("shadow-xl");
+          }
+        }
+      });
+
+      // Form Submission Handler - Redirects to WhatsApp
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // Get input values
+          const name = document.getElementById("name").value;
+          const email = document.getElementById("email").value;
+          const phone = document.getElementById("phone").value;
+          const subject = document.getElementById("subject").value;
+          const message = document.getElementById("message").value;
+
+          // WhatsApp Number
+          const whatsappNumber = "8801777867365";
+
+          // Format the message
+          const text = 
+            `*New Enquiry from Website*` + 
+            `%0A*Name:* ${name}` +
+            `%0A*Email:* ${email}` +
+            `%0A*Phone:* ${phone}` +
+            `%0A*Subject:* ${subject}` +
+            `%0A*Message:* ${message}`;
+
+          // WhatsApp API URL
+          const url = `https://wa.me/${whatsappNumber}?text=${text}`;
+
+          // Open WhatsApp in a new tab
+          window.open(url, '_blank').focus();
+
+          // Optional: Show feedback and reset form
+          const btn = this.querySelector('button[type="submit"]');
+          const originalText = btn.innerHTML;
+          
+          btn.innerHTML = '<i class="material-icons">check_circle</i> Redirecting...';
+          btn.style.background = "linear-gradient(135deg, #1a7f64 0%, #22a77f 100%)";
+          
+          setTimeout(() => {
+            this.reset();
+            btn.innerHTML = originalText;
+            btn.style.background = "";
+          }, 3000);
+        });
+        
+    </script>
+    <script>
+      // Navbar fetch
+      fetch("navbar.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("navbar-placeholder").innerHTML = data;
+          if (typeof window.initNavbar === "function") window.initNavbar();
+        })
+        .catch((error) => console.log("Navbar not loaded:", error));
+
+        // Footer fetch
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer-placeholder").innerHTML = data;
+        })
+        .catch((error) => console.log("Footer not loaded:", error));
+    </script>
+  </body>
+</html>
